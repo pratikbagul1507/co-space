@@ -29,8 +29,8 @@ export const mysuruMysoreSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1675243008/le0veoqvsjmqlmihoort.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1675242976/twfw8dvrwup2mdpfk4vy.webp'
+      '/images/mysuru-mysore/3d7ac0a9db76a4.webp',
+      '/images/mysuru-mysore/7aa166ae7fd887.webp'
     ]
   },
   {
@@ -52,9 +52,9 @@ export const mysuruMysoreSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/ca9e2f15d1080dc24b45401ae4ebc21a_W_msX3aLe.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/05557488ab85c340e73be6a424297cfb_Z52yxWoGPX.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/89419ec902210ec6f75f8d0e8c404b64_PaLkmmxYwz.jpg'
+      '/images/mysuru-mysore/110e7f3fe6e793.webp',
+      '/images/mysuru-mysore/f3a3bfbd379e7e.webp',
+      '/images/mysuru-mysore/c4b25e268e781b.webp'
     ]
   },
   {
@@ -76,9 +76,9 @@ export const mysuruMysoreSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1632202734/vxq6xjh7cqwhhlcsz3wo.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1632203132/iqfbomxodc6rmqxsdvoi.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1632203132/w20epnpd4qwxrl55kduc.webp'
+      '/images/mysuru-mysore/ba2742485c3267.webp',
+      '/images/mysuru-mysore/1437170a8cbdcf.webp',
+      '/images/mysuru-mysore/38825b283b1964.webp'
     ]
   },
   {
@@ -100,9 +100,9 @@ export const mysuruMysoreSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1556521970/hdgl4e8husu1rbxkox0z.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1556522040/vtnokhlquougzaa6f4zy.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1556522040/zyrj44uownld8hq7ei1m.webp'
+      '/images/mysuru-mysore/1b1d0bd0374e02.webp',
+      '/images/mysuru-mysore/ee658ed81092c3.webp',
+      '/images/mysuru-mysore/e164cecec49651.webp'
     ]
   },
   {
@@ -124,9 +124,9 @@ export const mysuruMysoreSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1584951332/ymncwcqlhkeysbaqwfux.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1584951703/crdqsppyelpfdvvj8osr.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1584951701/a8ypsvfvd08ac7qpkcvb.webp'
+      '/images/mysuru-mysore/f8d7519259d2cf.webp',
+      '/images/mysuru-mysore/5f5fdf637f2a17.webp',
+      '/images/mysuru-mysore/f447288e64b3c2.webp'
     ]
   },
   {
@@ -148,9 +148,9 @@ export const mysuruMysoreSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1556175123/msmsvqjp0rzllfddqefe.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1580276479/dv3hdglfuodzbfwrfehs.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1580276479/gfjlqa9ytq3u5ox7kyfm.webp'
+      '/images/mysuru-mysore/5b2db6a093ef12.webp',
+      '/images/mysuru-mysore/c228232164fd44.webp',
+      '/images/mysuru-mysore/e5d4f306eca444.webp'
     ]
   },
   {
@@ -172,9 +172,9 @@ export const mysuruMysoreSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/645889563ffbd2a7a3f64901086feca3_An73-vDHV.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/25d30334616bdffa8b5c1cf319099c76_aOiqmOJ65.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/391c2bab8e9ce61bbdc5915ea5582152_uuru_cfdD.JPG'
+      '/images/mysuru-mysore/cf3489d2507d3a.webp',
+      '/images/mysuru-mysore/48a50b595a14fc.webp',
+      '/images/mysuru-mysore/fcbf92076460d3.webp'
     ]
   },
   {
@@ -195,9 +195,9 @@ export const mysuruMysoreSpaces = [
     priceNote: 'Per desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FHot%2520Desks%2520%257C%2520Nazarbad%2520Mohalla_1620919122714%3Falt%3Dmedia%26token%3D0b83fdb6-f7f5-419c-bf85-51cc092ada6c.webp?alt=media&token=32c2ebab-e1bc-4348-8867-3f1c48913d85',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FHot%2520Desks%2520%257C%2520Nazarbad%2520Mohalla_1657179458575%3Falt%3Dmedia%26token%3De11dbf05-866f-47be-a2b7-9db990d580ac.webp?alt=media&token=105995a6-17b1-4e0c-8a04-7025bd84b794',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FHot%2520Desks%2520%257C%2520Nazarbad%2520Mohalla_1675948046332%3Falt%3Dmedia%26token%3D2400cae9-1adf-4f44-b872-dad12a31ecf0.webp?alt=media&token=4f7b2068-151a-451b-991c-bba12e9d3694'
+      '/images/mysuru-mysore/1614545be4a857.webp',
+      '/images/mysuru-mysore/44539e66c227b9.webp',
+      '/images/mysuru-mysore/82ce4a73373459.webp'
     ]
   }
 ];
@@ -223,7 +223,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -235,14 +235,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

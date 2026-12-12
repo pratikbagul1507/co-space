@@ -27,9 +27,9 @@ export const kozhikodeCalicutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1711436537/uqnjrxipyr3whspa2twu.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1711436450/eugdafklkfty5qchvmyd.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1711436475/kuglvorveukkyfeowsul.webp'
+      '/images/kozhikode-calicut/d735a7af4f2608.webp',
+      '/images/kozhikode-calicut/e553fe97b9e27e.webp',
+      '/images/kozhikode-calicut/1e4830b8bc5778.webp'
     ]
   },
   {
@@ -51,7 +51,7 @@ export const kozhikodeCalicutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1682503900/dlologn6ujalt4ihdvgu.webp'
+      '/images/kozhikode-calicut/42124f49f3cdaf.webp'
     ]
   },
   {
@@ -73,9 +73,9 @@ export const kozhikodeCalicutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1681810699/adhz6dyvvsb3ootfvori.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1681810610/b43mjhhptzbjpsldlxjc.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1681810610/s9t9f4r6fpthdrddrcol.webp'
+      '/images/kozhikode-calicut/794f49ada1a952.webp',
+      '/images/kozhikode-calicut/85eb2be4e3d51c.webp',
+      '/images/kozhikode-calicut/0a4a86737a7d2c.webp'
     ]
   },
   {
@@ -97,9 +97,9 @@ export const kozhikodeCalicutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1681984728/u8h2h0cyko7bsxs94fmj.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1681984704/icr4ukemng8fbpwgflfi.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1681984683/aekkswqwp5qobskpmens.webp'
+      '/images/kozhikode-calicut/0e6230309854b5.webp',
+      '/images/kozhikode-calicut/0f4af2027183c6.webp',
+      '/images/kozhikode-calicut/dcca2ec86c27c0.webp'
     ]
   },
   {
@@ -120,9 +120,9 @@ export const kozhikodeCalicutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1584011015/lqccgy31ijfa8xwsksvc.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1584011041/xvwh0gwae6ef9bcbpfhf.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1584011041/w0qignsiwp0gdbpzgdio.webp'
+      '/images/kozhikode-calicut/b4bc231d12d03b.webp',
+      '/images/kozhikode-calicut/31418aee80b476.webp',
+      '/images/kozhikode-calicut/03e099c126c2d7.webp'
     ]
   },
   {
@@ -144,8 +144,8 @@ export const kozhikodeCalicutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1682313642/gcqmkydwdqdk4tvgqcxk.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1682313629/wv4uxuklgnocaiposg26.webp'
+      '/images/kozhikode-calicut/630dba372eb929.webp',
+      '/images/kozhikode-calicut/c16e5de5a1c846.webp'
     ]
   },
   {
@@ -167,9 +167,9 @@ export const kozhikodeCalicutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1700138213/lltnz8zs9t33sd6ovdik.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1700137772/drswmlv5xgbfuyll1dpb.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1700137772/goobwyd4uktk3dz1jtuc.webp'
+      '/images/kozhikode-calicut/f88524ad71ddeb.webp',
+      '/images/kozhikode-calicut/ae7f5f00dee237.webp',
+      '/images/kozhikode-calicut/2f9e33087d06c5.webp'
     ]
   },
   {
@@ -191,9 +191,9 @@ export const kozhikodeCalicutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1716798782/dvh30fd1xuldaogwramj.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1715671043/tq7h0tm98bohuz9di7fn.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1716798737/wowah57xxbublafmckuj.webp'
+      '/images/kozhikode-calicut/477f6bec798257.webp',
+      '/images/kozhikode-calicut/94e0020e110898.webp',
+      '/images/kozhikode-calicut/65924814eb2d41.webp'
     ]
   },
   {
@@ -214,9 +214,9 @@ export const kozhikodeCalicutSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks%2520%257C%2520Kozhikode_1693990015097%3Falt%3Dmedia%26token%3Dc747ec32-e56f-49cd-bfbc-dbc1c798fad2.webp?alt=media&token=c64adb93-8429-40ee-8e75-c250df6c6caf',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks%2520%257C%2520Kozhikode_1693990081843%3Falt%3Dmedia%26token%3D12cd5e68-0bd8-494c-a610-39dc46198b32.webp?alt=media&token=2382715d-5f6c-44e3-98dc-78a5feb0846c',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks%2520%257C%2520Kozhikode_1693990133857%3Falt%3Dmedia%26token%3D534fd782-b7e5-4954-83ce-577ba68de34a.webp?alt=media&token=256543cd-adcd-4746-85e0-7468d4efb1ae'
+      '/images/kozhikode-calicut/da2b3a3ac7541c.webp',
+      '/images/kozhikode-calicut/2cd7f9386cf9be.webp',
+      '/images/kozhikode-calicut/cc289da8c093c4.webp'
     ]
   },
   {
@@ -237,9 +237,9 @@ export const kozhikodeCalicutSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks%2520%257C%2520Kozhikode_1694527617167%3Falt%3Dmedia%26token%3D2956d435-5ac6-4c9b-96f8-b9e581568e80.webp?alt=media&token=6d19b02a-a46c-4b7c-930a-81f9ae41f533',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks%2520%257C%2520Kozhikode_1694527674400%3Falt%3Dmedia%26token%3D1ea477c8-1777-4ea6-8112-a0b6a06bf044.webp?alt=media&token=b20e5a73-b224-4164-ae19-255956c4d335',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks%2520%257C%2520Kozhikode_1694527725972%3Falt%3Dmedia%26token%3D623a77e1-50c2-4cd7-9f4a-61f2f149bee8.webp?alt=media&token=061a31f9-6d40-415f-846f-e8680d8298fe'
+      '/images/kozhikode-calicut/a374e38d3814ed.webp',
+      '/images/kozhikode-calicut/71e0a03a07e872.webp',
+      '/images/kozhikode-calicut/8321973f89fc3e.webp'
     ]
   }
 ];
@@ -265,7 +265,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -277,14 +277,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

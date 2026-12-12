@@ -33,9 +33,9 @@ export const maduraiSpaces = [
     priceNote: 'Per desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://www.mybranch.co.in/office/office_images/madurai_rep.webp',
-      'https://www.mybranch.co.in/office/office_images/madurai_caf.webp',
-      'https://www.mybranch.co.in/office/office_images/madurai_cw.webp'
+      '/images/madurai/175fc52bbaf406.webp',
+      '/images/madurai/9d5b6aaf8a0329.webp',
+      '/images/madurai/278c74da21188f.webp'
     ]
   },
   {
@@ -57,9 +57,9 @@ export const maduraiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/2848b169e1bda52ca872770188287981_yFGXgLiIf.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/8141847d67aa3702a2f7344bd569112b_WzBtojnHs.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/9374722b80b2070a9fc7db649ed182fc_MB4dstH0J.jpeg'
+      '/images/madurai/a063ee86bfbb49.webp',
+      '/images/madurai/2d62d528757ae4.webp',
+      '/images/madurai/940db97fb159e7.webp'
     ]
   },
   {
@@ -81,8 +81,8 @@ export const maduraiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1684131750/plmwd7cfjfs3ppurpde4.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1611226767/hherz3uk57kdiwhexert.png'
+      '/images/madurai/6d88be51cddb2b.webp',
+      '/images/madurai/02910fa3aca83d.webp'
     ]
   },
   {
@@ -104,9 +104,9 @@ export const maduraiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/d0142098bb4a5c48909de16bfd567a3e_Gde8IFlQX.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/edeb94450604a96edc0183c0a124549f_R8gRr9afJ.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/1d9eda0da87f1cccdfdbf67577c8e350_ylj4GrBiu.JPG'
+      '/images/madurai/3dd66a59e0f54a.webp',
+      '/images/madurai/2885b03b07cd2c.webp',
+      '/images/madurai/661ea1e092b599.webp'
     ]
   },
   {
@@ -128,9 +128,9 @@ export const maduraiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1684321009/xyoscjui0u6mnns4umzm.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1684319813/pkrfifvuyeisyzbcaeqm.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1684320956/rwudw9dcvpcihlcwoxu0.webp'
+      '/images/madurai/f7f121af43d95c.webp',
+      '/images/madurai/917d56fddc5e4c.webp',
+      '/images/madurai/145b92cdc6de12.webp'
     ]
   },
   {
@@ -152,9 +152,9 @@ export const maduraiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/5b40357529c1f465a4a33b2b629961cb_aBIurXFt5.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/8e201796e9056c87936e9da78ed12ac9_OVCmQbFGR.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/14c580806ffdb6efa5dd7de6ba04db3f_KHLxrVDUL.jpeg'
+      '/images/madurai/9159b27705a6d3.webp',
+      '/images/madurai/df925cd5d8daf2.webp',
+      '/images/madurai/24bc3342cac11e.webp'
     ]
   },
   {
@@ -175,8 +175,8 @@ export const maduraiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2020-11-16-2.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2020-11-16.jpg'
+      '/images/madurai/d7fd8531152c10.webp',
+      '/images/madurai/4dc39c2ce61f8f.webp'
     ]
   },
   {
@@ -197,9 +197,9 @@ export const maduraiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/002_Conference_Room.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/003_Main_Workstation.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/006_Virtual-Office.jpg'
+      '/images/madurai/6fbc6db4df219f.webp',
+      '/images/madurai/735400ae7bf690.webp',
+      '/images/madurai/745095383a11d0.webp'
     ]
   },
   {
@@ -219,9 +219,9 @@ export const maduraiSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2021-12-16.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_3226.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_3235.jpg'
+      '/images/madurai/9127be70a395b2.webp',
+      '/images/madurai/8ddc10fd7d0df5.webp',
+      '/images/madurai/ed2246ed5cdfe6.webp'
     ]
   },
   {
@@ -241,9 +241,9 @@ export const maduraiSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-01-04-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-01-04.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IndiQubeSangam_Slider1.jpg'
+      '/images/madurai/162473d7fab25d.webp',
+      '/images/madurai/840b38cb24ca38.webp',
+      '/images/madurai/f7017cbdcebfb6.webp'
     ]
   },
   {
@@ -264,9 +264,9 @@ export const maduraiSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks_1756647603700%3Falt%3Dmedia%26token%3D4e8a9a5f-2451-476e-ada4-1f62c20e64c9.webp?alt=media&token=c6ea1e83-709e-46bb-a136-d674689f096b',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks%2520%257C%2520Sammatipuram_1756728720647%3Falt%3Dmedia%26token%3D96883ee7-d7ea-482d-8f70-e97d21206b55.webp?alt=media&token=4f452ad3-a349-47de-bfb5-cc4be5bf4a3a',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks%2520%257C%2520Sammatipuram_1756728686305%3Falt%3Dmedia%26token%3D1078ae7b-b826-4df7-8ae4-d8baf2e1f57f.webp?alt=media&token=53d3c355-db34-4396-a7ad-ca0801838538'
+      '/images/madurai/e812fa12aa161c.webp',
+      '/images/madurai/576fa0182cdfbb.webp',
+      '/images/madurai/55b45475d411ed.webp'
     ]
   }
 ];
@@ -292,7 +292,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -304,14 +304,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

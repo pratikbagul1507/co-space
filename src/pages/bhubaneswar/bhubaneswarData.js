@@ -30,11 +30,11 @@ export const bhubaneshwarOfficeCards = [
     "priceFormatted": "₹1,000 / Day",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/0b036df3f5905862372d78559165f6f9090dab90.webp",
-      "https://img.cofynd.com/images/latest_images_2024/acc89c23fe94bdf0ced021920b36d61e30682f59.webp",
-      "https://img.cofynd.com/images/latest_images_2024/9e9585c88109215bc547944034e4d521223e6307.webp",
-      "https://img.cofynd.com/images/latest_images_2024/4ac2b4d7c9300038d8cf2d065db2ac6056e16464.webp",
-      "https://img.cofynd.com/images/latest_images_2024/0189be5c1405b623776c3b4c663f5c54edb99aad.webp"
+      "/images/bhubaneswar/0cf79e754c7fdb.webp",
+      "/images/bhubaneswar/70cfa2d28afbf2.webp",
+      "/images/bhubaneswar/bb8a94345a4e06.webp",
+      "/images/bhubaneswar/4dd4ed80d675dd.webp",
+      "/images/bhubaneswar/56c263256f64b1.webp"
     ]
   },
   // 2. The Ofis - Patia
@@ -50,12 +50,12 @@ export const bhubaneshwarOfficeCards = [
     "priceFormatted": "₹6,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/5b9af1d04728167c3d315b7dbfcd256de56e803b.webp",
-      "https://img.cofynd.com/images/latest_images_2024/096598f55eafa170cc03469c58170f2f1673dcb8.webp",
-      "https://img.cofynd.com/images/latest_images_2024/625240636c2ebdd03c98c6b4ec78bed5e2808fa0.webp",
-      "https://img.cofynd.com/images/latest_images_2024/748d8ddca83104e67b802cdc57285ef49752cd11.webp",
-      "https://img.cofynd.com/images/latest_images_2024/402b108415bb8152dc5a7685919b16b8c32aa9bf.webp",
-      "https://img.cofynd.com/images/latest_images_2024/20146b56e5db40feda6f65343c0e56522c372f32.webp"
+      "/images/bhubaneswar/5587bb07b0b762.webp",
+      "/images/bhubaneswar/f24c92ffae48de.webp",
+      "/images/bhubaneswar/ef49e4fc34eb24.webp",
+      "/images/bhubaneswar/b89262b0ff000e.webp",
+      "/images/bhubaneswar/aa5987e2890229.webp",
+      "/images/bhubaneswar/20c485e78cd7f3.webp"
     ]
   },
   // 3. AutoSave Startup Studio - Sadhu Vihar
@@ -71,13 +71,13 @@ export const bhubaneshwarOfficeCards = [
     "priceFormatted": "₹4,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/baf5ef0ed28a4ddba6d7ea5635ab90f3c1b8ad86.webp",
-      "https://img.cofynd.com/images/latest_images_2024/f326d1954361f3929724afbb62b6001a9b9c416d.webp",
-      "https://img.cofynd.com/images/latest_images_2024/1c78294fce7c48dbdba4deb28fc9f04780caca7d.webp",
-      "https://img.cofynd.com/images/latest_images_2024/3f51ab64aafbb3a0ac6f5de97a116acfec0486fc.webp",
-      "https://img.cofynd.com/images/latest_images_2024/4be871eac445732392cfc3d28f4e6f18a099e549.webp",
-      "https://img.cofynd.com/images/latest_images_2024/0d2d81eb415ab59c427f63a1b166208f491a88e0.webp",
-      "https://img.cofynd.com/images/latest_images_2024/bafd9d459ce75fa240911061e32509c8102e53df.webp"
+      "/images/bhubaneswar/5c6f29b59738e0.webp",
+      "/images/bhubaneswar/4eab775f0a4556.webp",
+      "/images/bhubaneswar/58f2bd1ee69db7.webp",
+      "/images/bhubaneswar/9712b89ed3a6c8.webp",
+      "/images/bhubaneswar/803fd245b51e38.webp",
+      "/images/bhubaneswar/aa167c9b5b624c.webp",
+      "/images/bhubaneswar/2be461286faed4.webp"
     ]
   },
   // 4. Aryasha Infra - Madhusudan Nagar
@@ -93,15 +93,15 @@ export const bhubaneshwarOfficeCards = [
     "priceFormatted": "₹5,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/d685b411d3fe4d37d405081532e25f03c8d451d1.webp",
-      "https://img.cofynd.com/images/latest_images_2024/05aa4abf495aeec46f97dcb3fce05537a913a437.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b32ff76bcbe906b901e2f0ba6298282a3323e26c.webp",
-      "https://img.cofynd.com/images/latest_images_2024/69b62d020585e10b3f628decb969b9e861960eb8.webp",
-      "https://img.cofynd.com/images/latest_images_2024/c16869e5addfb664718241ff40c52c91e77d3b62.webp",
-      "https://img.cofynd.com/images/latest_images_2024/43ed71ad6a2fc6c12ed05ea90053613c804fa8ab.webp",
-      "https://img.cofynd.com/images/latest_images_2024/516dcff53d4ae2b5ae21e9c3406035b5ecd21749.webp",
-      "https://img.cofynd.com/images/latest_images_2024/6cda75135e306163658320fc1b3cd248ae6100d7.webp",
-      "https://img.cofynd.com/images/latest_images_2024/973d8d06d0afff4e19cbc4a30046250365dbb868.webp"
+      "/images/bhubaneswar/81ef57d8fc170b.webp",
+      "/images/bhubaneswar/e19bf4c1550ebc.webp",
+      "/images/bhubaneswar/904529d7bf90ac.webp",
+      "/images/bhubaneswar/aae955a4335fbb.webp",
+      "/images/bhubaneswar/0dd1ca34133206.webp",
+      "/images/bhubaneswar/a31ad62b3d1e2c.webp",
+      "/images/bhubaneswar/0424397942cec3.webp",
+      "/images/bhubaneswar/b864125d9c1f42.webp",
+      "/images/bhubaneswar/ebfbce74bcb237.webp"
     ]
   },
   // 5. FUN@WORK Coworking - Saheed Nagar
@@ -117,12 +117,12 @@ export const bhubaneshwarOfficeCards = [
     "priceFormatted": "₹6,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/88476f5ddd7abbe5a7e3e377e1ae07d91eed69a9.webp",
-      "https://img.cofynd.com/images/latest_images_2024/4f2f1ddcc298724970bdd1f173d4c393e7ef5bc9.webp",
-      "https://img.cofynd.com/images/latest_images_2024/57afbe7d454ed24c39a0090c308bef138df9c726.webp",
-      "https://img.cofynd.com/images/latest_images_2024/141f87c7356ec8134537b37d9d8c9fbb0dd67a04.webp",
-      "https://img.cofynd.com/images/latest_images_2024/8b9878a429647ec0413ddd87987021a013926af4.webp",
-      "https://img.cofynd.com/images/latest_images_2024/a37d5293ed613c59f95092c381a64f333668d901.webp"
+      "/images/bhubaneswar/514c3a97878d58.webp",
+      "/images/bhubaneswar/df4d54c5363665.webp",
+      "/images/bhubaneswar/13f9454db2d5b5.webp",
+      "/images/bhubaneswar/dd4be82f3dd67a.webp",
+      "/images/bhubaneswar/8167c45e10f129.webp",
+      "/images/bhubaneswar/c66af87371dc7c.webp"
     ]
   },
   // 6. Incuspaze Coworking - Janpath Bhubaneshwar - Saheed Nagar
@@ -138,11 +138,11 @@ export const bhubaneshwarOfficeCards = [
     "priceFormatted": "₹8,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/7fc91c9d6dd88326a8f3f535e537aa1026d60fac.webp",
-      "https://img.cofynd.com/images/latest_images_2024/43056402f0efdeff8193d255d19fb9a19c128bc5.webp",
-      "https://img.cofynd.com/images/latest_images_2024/80bdf6bd88a5bb41fba070238747d40dd606e36b.webp",
-      "https://img.cofynd.com/images/latest_images_2024/43ea5ab9e05543b88836ed8eebe9a622fd581c78.webp",
-      "https://img.cofynd.com/images/latest_images_2024/9c761ce4f2ca4eb077872eb1f8979edd7e36df0a.webp"
+      "/images/bhubaneswar/54853eef9e9c0e.webp",
+      "/images/bhubaneswar/11906ff41590f3.webp",
+      "/images/bhubaneswar/61219a2f9e40b1.webp",
+      "/images/bhubaneswar/9245cf0e10f28e.webp",
+      "/images/bhubaneswar/c1557465a2692d.webp"
     ]
   },
   // 7. Co-working by Navan.ai - Patia
@@ -158,14 +158,14 @@ export const bhubaneshwarOfficeCards = [
     "priceFormatted": "₹6,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/8292bb1af7105803bfc7fa3ebab8d55d29a2e2b0.webp",
-      "https://img.cofynd.com/images/latest_images_2024/32abde374c9354e82ce0b9644383867951c7f3e5.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b545bc143ffcf30d788626748e32315a6cdbe202.webp",
-      "https://img.cofynd.com/images/latest_images_2024/d4e276b60a9d731eb5052ea637901296e02bb0e3.webp",
-      "https://img.cofynd.com/images/latest_images_2024/bef16bd67ccb87441a516b7612604b23ed9846c9.webp",
-      "https://img.cofynd.com/images/latest_images_2024/31b3a17335fefb08410e854793c30da36676ef9a.webp",
-      "https://img.cofynd.com/images/latest_images_2024/4898d046e503dd877f6d97d2adad4d7f3b9d411f.webp",
-      "https://img.cofynd.com/images/latest_images_2024/0716da1b48ad9ae2766fa186916a55dc3280e478.webp"
+      "/images/bhubaneswar/645a516ac67833.webp",
+      "/images/bhubaneswar/a1f2b9dac94735.webp",
+      "/images/bhubaneswar/76251653e1be64.webp",
+      "/images/bhubaneswar/ee2599e345e032.webp",
+      "/images/bhubaneswar/0e879a048b8bc6.webp",
+      "/images/bhubaneswar/ac1eed2939b64e.webp",
+      "/images/bhubaneswar/030ca8f91a873c.webp",
+      "/images/bhubaneswar/3e92e648e64fff.webp"
     ]
   },
   // 8. The Boring Space - Patia
@@ -181,11 +181,11 @@ export const bhubaneshwarOfficeCards = [
     "priceFormatted": "₹5,999 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/d3aaccdcab1f6329eedc2dcfb76530fbb257d3e8.jpg",
-      "https://img.cofynd.com/images/original/7a5f88e42b87b3064f2645cce00073100904bdf2.jpg",
-      "https://img.cofynd.com/images/original/093dc313729edb118df91027a77a6e1a437b6339.jpg",
-      "https://img.cofynd.com/images/original/c7445c0bfaf38bec54d3efabe4ce7d247b9b9a9e.jpg",
-      "https://img.cofynd.com/images/original/d02786380a28c3c0190272e574e6794ebc681207.jpg"
+      "/images/bhubaneswar/7ef92e629ce97d.webp",
+      "/images/bhubaneswar/67687daa203d52.webp",
+      "/images/bhubaneswar/d815661aaacb08.webp",
+      "/images/bhubaneswar/eb448ca7e90281.webp",
+      "/images/bhubaneswar/9cc7db35ecf3ea.webp"
     ]
   }
 ];
@@ -208,11 +208,11 @@ export const moreBhubaneshwarOfficeCards = [
     priceFormatted: '₹6,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/6237a8b2582b03922d4560a7895cffae2b03e55f.jpg',
-      'https://img.cofynd.com/images/original/05510bfd063e88da6435bccb2ef76a7ab8f9e7d0.jpg',
-      'https://img.cofynd.com/images/original/20149115d84c919c1f32f24f1c299f652f465f6a.jpg',
-      'https://img.cofynd.com/images/original/4a81c027a35d48fa7cde1df66901205091b48308.jpg',
-      'https://img.cofynd.com/images/original/ecf2a572bb1015ece065200882c869751d186a31.jpg'
+      '/images/bhubaneswar/f008fb884cc9db.webp',
+      '/images/bhubaneswar/ed548ca51147e3.webp',
+      '/images/bhubaneswar/59b05f021415a1.webp',
+      '/images/bhubaneswar/a2cf80a96de531.webp',
+      '/images/bhubaneswar/e6324768bc7693.webp'
     ]
   },
   // 2. Exospace - Rasulgarh
@@ -228,12 +228,12 @@ export const moreBhubaneshwarOfficeCards = [
     priceFormatted: '₹6,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/6d451e81f76913b266892b77c6474c9f9fcbde05.jpg',
-      'https://img.cofynd.com/images/original/d217230f84cdbf6bfe173f951045cb442032ef4c.jpg',
-      'https://img.cofynd.com/images/original/82bdad1bb48908ef44a53e8e1bc0565a17f9643b.jpg',
-      'https://img.cofynd.com/images/original/12d939ec092ac12db73db544fd1d87386bb4743c.jpg',
-      'https://img.cofynd.com/images/original/7d06c56f64fcb96e37cf1609ed0c38fb1e3ecce4.jpg',
-      'https://img.cofynd.com/images/original/7bb25df9c3e5a122d1a61a80cb0aba7df0adf354.jpg'
+      '/images/bhubaneswar/287f9eb4bf6f0b.webp',
+      '/images/bhubaneswar/37c639d9d63cf4.webp',
+      '/images/bhubaneswar/8f61fd7adc5db7.webp',
+      '/images/bhubaneswar/f72bebd1ebb980.webp',
+      '/images/bhubaneswar/c1cadcea462219.webp',
+      '/images/bhubaneswar/aed8a08dfcc507.webp'
     ]
   },
   // 3. Unispace - Patia
@@ -249,11 +249,11 @@ export const moreBhubaneshwarOfficeCards = [
     priceFormatted: '₹6,600 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/29687d497402ad2a3371c2b568abe7278bc78313.jpg',
-      'https://img.cofynd.com/images/original/742ef94645ba7614b922b872fe6fb57f239d5170.jpg',
-      'https://img.cofynd.com/images/original/dcbbcb2b331c6a65b45ff1fc354987c61dccacec.jpg',
-      'https://img.cofynd.com/images/original/a2e7b88a4e40f6356bbaff92572d36a7634bce88.jpg',
-      'https://img.cofynd.com/images/original/f47f14fe1218494df26fd8d2c636eecc3f13d489.jpg'
+      '/images/bhubaneswar/7bcff5cded0eab.webp',
+      '/images/bhubaneswar/adffd7f61a49a2.webp',
+      '/images/bhubaneswar/ef51b7c2cdce59.webp',
+      '/images/bhubaneswar/a0190d65bd7734.webp',
+      '/images/bhubaneswar/6de97e7c01cc98.webp'
     ]
   },
   // 4. Workloop - Rasulgarh
@@ -269,11 +269,11 @@ export const moreBhubaneshwarOfficeCards = [
     priceFormatted: '₹5,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/2e24d8cefd639c1b8b4e8ffc45176d317d48b50f.jpg',
-      'https://img.cofynd.com/images/original/fd5fa5ae02a2f0dcb2c861b9edb9213dfeedff77.jpg',
-      'https://img.cofynd.com/images/original/fd7acc56bfcb83146ba22826d1dc859541cc2164.jpg',
-      'https://img.cofynd.com/images/original/137c7fe488e0554507f87425221ba9f2f17e72d5.jpg',
-      'https://img.cofynd.com/images/original/7977c7ef58fd94b47d6601e18e8ca79967489e3b.jpg'
+      '/images/bhubaneswar/acc381465acc60.webp',
+      '/images/bhubaneswar/9c4810d36f77f8.webp',
+      '/images/bhubaneswar/f953bf7cabb987.webp',
+      '/images/bhubaneswar/cd292a61f6d73f.webp',
+      '/images/bhubaneswar/f3c3375fe4889f.webp'
     ]
   },
   // 5. Cohopers Workstudio - Patia
@@ -289,11 +289,11 @@ export const moreBhubaneshwarOfficeCards = [
     priceFormatted: '₹5,500 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/0f1ebfe029fa6c4b816d244aec63f66699c9df13.jpg',
-      'https://img.cofynd.com/images/original/a66b445acc0289ae0963ad538d0746493fd8d63e.jpg',
-      'https://img.cofynd.com/images/original/1703440355547dcef25292b55f25574d3b3a3e8f.jpg',
-      'https://img.cofynd.com/images/original/7f0957ea57a5ccd2605c1da7ea26f425b4a79e01.jpg',
-      'https://img.cofynd.com/images/original/871d8e049fad0c094b1c8185e59e204604039a7b.jpg'
+      '/images/bhubaneswar/41e9c9e3d52760.webp',
+      '/images/bhubaneswar/5a0b38e92a03ab.webp',
+      '/images/bhubaneswar/d862a201eb7c20.webp',
+      '/images/bhubaneswar/e1c12173ade68a.webp',
+      '/images/bhubaneswar/cfffbba09072c2.webp'
     ]
   },
   // 6. Workloop - Saheed Nagar
@@ -309,11 +309,11 @@ export const moreBhubaneshwarOfficeCards = [
     priceFormatted: '₹5,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/ee80602bf8e8da06f524f27d041336c62fd0e77e.jpg',
-      'https://img.cofynd.com/images/original/0b5b1795d0f8f62a2092c851bb964780205f13ed.jpg',
-      'https://img.cofynd.com/images/original/cb7ad182d79ed4b46a3814083b045ddd369a5a5a.jpg',
-      'https://img.cofynd.com/images/original/fd94822345e21286eff507310da71a3b5d2b9c93.jpg',
-      'https://img.cofynd.com/images/original/dc5d8e324e407a16c9e4523f26c29ed94d305b54.jpg'
+      '/images/bhubaneswar/649b4ae6411d50.webp',
+      '/images/bhubaneswar/6a241b7b7adafd.webp',
+      '/images/bhubaneswar/ab39673efbc489.webp',
+      '/images/bhubaneswar/afe7eb3cc12306.webp',
+      '/images/bhubaneswar/6fc67adae7ce20.webp'
     ]
   },
   // 7. Cowork Venue 2.0 - Satya Nagar
@@ -329,11 +329,11 @@ export const moreBhubaneshwarOfficeCards = [
     priceFormatted: '₹5,500 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/fa63fc66e31d7ef422dc903ce05cf0cea19542f8.jpg',
-      'https://img.cofynd.com/images/original/6afef68f12f588690db97e8fd05a7a3c50b2ff80.jpg',
-      'https://img.cofynd.com/images/original/b9460083d9b2ee68815c0ff2d48014cb7daf5156.jpg',
-      'https://img.cofynd.com/images/original/812f385bdc570b381c34d3e7999eeafdec868d1b.jpg',
-      'https://img.cofynd.com/images/original/572159e72a1bfa7194941f5ee2e9e02dc9908cf6.jpg'
+      '/images/bhubaneswar/40d1b66cba6851.webp',
+      '/images/bhubaneswar/9d5ded2769c7b7.webp',
+      '/images/bhubaneswar/83427e815a4875.webp',
+      '/images/bhubaneswar/e46c1d2c42fd43.webp',
+      '/images/bhubaneswar/53617070671094.webp'
     ]
   },
   // 8. Cowork Venue - Saheed Nagar
@@ -349,11 +349,11 @@ export const moreBhubaneshwarOfficeCards = [
     priceFormatted: '₹5,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/0ea568cb2c00d93bd81418c74becd82bf71bddea.jpg',
-      'https://img.cofynd.com/images/original/602ba8f2c2d79c7f6c774a4217e1b090224b841a.jpg',
-      'https://img.cofynd.com/images/original/11d8c7f19a5cb8ef2ea10a44034524b28e3f7764.jpg',
-      'https://img.cofynd.com/images/original/60393368b8ec65ac94587d54ae3234738fcd1e91.jpg',
-      'https://img.cofynd.com/images/original/a569661bf5d71fb9fddf40a054e272dca02564b6.jpg'
+      '/images/bhubaneswar/1484d2fb2f99ea.webp',
+      '/images/bhubaneswar/6f3eeef56878c8.webp',
+      '/images/bhubaneswar/d94ab6366a9b58.webp',
+      '/images/bhubaneswar/d27b762b4365bf.webp',
+      '/images/bhubaneswar/a67b6e6cd5ffa8.webp'
     ]
   }
 ];
@@ -363,7 +363,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 // Content of the "Customized office solutions for your team" banner (title, feature list, button, background photo).
@@ -376,7 +376,7 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 // Content of the "Still not able to find coworking space?" banner (title, subtitle, button, background photo).
@@ -384,7 +384,7 @@ export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // Pagination settings: total number of pages and the page that opens first.
@@ -417,11 +417,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/4ac2b4d7c9300038d8cf2d065db2ac6056e16464.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0189be5c1405b623776c3b4c663f5c54edb99aad.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5b9af1d04728167c3d315b7dbfcd256de56e803b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/096598f55eafa170cc03469c58170f2f1673dcb8.webp",
-        "https://img.cofynd.com/images/latest_images_2024/625240636c2ebdd03c98c6b4ec78bed5e2808fa0.webp"
+        "/images/bhubaneswar/4dd4ed80d675dd.webp",
+        "/images/bhubaneswar/56c263256f64b1.webp",
+        "/images/bhubaneswar/5587bb07b0b762.webp",
+        "/images/bhubaneswar/f24c92ffae48de.webp",
+        "/images/bhubaneswar/ef49e4fc34eb24.webp"
       ]
     },
     // 2. Mo Cowork Studio - Saheed Nagar
@@ -437,11 +437,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/096598f55eafa170cc03469c58170f2f1673dcb8.webp",
-        "https://img.cofynd.com/images/latest_images_2024/625240636c2ebdd03c98c6b4ec78bed5e2808fa0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/748d8ddca83104e67b802cdc57285ef49752cd11.webp",
-        "https://img.cofynd.com/images/latest_images_2024/402b108415bb8152dc5a7685919b16b8c32aa9bf.webp",
-        "https://img.cofynd.com/images/latest_images_2024/baf5ef0ed28a4ddba6d7ea5635ab90f3c1b8ad86.webp"
+        "/images/bhubaneswar/f24c92ffae48de.webp",
+        "/images/bhubaneswar/ef49e4fc34eb24.webp",
+        "/images/bhubaneswar/b89262b0ff000e.webp",
+        "/images/bhubaneswar/aa5987e2890229.webp",
+        "/images/bhubaneswar/5c6f29b59738e0.webp"
       ]
     },
     // 3. Co-Office Hub Saheed Nagar - Saheed Nagar
@@ -457,11 +457,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,200 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/402b108415bb8152dc5a7685919b16b8c32aa9bf.webp",
-        "https://img.cofynd.com/images/latest_images_2024/baf5ef0ed28a4ddba6d7ea5635ab90f3c1b8ad86.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f326d1954361f3929724afbb62b6001a9b9c416d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/1c78294fce7c48dbdba4deb28fc9f04780caca7d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/3f51ab64aafbb3a0ac6f5de97a116acfec0486fc.webp"
+        "/images/bhubaneswar/aa5987e2890229.webp",
+        "/images/bhubaneswar/5c6f29b59738e0.webp",
+        "/images/bhubaneswar/4eab775f0a4556.webp",
+        "/images/bhubaneswar/58f2bd1ee69db7.webp",
+        "/images/bhubaneswar/9712b89ed3a6c8.webp"
       ]
     },
     // 4. WorkSpace Central Janpath - Saheed Nagar
@@ -477,11 +477,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/1c78294fce7c48dbdba4deb28fc9f04780caca7d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/3f51ab64aafbb3a0ac6f5de97a116acfec0486fc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4be871eac445732392cfc3d28f4e6f18a099e549.webp",
-        "https://img.cofynd.com/images/latest_images_2024/88476f5ddd7abbe5a7e3e377e1ae07d91eed69a9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4f2f1ddcc298724970bdd1f173d4c393e7ef5bc9.webp"
+        "/images/bhubaneswar/58f2bd1ee69db7.webp",
+        "/images/bhubaneswar/9712b89ed3a6c8.webp",
+        "/images/bhubaneswar/803fd245b51e38.webp",
+        "/images/bhubaneswar/514c3a97878d58.webp",
+        "/images/bhubaneswar/df4d54c5363665.webp"
       ]
     },
     // 5. Startup Nest Saheed Nagar - Saheed Nagar
@@ -497,11 +497,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,800 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/88476f5ddd7abbe5a7e3e377e1ae07d91eed69a9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4f2f1ddcc298724970bdd1f173d4c393e7ef5bc9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/57afbe7d454ed24c39a0090c308bef138df9c726.webp",
-        "https://img.cofynd.com/images/latest_images_2024/141f87c7356ec8134537b37d9d8c9fbb0dd67a04.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8b9878a429647ec0413ddd87987021a013926af4.webp"
+        "/images/bhubaneswar/514c3a97878d58.webp",
+        "/images/bhubaneswar/df4d54c5363665.webp",
+        "/images/bhubaneswar/13f9454db2d5b5.webp",
+        "/images/bhubaneswar/dd4be82f3dd67a.webp",
+        "/images/bhubaneswar/8167c45e10f129.webp"
       ]
     },
     // 6. Prime Coworking Hub - Saheed Nagar
@@ -517,11 +517,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/141f87c7356ec8134537b37d9d8c9fbb0dd67a04.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8b9878a429647ec0413ddd87987021a013926af4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/80bdf6bd88a5bb41fba070238747d40dd606e36b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/43ea5ab9e05543b88836ed8eebe9a622fd581c78.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9c761ce4f2ca4eb077872eb1f8979edd7e36df0a.webp"
+        "/images/bhubaneswar/dd4be82f3dd67a.webp",
+        "/images/bhubaneswar/8167c45e10f129.webp",
+        "/images/bhubaneswar/61219a2f9e40b1.webp",
+        "/images/bhubaneswar/9245cf0e10f28e.webp",
+        "/images/bhubaneswar/c1557465a2692d.webp"
       ]
     },
     // 7. Elite Business Centre - Saheed Nagar
@@ -537,11 +537,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/43ea5ab9e05543b88836ed8eebe9a622fd581c78.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9c761ce4f2ca4eb077872eb1f8979edd7e36df0a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7fc91c9d6dd88326a8f3f535e537aa1026d60fac.webp",
-        "https://img.cofynd.com/images/latest_images_2024/43056402f0efdeff8193d255d19fb9a19c128bc5.webp",
-        "https://img.cofynd.com/images/original/6237a8b2582b03922d4560a7895cffae2b03e55f.jpg"
+        "/images/bhubaneswar/9245cf0e10f28e.webp",
+        "/images/bhubaneswar/c1557465a2692d.webp",
+        "/images/bhubaneswar/54853eef9e9c0e.webp",
+        "/images/bhubaneswar/11906ff41590f3.webp",
+        "/images/bhubaneswar/f008fb884cc9db.webp"
       ]
     },
     // 8. Synergy Coworking Studio - Saheed Nagar
@@ -557,11 +557,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,400 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/43056402f0efdeff8193d255d19fb9a19c128bc5.webp",
-        "https://img.cofynd.com/images/original/6237a8b2582b03922d4560a7895cffae2b03e55f.jpg",
-        "https://img.cofynd.com/images/original/05510bfd063e88da6435bccb2ef76a7ab8f9e7d0.jpg",
-        "https://img.cofynd.com/images/original/20149115d84c919c1f32f24f1c299f652f465f6a.jpg",
-        "https://img.cofynd.com/images/original/4a81c027a35d48fa7cde1df66901205091b48308.jpg"
+        "/images/bhubaneswar/11906ff41590f3.webp",
+        "/images/bhubaneswar/f008fb884cc9db.webp",
+        "/images/bhubaneswar/ed548ca51147e3.webp",
+        "/images/bhubaneswar/59b05f021415a1.webp",
+        "/images/bhubaneswar/a2cf80a96de531.webp"
       ]
     },
     // 9. Sprout Coworking Spaces - Saheed Nagar
@@ -577,11 +577,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/20149115d84c919c1f32f24f1c299f652f465f6a.jpg",
-        "https://img.cofynd.com/images/original/4a81c027a35d48fa7cde1df66901205091b48308.jpg",
-        "https://img.cofynd.com/images/original/ecf2a572bb1015ece065200882c869751d186a31.jpg",
-        "https://img.cofynd.com/images/original/6d451e81f76913b266892b77c6474c9f9fcbde05.jpg",
-        "https://img.cofynd.com/images/original/d217230f84cdbf6bfe173f951045cb442032ef4c.jpg"
+        "/images/bhubaneswar/59b05f021415a1.webp",
+        "/images/bhubaneswar/a2cf80a96de531.webp",
+        "/images/bhubaneswar/e6324768bc7693.webp",
+        "/images/bhubaneswar/287f9eb4bf6f0b.webp",
+        "/images/bhubaneswar/37c639d9d63cf4.webp"
       ]
     },
     // 10. Nexus Workspaces Janpath - Saheed Nagar
@@ -597,11 +597,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,200 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/6d451e81f76913b266892b77c6474c9f9fcbde05.jpg",
-        "https://img.cofynd.com/images/original/d217230f84cdbf6bfe173f951045cb442032ef4c.jpg",
-        "https://img.cofynd.com/images/original/82bdad1bb48908ef44a53e8e1bc0565a17f9643b.jpg",
-        "https://img.cofynd.com/images/original/12d939ec092ac12db73db544fd1d87386bb4743c.jpg",
-        "https://img.cofynd.com/images/original/7d06c56f64fcb96e37cf1609ed0c38fb1e3ecce4.jpg"
+        "/images/bhubaneswar/287f9eb4bf6f0b.webp",
+        "/images/bhubaneswar/37c639d9d63cf4.webp",
+        "/images/bhubaneswar/8f61fd7adc5db7.webp",
+        "/images/bhubaneswar/f72bebd1ebb980.webp",
+        "/images/bhubaneswar/c1cadcea462219.webp"
       ]
     }
   ],
@@ -620,11 +620,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/12d939ec092ac12db73db544fd1d87386bb4743c.jpg",
-        "https://img.cofynd.com/images/original/7d06c56f64fcb96e37cf1609ed0c38fb1e3ecce4.jpg",
-        "https://img.cofynd.com/images/original/29687d497402ad2a3371c2b568abe7278bc78313.jpg",
-        "https://img.cofynd.com/images/original/742ef94645ba7614b922b872fe6fb57f239d5170.jpg",
-        "https://img.cofynd.com/images/original/dcbbcb2b331c6a65b45ff1fc354987c61dccacec.jpg"
+        "/images/bhubaneswar/f72bebd1ebb980.webp",
+        "/images/bhubaneswar/c1cadcea462219.webp",
+        "/images/bhubaneswar/7bcff5cded0eab.webp",
+        "/images/bhubaneswar/adffd7f61a49a2.webp",
+        "/images/bhubaneswar/ef51b7c2cdce59.webp"
       ]
     },
     // 12. AKASA Coworking - Patia
@@ -640,11 +640,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/742ef94645ba7614b922b872fe6fb57f239d5170.jpg",
-        "https://img.cofynd.com/images/original/dcbbcb2b331c6a65b45ff1fc354987c61dccacec.jpg",
-        "https://img.cofynd.com/images/original/a2e7b88a4e40f6356bbaff92572d36a7634bce88.jpg",
-        "https://img.cofynd.com/images/original/f47f14fe1218494df26fd8d2c636eecc3f13d489.jpg",
-        "https://img.cofynd.com/images/original/2e24d8cefd639c1b8b4e8ffc45176d317d48b50f.jpg"
+        "/images/bhubaneswar/adffd7f61a49a2.webp",
+        "/images/bhubaneswar/ef51b7c2cdce59.webp",
+        "/images/bhubaneswar/a0190d65bd7734.webp",
+        "/images/bhubaneswar/6de97e7c01cc98.webp",
+        "/images/bhubaneswar/acc381465acc60.webp"
       ]
     },
     // 13. The Space Yard - Patia
@@ -660,11 +660,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/f47f14fe1218494df26fd8d2c636eecc3f13d489.jpg",
-        "https://img.cofynd.com/images/original/2e24d8cefd639c1b8b4e8ffc45176d317d48b50f.jpg",
-        "https://img.cofynd.com/images/original/fd5fa5ae02a2f0dcb2c861b9edb9213dfeedff77.jpg",
-        "https://img.cofynd.com/images/original/fd7acc56bfcb83146ba22826d1dc859541cc2164.jpg",
-        "https://img.cofynd.com/images/original/137c7fe488e0554507f87425221ba9f2f17e72d5.jpg"
+        "/images/bhubaneswar/6de97e7c01cc98.webp",
+        "/images/bhubaneswar/acc381465acc60.webp",
+        "/images/bhubaneswar/9c4810d36f77f8.webp",
+        "/images/bhubaneswar/f953bf7cabb987.webp",
+        "/images/bhubaneswar/cd292a61f6d73f.webp"
       ]
     },
     // 14. Regus DLF Cybercity - Patia
@@ -680,11 +680,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/fd7acc56bfcb83146ba22826d1dc859541cc2164.jpg",
-        "https://img.cofynd.com/images/original/137c7fe488e0554507f87425221ba9f2f17e72d5.jpg",
-        "https://img.cofynd.com/images/original/7977c7ef58fd94b47d6601e18e8ca79967489e3b.jpg",
-        "https://img.cofynd.com/images/original/0f1ebfe029fa6c4b816d244aec63f66699c9df13.jpg",
-        "https://img.cofynd.com/images/original/a66b445acc0289ae0963ad538d0746493fd8d63e.jpg"
+        "/images/bhubaneswar/f953bf7cabb987.webp",
+        "/images/bhubaneswar/cd292a61f6d73f.webp",
+        "/images/bhubaneswar/f3c3375fe4889f.webp",
+        "/images/bhubaneswar/41e9c9e3d52760.webp",
+        "/images/bhubaneswar/5a0b38e92a03ab.webp"
       ]
     },
     // 15. O-Hub Incubation Hub - Patia
@@ -700,11 +700,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/0f1ebfe029fa6c4b816d244aec63f66699c9df13.jpg",
-        "https://img.cofynd.com/images/original/a66b445acc0289ae0963ad538d0746493fd8d63e.jpg",
-        "https://img.cofynd.com/images/original/1703440355547dcef25292b55f25574d3b3a3e8f.jpg",
-        "https://img.cofynd.com/images/original/7f0957ea57a5ccd2605c1da7ea26f425b4a79e01.jpg",
-        "https://img.cofynd.com/images/original/871d8e049fad0c094b1c8185e59e204604039a7b.jpg"
+        "/images/bhubaneswar/41e9c9e3d52760.webp",
+        "/images/bhubaneswar/5a0b38e92a03ab.webp",
+        "/images/bhubaneswar/d862a201eb7c20.webp",
+        "/images/bhubaneswar/e1c12173ade68a.webp",
+        "/images/bhubaneswar/cfffbba09072c2.webp"
       ]
     },
     // 16. Workspace Infocity - Patia
@@ -720,11 +720,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/7f0957ea57a5ccd2605c1da7ea26f425b4a79e01.jpg",
-        "https://img.cofynd.com/images/original/871d8e049fad0c094b1c8185e59e204604039a7b.jpg",
-        "https://img.cofynd.com/images/original/ee80602bf8e8da06f524f27d041336c62fd0e77e.jpg",
-        "https://img.cofynd.com/images/original/0b5b1795d0f8f62a2092c851bb964780205f13ed.jpg",
-        "https://img.cofynd.com/images/original/cb7ad182d79ed4b46a3814083b045ddd369a5a5a.jpg"
+        "/images/bhubaneswar/e1c12173ade68a.webp",
+        "/images/bhubaneswar/cfffbba09072c2.webp",
+        "/images/bhubaneswar/649b4ae6411d50.webp",
+        "/images/bhubaneswar/6a241b7b7adafd.webp",
+        "/images/bhubaneswar/ab39673efbc489.webp"
       ]
     },
     // 17. Co-Work DLF Plaza - Patia
@@ -740,11 +740,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/0b5b1795d0f8f62a2092c851bb964780205f13ed.jpg",
-        "https://img.cofynd.com/images/original/cb7ad182d79ed4b46a3814083b045ddd369a5a5a.jpg",
-        "https://img.cofynd.com/images/original/fd94822345e21286eff507310da71a3b5d2b9c93.jpg",
-        "https://img.cofynd.com/images/original/dc5d8e324e407a16c9e4523f26c29ed94d305b54.jpg",
-        "https://img.cofynd.com/images/original/fa63fc66e31d7ef422dc903ce05cf0cea19542f8.jpg"
+        "/images/bhubaneswar/6a241b7b7adafd.webp",
+        "/images/bhubaneswar/ab39673efbc489.webp",
+        "/images/bhubaneswar/afe7eb3cc12306.webp",
+        "/images/bhubaneswar/6fc67adae7ce20.webp",
+        "/images/bhubaneswar/40d1b66cba6851.webp"
       ]
     },
     // 18. TechHub Coworking - Patia
@@ -760,11 +760,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,800 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/dc5d8e324e407a16c9e4523f26c29ed94d305b54.jpg",
-        "https://img.cofynd.com/images/original/fa63fc66e31d7ef422dc903ce05cf0cea19542f8.jpg",
-        "https://img.cofynd.com/images/original/6afef68f12f588690db97e8fd05a7a3c50b2ff80.jpg",
-        "https://img.cofynd.com/images/original/b9460083d9b2ee68815c0ff2d48014cb7daf5156.jpg",
-        "https://img.cofynd.com/images/original/812f385bdc570b381c34d3e7999eeafdec868d1b.jpg"
+        "/images/bhubaneswar/6fc67adae7ce20.webp",
+        "/images/bhubaneswar/40d1b66cba6851.webp",
+        "/images/bhubaneswar/9d5ded2769c7b7.webp",
+        "/images/bhubaneswar/83427e815a4875.webp",
+        "/images/bhubaneswar/e46c1d2c42fd43.webp"
       ]
     },
     // 19. Innov8 Space Patia - Patia
@@ -780,11 +780,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,200 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/b9460083d9b2ee68815c0ff2d48014cb7daf5156.jpg",
-        "https://img.cofynd.com/images/original/812f385bdc570b381c34d3e7999eeafdec868d1b.jpg",
-        "https://img.cofynd.com/images/original/572159e72a1bfa7194941f5ee2e9e02dc9908cf6.jpg",
-        "https://img.cofynd.com/images/original/0ea568cb2c00d93bd81418c74becd82bf71bddea.jpg",
-        "https://img.cofynd.com/images/original/602ba8f2c2d79c7f6c774a4217e1b090224b841a.jpg"
+        "/images/bhubaneswar/83427e815a4875.webp",
+        "/images/bhubaneswar/e46c1d2c42fd43.webp",
+        "/images/bhubaneswar/53617070671094.webp",
+        "/images/bhubaneswar/1484d2fb2f99ea.webp",
+        "/images/bhubaneswar/6f3eeef56878c8.webp"
       ]
     },
     // 20. Venture Park Hub - Patia
@@ -800,11 +800,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/acc89c23fe94bdf0ced021920b36d61e30682f59.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9e9585c88109215bc547944034e4d521223e6307.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4ac2b4d7c9300038d8cf2d065db2ac6056e16464.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0189be5c1405b623776c3b4c663f5c54edb99aad.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5b9af1d04728167c3d315b7dbfcd256de56e803b.webp"
+        "/images/bhubaneswar/70cfa2d28afbf2.webp",
+        "/images/bhubaneswar/bb8a94345a4e06.webp",
+        "/images/bhubaneswar/4dd4ed80d675dd.webp",
+        "/images/bhubaneswar/56c263256f64b1.webp",
+        "/images/bhubaneswar/5587bb07b0b762.webp"
       ]
     }
   ],
@@ -823,11 +823,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/0189be5c1405b623776c3b4c663f5c54edb99aad.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5b9af1d04728167c3d315b7dbfcd256de56e803b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/096598f55eafa170cc03469c58170f2f1673dcb8.webp",
-        "https://img.cofynd.com/images/latest_images_2024/625240636c2ebdd03c98c6b4ec78bed5e2808fa0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/748d8ddca83104e67b802cdc57285ef49752cd11.webp"
+        "/images/bhubaneswar/56c263256f64b1.webp",
+        "/images/bhubaneswar/5587bb07b0b762.webp",
+        "/images/bhubaneswar/f24c92ffae48de.webp",
+        "/images/bhubaneswar/ef49e4fc34eb24.webp",
+        "/images/bhubaneswar/b89262b0ff000e.webp"
       ]
     },
     // 22. ProWork Studio - Satya Nagar
@@ -843,11 +843,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/625240636c2ebdd03c98c6b4ec78bed5e2808fa0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/748d8ddca83104e67b802cdc57285ef49752cd11.webp",
-        "https://img.cofynd.com/images/latest_images_2024/402b108415bb8152dc5a7685919b16b8c32aa9bf.webp",
-        "https://img.cofynd.com/images/latest_images_2024/baf5ef0ed28a4ddba6d7ea5635ab90f3c1b8ad86.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f326d1954361f3929724afbb62b6001a9b9c416d.webp"
+        "/images/bhubaneswar/ef49e4fc34eb24.webp",
+        "/images/bhubaneswar/b89262b0ff000e.webp",
+        "/images/bhubaneswar/aa5987e2890229.webp",
+        "/images/bhubaneswar/5c6f29b59738e0.webp",
+        "/images/bhubaneswar/4eab775f0a4556.webp"
       ]
     },
     // 23. The Loft Cowork - Satya Nagar
@@ -863,11 +863,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,800 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/baf5ef0ed28a4ddba6d7ea5635ab90f3c1b8ad86.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f326d1954361f3929724afbb62b6001a9b9c416d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/1c78294fce7c48dbdba4deb28fc9f04780caca7d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/3f51ab64aafbb3a0ac6f5de97a116acfec0486fc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4be871eac445732392cfc3d28f4e6f18a099e549.webp"
+        "/images/bhubaneswar/5c6f29b59738e0.webp",
+        "/images/bhubaneswar/4eab775f0a4556.webp",
+        "/images/bhubaneswar/58f2bd1ee69db7.webp",
+        "/images/bhubaneswar/9712b89ed3a6c8.webp",
+        "/images/bhubaneswar/803fd245b51e38.webp"
       ]
     },
     // 24. Urban Desk Satya Nagar - Satya Nagar
@@ -883,11 +883,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,200 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/3f51ab64aafbb3a0ac6f5de97a116acfec0486fc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4be871eac445732392cfc3d28f4e6f18a099e549.webp",
-        "https://img.cofynd.com/images/latest_images_2024/88476f5ddd7abbe5a7e3e377e1ae07d91eed69a9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4f2f1ddcc298724970bdd1f173d4c393e7ef5bc9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/57afbe7d454ed24c39a0090c308bef138df9c726.webp"
+        "/images/bhubaneswar/9712b89ed3a6c8.webp",
+        "/images/bhubaneswar/803fd245b51e38.webp",
+        "/images/bhubaneswar/514c3a97878d58.webp",
+        "/images/bhubaneswar/df4d54c5363665.webp",
+        "/images/bhubaneswar/13f9454db2d5b5.webp"
       ]
     },
     // 25. Capital Cowork Hub - Satya Nagar
@@ -903,11 +903,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/4f2f1ddcc298724970bdd1f173d4c393e7ef5bc9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/57afbe7d454ed24c39a0090c308bef138df9c726.webp",
-        "https://img.cofynd.com/images/latest_images_2024/141f87c7356ec8134537b37d9d8c9fbb0dd67a04.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8b9878a429647ec0413ddd87987021a013926af4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/80bdf6bd88a5bb41fba070238747d40dd606e36b.webp"
+        "/images/bhubaneswar/df4d54c5363665.webp",
+        "/images/bhubaneswar/13f9454db2d5b5.webp",
+        "/images/bhubaneswar/dd4be82f3dd67a.webp",
+        "/images/bhubaneswar/8167c45e10f129.webp",
+        "/images/bhubaneswar/61219a2f9e40b1.webp"
       ]
     },
     // 26. Hive Workspaces - Satya Nagar
@@ -923,11 +923,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,600 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/8b9878a429647ec0413ddd87987021a013926af4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/80bdf6bd88a5bb41fba070238747d40dd606e36b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/43ea5ab9e05543b88836ed8eebe9a622fd581c78.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9c761ce4f2ca4eb077872eb1f8979edd7e36df0a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7fc91c9d6dd88326a8f3f535e537aa1026d60fac.webp"
+        "/images/bhubaneswar/8167c45e10f129.webp",
+        "/images/bhubaneswar/61219a2f9e40b1.webp",
+        "/images/bhubaneswar/9245cf0e10f28e.webp",
+        "/images/bhubaneswar/c1557465a2692d.webp",
+        "/images/bhubaneswar/54853eef9e9c0e.webp"
       ]
     },
     // 27. SmartSpace Studio - Satya Nagar
@@ -943,11 +943,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,300 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/9c761ce4f2ca4eb077872eb1f8979edd7e36df0a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7fc91c9d6dd88326a8f3f535e537aa1026d60fac.webp",
-        "https://img.cofynd.com/images/latest_images_2024/43056402f0efdeff8193d255d19fb9a19c128bc5.webp",
-        "https://img.cofynd.com/images/original/6237a8b2582b03922d4560a7895cffae2b03e55f.jpg",
-        "https://img.cofynd.com/images/original/05510bfd063e88da6435bccb2ef76a7ab8f9e7d0.jpg"
+        "/images/bhubaneswar/c1557465a2692d.webp",
+        "/images/bhubaneswar/54853eef9e9c0e.webp",
+        "/images/bhubaneswar/11906ff41590f3.webp",
+        "/images/bhubaneswar/f008fb884cc9db.webp",
+        "/images/bhubaneswar/ed548ca51147e3.webp"
       ]
     },
     // 28. Genesis Cowork - Satya Nagar
@@ -963,11 +963,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,200 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/6237a8b2582b03922d4560a7895cffae2b03e55f.jpg",
-        "https://img.cofynd.com/images/original/05510bfd063e88da6435bccb2ef76a7ab8f9e7d0.jpg",
-        "https://img.cofynd.com/images/original/20149115d84c919c1f32f24f1c299f652f465f6a.jpg",
-        "https://img.cofynd.com/images/original/4a81c027a35d48fa7cde1df66901205091b48308.jpg",
-        "https://img.cofynd.com/images/original/ecf2a572bb1015ece065200882c869751d186a31.jpg"
+        "/images/bhubaneswar/f008fb884cc9db.webp",
+        "/images/bhubaneswar/ed548ca51147e3.webp",
+        "/images/bhubaneswar/59b05f021415a1.webp",
+        "/images/bhubaneswar/a2cf80a96de531.webp",
+        "/images/bhubaneswar/e6324768bc7693.webp"
       ]
     },
     // 29. Focus Co-working - Satya Nagar
@@ -983,11 +983,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,900 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/4a81c027a35d48fa7cde1df66901205091b48308.jpg",
-        "https://img.cofynd.com/images/original/ecf2a572bb1015ece065200882c869751d186a31.jpg",
-        "https://img.cofynd.com/images/original/6d451e81f76913b266892b77c6474c9f9fcbde05.jpg",
-        "https://img.cofynd.com/images/original/d217230f84cdbf6bfe173f951045cb442032ef4c.jpg",
-        "https://img.cofynd.com/images/original/82bdad1bb48908ef44a53e8e1bc0565a17f9643b.jpg"
+        "/images/bhubaneswar/a2cf80a96de531.webp",
+        "/images/bhubaneswar/e6324768bc7693.webp",
+        "/images/bhubaneswar/287f9eb4bf6f0b.webp",
+        "/images/bhubaneswar/37c639d9d63cf4.webp",
+        "/images/bhubaneswar/8f61fd7adc5db7.webp"
       ]
     },
     // 30. Venture Desk Hub - Satya Nagar
@@ -1003,11 +1003,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/d217230f84cdbf6bfe173f951045cb442032ef4c.jpg",
-        "https://img.cofynd.com/images/original/82bdad1bb48908ef44a53e8e1bc0565a17f9643b.jpg",
-        "https://img.cofynd.com/images/original/12d939ec092ac12db73db544fd1d87386bb4743c.jpg",
-        "https://img.cofynd.com/images/original/7d06c56f64fcb96e37cf1609ed0c38fb1e3ecce4.jpg",
-        "https://img.cofynd.com/images/original/29687d497402ad2a3371c2b568abe7278bc78313.jpg"
+        "/images/bhubaneswar/37c639d9d63cf4.webp",
+        "/images/bhubaneswar/8f61fd7adc5db7.webp",
+        "/images/bhubaneswar/f72bebd1ebb980.webp",
+        "/images/bhubaneswar/c1cadcea462219.webp",
+        "/images/bhubaneswar/7bcff5cded0eab.webp"
       ]
     }
   ],
@@ -1026,11 +1026,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/7d06c56f64fcb96e37cf1609ed0c38fb1e3ecce4.jpg",
-        "https://img.cofynd.com/images/original/29687d497402ad2a3371c2b568abe7278bc78313.jpg",
-        "https://img.cofynd.com/images/original/742ef94645ba7614b922b872fe6fb57f239d5170.jpg",
-        "https://img.cofynd.com/images/original/dcbbcb2b331c6a65b45ff1fc354987c61dccacec.jpg",
-        "https://img.cofynd.com/images/original/a2e7b88a4e40f6356bbaff92572d36a7634bce88.jpg"
+        "/images/bhubaneswar/c1cadcea462219.webp",
+        "/images/bhubaneswar/7bcff5cded0eab.webp",
+        "/images/bhubaneswar/adffd7f61a49a2.webp",
+        "/images/bhubaneswar/ef51b7c2cdce59.webp",
+        "/images/bhubaneswar/a0190d65bd7734.webp"
       ]
     },
     // 32. Exospace Nexus - Rasulgarh
@@ -1046,11 +1046,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/dcbbcb2b331c6a65b45ff1fc354987c61dccacec.jpg",
-        "https://img.cofynd.com/images/original/a2e7b88a4e40f6356bbaff92572d36a7634bce88.jpg",
-        "https://img.cofynd.com/images/original/f47f14fe1218494df26fd8d2c636eecc3f13d489.jpg",
-        "https://img.cofynd.com/images/original/2e24d8cefd639c1b8b4e8ffc45176d317d48b50f.jpg",
-        "https://img.cofynd.com/images/original/fd5fa5ae02a2f0dcb2c861b9edb9213dfeedff77.jpg"
+        "/images/bhubaneswar/ef51b7c2cdce59.webp",
+        "/images/bhubaneswar/a0190d65bd7734.webp",
+        "/images/bhubaneswar/6de97e7c01cc98.webp",
+        "/images/bhubaneswar/acc381465acc60.webp",
+        "/images/bhubaneswar/9c4810d36f77f8.webp"
       ]
     },
     // 33. Cuttack Road Coworking - Rasulgarh
@@ -1066,11 +1066,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,800 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/2e24d8cefd639c1b8b4e8ffc45176d317d48b50f.jpg",
-        "https://img.cofynd.com/images/original/fd5fa5ae02a2f0dcb2c861b9edb9213dfeedff77.jpg",
-        "https://img.cofynd.com/images/original/fd7acc56bfcb83146ba22826d1dc859541cc2164.jpg",
-        "https://img.cofynd.com/images/original/137c7fe488e0554507f87425221ba9f2f17e72d5.jpg",
-        "https://img.cofynd.com/images/original/7977c7ef58fd94b47d6601e18e8ca79967489e3b.jpg"
+        "/images/bhubaneswar/acc381465acc60.webp",
+        "/images/bhubaneswar/9c4810d36f77f8.webp",
+        "/images/bhubaneswar/f953bf7cabb987.webp",
+        "/images/bhubaneswar/cd292a61f6d73f.webp",
+        "/images/bhubaneswar/f3c3375fe4889f.webp"
       ]
     },
     // 34. Esplanade Business Studio - Rasulgarh
@@ -1086,11 +1086,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/137c7fe488e0554507f87425221ba9f2f17e72d5.jpg",
-        "https://img.cofynd.com/images/original/7977c7ef58fd94b47d6601e18e8ca79967489e3b.jpg",
-        "https://img.cofynd.com/images/original/0f1ebfe029fa6c4b816d244aec63f66699c9df13.jpg",
-        "https://img.cofynd.com/images/original/a66b445acc0289ae0963ad538d0746493fd8d63e.jpg",
-        "https://img.cofynd.com/images/original/1703440355547dcef25292b55f25574d3b3a3e8f.jpg"
+        "/images/bhubaneswar/cd292a61f6d73f.webp",
+        "/images/bhubaneswar/f3c3375fe4889f.webp",
+        "/images/bhubaneswar/41e9c9e3d52760.webp",
+        "/images/bhubaneswar/5a0b38e92a03ab.webp",
+        "/images/bhubaneswar/d862a201eb7c20.webp"
       ]
     },
     // 35. Hub 53 Workspace - Rasulgarh
@@ -1106,11 +1106,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,200 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/a66b445acc0289ae0963ad538d0746493fd8d63e.jpg",
-        "https://img.cofynd.com/images/original/1703440355547dcef25292b55f25574d3b3a3e8f.jpg",
-        "https://img.cofynd.com/images/original/7f0957ea57a5ccd2605c1da7ea26f425b4a79e01.jpg",
-        "https://img.cofynd.com/images/original/871d8e049fad0c094b1c8185e59e204604039a7b.jpg",
-        "https://img.cofynd.com/images/original/ee80602bf8e8da06f524f27d041336c62fd0e77e.jpg"
+        "/images/bhubaneswar/5a0b38e92a03ab.webp",
+        "/images/bhubaneswar/d862a201eb7c20.webp",
+        "/images/bhubaneswar/e1c12173ade68a.webp",
+        "/images/bhubaneswar/cfffbba09072c2.webp",
+        "/images/bhubaneswar/649b4ae6411d50.webp"
       ]
     },
     // 36. Dynamic Workspace - Rasulgarh
@@ -1126,11 +1126,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/871d8e049fad0c094b1c8185e59e204604039a7b.jpg",
-        "https://img.cofynd.com/images/original/ee80602bf8e8da06f524f27d041336c62fd0e77e.jpg",
-        "https://img.cofynd.com/images/original/0b5b1795d0f8f62a2092c851bb964780205f13ed.jpg",
-        "https://img.cofynd.com/images/original/cb7ad182d79ed4b46a3814083b045ddd369a5a5a.jpg",
-        "https://img.cofynd.com/images/original/fd94822345e21286eff507310da71a3b5d2b9c93.jpg"
+        "/images/bhubaneswar/cfffbba09072c2.webp",
+        "/images/bhubaneswar/649b4ae6411d50.webp",
+        "/images/bhubaneswar/6a241b7b7adafd.webp",
+        "/images/bhubaneswar/ab39673efbc489.webp",
+        "/images/bhubaneswar/afe7eb3cc12306.webp"
       ]
     },
     // 37. InnoWork Rasulgarh - Rasulgarh
@@ -1146,11 +1146,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,800 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/cb7ad182d79ed4b46a3814083b045ddd369a5a5a.jpg",
-        "https://img.cofynd.com/images/original/fd94822345e21286eff507310da71a3b5d2b9c93.jpg",
-        "https://img.cofynd.com/images/original/dc5d8e324e407a16c9e4523f26c29ed94d305b54.jpg",
-        "https://img.cofynd.com/images/original/fa63fc66e31d7ef422dc903ce05cf0cea19542f8.jpg",
-        "https://img.cofynd.com/images/original/6afef68f12f588690db97e8fd05a7a3c50b2ff80.jpg"
+        "/images/bhubaneswar/ab39673efbc489.webp",
+        "/images/bhubaneswar/afe7eb3cc12306.webp",
+        "/images/bhubaneswar/6fc67adae7ce20.webp",
+        "/images/bhubaneswar/40d1b66cba6851.webp",
+        "/images/bhubaneswar/9d5ded2769c7b7.webp"
       ]
     },
     // 38. Apex Coworking - Rasulgarh
@@ -1166,11 +1166,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,200 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/fa63fc66e31d7ef422dc903ce05cf0cea19542f8.jpg",
-        "https://img.cofynd.com/images/original/6afef68f12f588690db97e8fd05a7a3c50b2ff80.jpg",
-        "https://img.cofynd.com/images/original/b9460083d9b2ee68815c0ff2d48014cb7daf5156.jpg",
-        "https://img.cofynd.com/images/original/812f385bdc570b381c34d3e7999eeafdec868d1b.jpg",
-        "https://img.cofynd.com/images/original/572159e72a1bfa7194941f5ee2e9e02dc9908cf6.jpg"
+        "/images/bhubaneswar/40d1b66cba6851.webp",
+        "/images/bhubaneswar/9d5ded2769c7b7.webp",
+        "/images/bhubaneswar/83427e815a4875.webp",
+        "/images/bhubaneswar/e46c1d2c42fd43.webp",
+        "/images/bhubaneswar/53617070671094.webp"
       ]
     },
     // 39. Metro Workspace Rasulgarh - Rasulgarh
@@ -1186,11 +1186,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,100 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/812f385bdc570b381c34d3e7999eeafdec868d1b.jpg",
-        "https://img.cofynd.com/images/original/572159e72a1bfa7194941f5ee2e9e02dc9908cf6.jpg",
-        "https://img.cofynd.com/images/original/0ea568cb2c00d93bd81418c74becd82bf71bddea.jpg",
-        "https://img.cofynd.com/images/original/602ba8f2c2d79c7f6c774a4217e1b090224b841a.jpg",
-        "https://img.cofynd.com/images/original/11d8c7f19a5cb8ef2ea10a44034524b28e3f7764.jpg"
+        "/images/bhubaneswar/e46c1d2c42fd43.webp",
+        "/images/bhubaneswar/53617070671094.webp",
+        "/images/bhubaneswar/1484d2fb2f99ea.webp",
+        "/images/bhubaneswar/6f3eeef56878c8.webp",
+        "/images/bhubaneswar/d94ab6366a9b58.webp"
       ]
     },
     // 40. The Workstation Rasulgarh - Rasulgarh
@@ -1206,11 +1206,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,400 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/9e9585c88109215bc547944034e4d521223e6307.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4ac2b4d7c9300038d8cf2d065db2ac6056e16464.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0189be5c1405b623776c3b4c663f5c54edb99aad.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5b9af1d04728167c3d315b7dbfcd256de56e803b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/096598f55eafa170cc03469c58170f2f1673dcb8.webp"
+        "/images/bhubaneswar/bb8a94345a4e06.webp",
+        "/images/bhubaneswar/4dd4ed80d675dd.webp",
+        "/images/bhubaneswar/56c263256f64b1.webp",
+        "/images/bhubaneswar/5587bb07b0b762.webp",
+        "/images/bhubaneswar/f24c92ffae48de.webp"
       ]
     }
   ],
@@ -1229,11 +1229,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/5b9af1d04728167c3d315b7dbfcd256de56e803b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/096598f55eafa170cc03469c58170f2f1673dcb8.webp",
-        "https://img.cofynd.com/images/latest_images_2024/625240636c2ebdd03c98c6b4ec78bed5e2808fa0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/748d8ddca83104e67b802cdc57285ef49752cd11.webp",
-        "https://img.cofynd.com/images/latest_images_2024/402b108415bb8152dc5a7685919b16b8c32aa9bf.webp"
+        "/images/bhubaneswar/5587bb07b0b762.webp",
+        "/images/bhubaneswar/f24c92ffae48de.webp",
+        "/images/bhubaneswar/ef49e4fc34eb24.webp",
+        "/images/bhubaneswar/b89262b0ff000e.webp",
+        "/images/bhubaneswar/aa5987e2890229.webp"
       ]
     },
     // 42. Awfis Nayapalli - Nayapalli
@@ -1249,11 +1249,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/748d8ddca83104e67b802cdc57285ef49752cd11.webp",
-        "https://img.cofynd.com/images/latest_images_2024/402b108415bb8152dc5a7685919b16b8c32aa9bf.webp",
-        "https://img.cofynd.com/images/latest_images_2024/baf5ef0ed28a4ddba6d7ea5635ab90f3c1b8ad86.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f326d1954361f3929724afbb62b6001a9b9c416d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/1c78294fce7c48dbdba4deb28fc9f04780caca7d.webp"
+        "/images/bhubaneswar/b89262b0ff000e.webp",
+        "/images/bhubaneswar/aa5987e2890229.webp",
+        "/images/bhubaneswar/5c6f29b59738e0.webp",
+        "/images/bhubaneswar/4eab775f0a4556.webp",
+        "/images/bhubaneswar/58f2bd1ee69db7.webp"
       ]
     },
     // 43. Jayadev Vihar Cowork - Nayapalli
@@ -1269,11 +1269,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,200 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/f326d1954361f3929724afbb62b6001a9b9c416d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/1c78294fce7c48dbdba4deb28fc9f04780caca7d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/3f51ab64aafbb3a0ac6f5de97a116acfec0486fc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4be871eac445732392cfc3d28f4e6f18a099e549.webp",
-        "https://img.cofynd.com/images/latest_images_2024/88476f5ddd7abbe5a7e3e377e1ae07d91eed69a9.webp"
+        "/images/bhubaneswar/4eab775f0a4556.webp",
+        "/images/bhubaneswar/58f2bd1ee69db7.webp",
+        "/images/bhubaneswar/9712b89ed3a6c8.webp",
+        "/images/bhubaneswar/803fd245b51e38.webp",
+        "/images/bhubaneswar/514c3a97878d58.webp"
       ]
     },
     // 44. Venture Hub Nayapalli - Nayapalli
@@ -1289,11 +1289,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/4be871eac445732392cfc3d28f4e6f18a099e549.webp",
-        "https://img.cofynd.com/images/latest_images_2024/88476f5ddd7abbe5a7e3e377e1ae07d91eed69a9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4f2f1ddcc298724970bdd1f173d4c393e7ef5bc9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/57afbe7d454ed24c39a0090c308bef138df9c726.webp",
-        "https://img.cofynd.com/images/latest_images_2024/141f87c7356ec8134537b37d9d8c9fbb0dd67a04.webp"
+        "/images/bhubaneswar/803fd245b51e38.webp",
+        "/images/bhubaneswar/514c3a97878d58.webp",
+        "/images/bhubaneswar/df4d54c5363665.webp",
+        "/images/bhubaneswar/13f9454db2d5b5.webp",
+        "/images/bhubaneswar/dd4be82f3dd67a.webp"
       ]
     },
     // 45. FlexiWork Studio - Nayapalli
@@ -1309,11 +1309,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,800 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/57afbe7d454ed24c39a0090c308bef138df9c726.webp",
-        "https://img.cofynd.com/images/latest_images_2024/141f87c7356ec8134537b37d9d8c9fbb0dd67a04.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8b9878a429647ec0413ddd87987021a013926af4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/80bdf6bd88a5bb41fba070238747d40dd606e36b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/43ea5ab9e05543b88836ed8eebe9a622fd581c78.webp"
+        "/images/bhubaneswar/13f9454db2d5b5.webp",
+        "/images/bhubaneswar/dd4be82f3dd67a.webp",
+        "/images/bhubaneswar/8167c45e10f129.webp",
+        "/images/bhubaneswar/61219a2f9e40b1.webp",
+        "/images/bhubaneswar/9245cf0e10f28e.webp"
       ]
     },
     // 46. Regus Nayapalli - Nayapalli
@@ -1329,11 +1329,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,200 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/80bdf6bd88a5bb41fba070238747d40dd606e36b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/43ea5ab9e05543b88836ed8eebe9a622fd581c78.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9c761ce4f2ca4eb077872eb1f8979edd7e36df0a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7fc91c9d6dd88326a8f3f535e537aa1026d60fac.webp",
-        "https://img.cofynd.com/images/latest_images_2024/43056402f0efdeff8193d255d19fb9a19c128bc5.webp"
+        "/images/bhubaneswar/61219a2f9e40b1.webp",
+        "/images/bhubaneswar/9245cf0e10f28e.webp",
+        "/images/bhubaneswar/c1557465a2692d.webp",
+        "/images/bhubaneswar/54853eef9e9c0e.webp",
+        "/images/bhubaneswar/11906ff41590f3.webp"
       ]
     },
     // 47. Co-Work Hub Nayapalli - Nayapalli
@@ -1349,11 +1349,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,400 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/7fc91c9d6dd88326a8f3f535e537aa1026d60fac.webp",
-        "https://img.cofynd.com/images/latest_images_2024/43056402f0efdeff8193d255d19fb9a19c128bc5.webp",
-        "https://img.cofynd.com/images/original/6237a8b2582b03922d4560a7895cffae2b03e55f.jpg",
-        "https://img.cofynd.com/images/original/05510bfd063e88da6435bccb2ef76a7ab8f9e7d0.jpg",
-        "https://img.cofynd.com/images/original/20149115d84c919c1f32f24f1c299f652f465f6a.jpg"
+        "/images/bhubaneswar/54853eef9e9c0e.webp",
+        "/images/bhubaneswar/11906ff41590f3.webp",
+        "/images/bhubaneswar/f008fb884cc9db.webp",
+        "/images/bhubaneswar/ed548ca51147e3.webp",
+        "/images/bhubaneswar/59b05f021415a1.webp"
       ]
     },
     // 48. WorkNest IRC - Nayapalli
@@ -1369,11 +1369,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/05510bfd063e88da6435bccb2ef76a7ab8f9e7d0.jpg",
-        "https://img.cofynd.com/images/original/20149115d84c919c1f32f24f1c299f652f465f6a.jpg",
-        "https://img.cofynd.com/images/original/4a81c027a35d48fa7cde1df66901205091b48308.jpg",
-        "https://img.cofynd.com/images/original/ecf2a572bb1015ece065200882c869751d186a31.jpg",
-        "https://img.cofynd.com/images/original/6d451e81f76913b266892b77c6474c9f9fcbde05.jpg"
+        "/images/bhubaneswar/ed548ca51147e3.webp",
+        "/images/bhubaneswar/59b05f021415a1.webp",
+        "/images/bhubaneswar/a2cf80a96de531.webp",
+        "/images/bhubaneswar/e6324768bc7693.webp",
+        "/images/bhubaneswar/287f9eb4bf6f0b.webp"
       ]
     },
     // 49. Focus Point Coworking - Nayapalli
@@ -1389,11 +1389,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,600 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/ecf2a572bb1015ece065200882c869751d186a31.jpg",
-        "https://img.cofynd.com/images/original/6d451e81f76913b266892b77c6474c9f9fcbde05.jpg",
-        "https://img.cofynd.com/images/original/d217230f84cdbf6bfe173f951045cb442032ef4c.jpg",
-        "https://img.cofynd.com/images/original/82bdad1bb48908ef44a53e8e1bc0565a17f9643b.jpg",
-        "https://img.cofynd.com/images/original/12d939ec092ac12db73db544fd1d87386bb4743c.jpg"
+        "/images/bhubaneswar/e6324768bc7693.webp",
+        "/images/bhubaneswar/287f9eb4bf6f0b.webp",
+        "/images/bhubaneswar/37c639d9d63cf4.webp",
+        "/images/bhubaneswar/8f61fd7adc5db7.webp",
+        "/images/bhubaneswar/f72bebd1ebb980.webp"
       ]
     },
     // 50. Innovate Workspace Nayapalli - Nayapalli
@@ -1409,11 +1409,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/82bdad1bb48908ef44a53e8e1bc0565a17f9643b.jpg",
-        "https://img.cofynd.com/images/original/12d939ec092ac12db73db544fd1d87386bb4743c.jpg",
-        "https://img.cofynd.com/images/original/7d06c56f64fcb96e37cf1609ed0c38fb1e3ecce4.jpg",
-        "https://img.cofynd.com/images/original/29687d497402ad2a3371c2b568abe7278bc78313.jpg",
-        "https://img.cofynd.com/images/original/742ef94645ba7614b922b872fe6fb57f239d5170.jpg"
+        "/images/bhubaneswar/8f61fd7adc5db7.webp",
+        "/images/bhubaneswar/f72bebd1ebb980.webp",
+        "/images/bhubaneswar/c1cadcea462219.webp",
+        "/images/bhubaneswar/7bcff5cded0eab.webp",
+        "/images/bhubaneswar/adffd7f61a49a2.webp"
       ]
     }
   ]
@@ -1455,7 +1455,7 @@ export const topBhubaneshwarCoworkingLocations = [
     "id": "loc-saheed-nagar",
     "name": "Saheed Nagar",
     "title": "Coworking Space in Saheed Nagar",
-    "image": "https://img.cofynd.com/images/latest_images_2024/88476f5ddd7abbe5a7e3e377e1ae07d91eed69a9.webp",
+    "image": "/images/bhubaneswar/514c3a97878d58.webp",
     "ctaText": "Explore Spaces"
   },
   // 2. Patia
@@ -1463,7 +1463,7 @@ export const topBhubaneshwarCoworkingLocations = [
     "id": "loc-patia",
     "name": "Patia",
     "title": "Coworking Space in Patia",
-    "image": "https://img.cofynd.com/images/latest_images_2024/0b036df3f5905862372d78559165f6f9090dab90.webp",
+    "image": "/images/bhubaneswar/0cf79e754c7fdb.webp",
     "ctaText": "Explore Spaces"
   },
   // 3. Satya Nagar
@@ -1471,7 +1471,7 @@ export const topBhubaneshwarCoworkingLocations = [
     "id": "loc-satya-nagar",
     "name": "Satya Nagar",
     "title": "Coworking Space in Satya Nagar",
-    "image": "https://img.cofynd.com/images/original/fa63fc66e31d7ef422dc903ce05cf0cea19542f8.jpg",
+    "image": "/images/bhubaneswar/40d1b66cba6851.webp",
     "ctaText": "Explore Spaces"
   },
   // 4. Rasulgarh
@@ -1479,7 +1479,7 @@ export const topBhubaneshwarCoworkingLocations = [
     "id": "loc-rasulgarh",
     "name": "Rasulgarh",
     "title": "Coworking Space in Rasulgarh",
-    "image": "https://img.cofynd.com/images/original/6d451e81f76913b266892b77c6474c9f9fcbde05.jpg",
+    "image": "/images/bhubaneswar/287f9eb4bf6f0b.webp",
     "ctaText": "Explore Spaces"
   },
   // 5. Nayapalli
@@ -1487,7 +1487,7 @@ export const topBhubaneshwarCoworkingLocations = [
     "id": "loc-nayapalli",
     "name": "Nayapalli",
     "title": "Coworking Space in Nayapalli",
-    "image": "https://img.cofynd.com/images/original/6237a8b2582b03922d4560a7895cffae2b03e55f.jpg",
+    "image": "/images/bhubaneswar/f008fb884cc9db.webp",
     "ctaText": "Explore Spaces"
   }
 ];

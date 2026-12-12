@@ -17,7 +17,7 @@ import QuoteModal from '../../components/QuoteModal.jsx';
 const SPACES_PER_PAGE = 32;
 const SPACES_PER_SECTION = 8;
 
-const FALLBACK_IMAGE = 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80';
+const FALLBACK_IMAGE = '/images/components/99a9b342837750.webp';
 
 /**
  * Individual Coworking Space Card with isolated multi-image sliding closure mechanism

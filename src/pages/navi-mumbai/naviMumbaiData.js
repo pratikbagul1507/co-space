@@ -32,9 +32,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://www.mybranch.co.in/office/office_images/navimumbai_recp.webp',
-      'https://www.mybranch.co.in/office/office_images/navimumbai_caf.webp',
-      'https://www.mybranch.co.in/office/office_images/navimumbai_cw.webp'
+      '/images/navi-mumbai/5a04bc1127c63f.webp',
+      '/images/navi-mumbai/e58b83f4890aae.webp',
+      '/images/navi-mumbai/2458ff43555b84.webp'
     ]
   },
   {
@@ -56,9 +56,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/a6a9550d7a85bb15bce73069955c44cf_QX2K-s75aH.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/500426b9878e3e432703cf83413cf8d0_zvLP-C3_O.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/b7bedf4a786daf521261ba2f1ce586ee_QMJYw0052.JPG'
+      '/images/mumbai/e62902419d71dc.webp',
+      '/images/navi-mumbai/88480c0c72da04.webp',
+      '/images/navi-mumbai/6f3cf46179087b.webp'
     ]
   },
   {
@@ -80,7 +80,7 @@ export const naviMumbaiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/4e2f08a7165324b800e6ea4fb3f9824f_qavuCrkVUp.JPG'
+      '/images/navi-mumbai/46ce7e62d3f0ac.webp'
     ]
   },
   {
@@ -102,9 +102,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/f849b8d41c95d98c8e1e5a2a48dbb51c_ZgU2wQH6k.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/39d45d290873ca47f16613b451362c95_cK-Q3PoDm.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/a6a9550d7a85bb15bce73069955c44cf_QX2K-s75aH.JPG'
+      '/images/navi-mumbai/0925a8a2b51fde.webp',
+      '/images/navi-mumbai/2945916d460f00.webp',
+      '/images/mumbai/e62902419d71dc.webp'
     ]
   },
   {
@@ -126,9 +126,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1612256317/c51x24ovzp5yohdxgmb2.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1689670942/egn18ws3jlsrr2okrsof.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1689670942/bppp6eyutfpuglfpqhex.webp'
+      '/images/navi-mumbai/8ca978c159942f.webp',
+      '/images/navi-mumbai/253bb39c2402ff.webp',
+      '/images/navi-mumbai/4aca246eccf71d.webp'
     ]
   },
   {
@@ -150,9 +150,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1721901568/dkwa7lpnukriu46jqu9k.webp',
-      'https://ik.imagekit.io/qdesq/qdesq/f17a6c65e14746d4ccdc8929897c0208_iYdcLQ52Cc.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/28e6d227e06989d69673d3f279b48eb6_cCEjAZEtvH.jpeg'
+      '/images/navi-mumbai/3f70f11e0d974f.webp',
+      '/images/navi-mumbai/11e24116f4b2ee.webp',
+      '/images/navi-mumbai/b5c66729862cc4.webp'
     ]
   },
   {
@@ -174,8 +174,8 @@ export const naviMumbaiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/fbdfb84483e006890b5edd4111fa5a7d_P_3vq371J.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/3d07639c005d0258d021bf194c4a6488__c0tUYaV7.JPG'
+      '/images/navi-mumbai/097d91049008fe.webp',
+      '/images/navi-mumbai/acd77026a2471c.webp'
     ]
   },
   {
@@ -195,9 +195,9 @@ export const naviMumbaiSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/IMG-20230713-WA0004-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/IMG-20230713-WA0010-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/IMG-20230713-WA0012-min.jpg'
+      '/images/navi-mumbai/7e83f2a0d1fa15.webp',
+      '/images/navi-mumbai/4352746d5899e5.webp',
+      '/images/navi-mumbai/f9d33cac2f4f47.webp'
     ]
   },
   {
@@ -218,9 +218,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/Awfis-Vashi-Navi-Mumbai-Cyber-One-Navi-Mumbai-001.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Awfis-Vashi-Navi-Mumbai-Cyber-One-Navi-Mumbai-002.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Awfis-Vashi-Navi-Mumbai-Cyber-One-Navi-Mumbai-003.jpg'
+      '/images/mumbai/fcaab24f97615c.webp',
+      '/images/mumbai/d333c40e800711.webp',
+      '/images/mumbai/b359f7757ac7e5.webp'
     ]
   },
   {
@@ -241,9 +241,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/WeGrow-Group-Navi-Mumbai-001.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/WeGrow-Group-Navi-Mumbai-002.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/WeGrow-Group-Navi-Mumbai-003.jpg'
+      '/images/mumbai/40d91df7e8ccd2.webp',
+      '/images/mumbai/e6d51a21f74a1d.webp',
+      '/images/mumbai/b45c151d175dc9.webp'
     ]
   },
   {
@@ -264,9 +264,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/WeWork-Navi-Mumbai-001.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/WeWork-Navi-Mumbai-002.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/WeWork-Navi-Mumbai-003.jpg'
+      '/images/mumbai/e419497c08da4a.webp',
+      '/images/mumbai/b197ed8dface0c.webp',
+      '/images/mumbai/4df8c7dda31ef7.webp'
     ]
   },
   {
@@ -287,9 +287,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/Arch-n-Rock-Navi-Mumbai-001.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Arch-n-Rock-Navi-Mumbai-002.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Arch-n-Rock-Navi-Mumbai-003.jpg'
+      '/images/mumbai/a5463eb2ee0f8c.webp',
+      '/images/mumbai/1d4490f1416873.webp',
+      '/images/mumbai/fceec55617bf43.webp'
     ]
   },
   {
@@ -310,9 +310,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/TriggerXchange-Navi-Mumbai-001.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/TriggerXchange-Navi-Mumbai-002.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/TriggerXchange-Navi-Mumbai-003.jpg'
+      '/images/mumbai/4d55b36cb9d781.webp',
+      '/images/mumbai/fbae5820e00912.webp',
+      '/images/mumbai/8c94e535740653.webp'
     ]
   },
   {
@@ -333,9 +333,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/The-Workspace-Navi-Mumbai-001.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/The-Workspace-Navi-Mumbai-002.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/The-Workspace-Navi-Mumbai-003.jpg'
+      '/images/navi-mumbai/c90e11312dfe58.webp',
+      '/images/navi-mumbai/35d39e071d8525.webp',
+      '/images/navi-mumbai/3c6e2d0c479cb6.webp'
     ]
   },
   {
@@ -356,9 +356,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/5G4A0029c-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/5G4A0075-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/5G4A0080-min.jpg'
+      '/images/navi-mumbai/685b91ccde8bd4.webp',
+      '/images/navi-mumbai/8e1950cf7f7d55.webp',
+      '/images/navi-mumbai/8f7567d71ed935.webp'
     ]
   },
   {
@@ -379,9 +379,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/Screenshot-2023-07-28-155524-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/Screenshot-2023-07-28-155728-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/Screenshot-2023-07-28-155624-min.png'
+      '/images/navi-mumbai/5ecac288e757e0.webp',
+      '/images/navi-mumbai/d4da659787bc5b.webp',
+      '/images/navi-mumbai/cb099fdceadcbd.webp'
     ]
   },
   {
@@ -402,9 +402,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/131410368_176662207502928_930459837230120661_n-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/167328179_249657186870096_2940392968801903714_n-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/217778682_320389983130149_4454924977123526981_n-min.jpg'
+      '/images/navi-mumbai/d9f82c6b150b01.webp',
+      '/images/navi-mumbai/524646cecaf1a6.webp',
+      '/images/navi-mumbai/414771f87a4535.webp'
     ]
   },
   {
@@ -425,9 +425,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/WhatsApp-Image-2023-04-03-at-15.00.31-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/WhatsApp-Image-2023-04-03-at-15.00.35-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/WhatsApp-Image-2023-04-03-at-15.18.57-min.jpeg'
+      '/images/navi-mumbai/93a58fba9659a1.webp',
+      '/images/navi-mumbai/9bd5255a5c5e52.webp',
+      '/images/navi-mumbai/3ec2960bcdef2d.webp'
     ]
   },
   {
@@ -448,9 +448,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/pro_cowork-1-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/pro_cowork-2-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/pro_cowork-3-min.jpg'
+      '/images/navi-mumbai/a49129adb18313.webp',
+      '/images/navi-mumbai/f8c5b3194d49a6.webp',
+      '/images/navi-mumbai/24bd2b94086a71.webp'
     ]
   },
   {
@@ -471,9 +471,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/2022-06-01-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/niharika-3-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/Office-1-min.jpeg'
+      '/images/navi-mumbai/0c91f225b9836b.webp',
+      '/images/navi-mumbai/9e2774dfb6da7b.webp',
+      '/images/navi-mumbai/9cacf433abc61f.webp'
     ]
   },
   {
@@ -494,9 +494,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/QMR9431_2_3-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/QMR9446_7_8-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/QMR9455_6_7-min.jpg'
+      '/images/navi-mumbai/fc2a04d44feb9e.webp',
+      '/images/navi-mumbai/377cf6f6d7af87.webp',
+      '/images/navi-mumbai/7e9b478d47f80c.webp'
     ]
   },
   {
@@ -517,8 +517,8 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/Coworking-Space-Bangalore-min-1.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/unnamed-min-20.jpg'
+      '/images/navi-mumbai/56afde37586995.webp',
+      '/images/navi-mumbai/142206245a85a6.webp'
     ]
   },
   {
@@ -539,9 +539,9 @@ export const naviMumbaiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/WhatsApp-Image-2022-09-15-at-6.07.07-PM-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/WhatsApp-Image-2022-09-15-at-6.07.08-PM-2-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/WhatsApp-Image-2022-09-15-at-6.07.08-PM-min.jpeg'
+      '/images/navi-mumbai/3cd097e39171bc.webp',
+      '/images/navi-mumbai/de8eafaed9d6b4.webp',
+      '/images/navi-mumbai/37fef84687dede.webp'
     ]
   }
 ];
@@ -567,7 +567,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -579,14 +579,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

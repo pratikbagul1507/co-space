@@ -6,8 +6,8 @@ import QuoteModal from '../../components/QuoteModal.jsx';
 const SPACES_PER_PAGE = 32;
 const SPACES_PER_SECTION = 8;
 
-const FALLBACK_IMAGE = 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80';
-const BANNER_IMAGE = 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp';
+const FALLBACK_IMAGE = '/images/components/99a9b342837750.webp';
+const BANNER_IMAGE = '/images/agartala/cd75d854faa96b.webp';
 
 const officeSolutions = [
   { id: 1, title: 'Private Office', text: 'Fully furnished private offices for you and your growing team.' },

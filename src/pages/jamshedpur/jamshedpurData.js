@@ -26,10 +26,10 @@ export const jamshedpurSpaces = [
     priceNote: 'Per desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://www.mybranch.co.in/office/office_images/jamshedpur_cw.webp',
-      'https://www.mybranch.co.in/office/office_images/jamshedpur_mr.webp',
-      'https://www.mybranch.co.in/office/office_images/jamshedpur_caf.webp',
-      'https://www.mybranch.co.in/office/office_images/jamshedpur_recp.webp'
+      '/images/jamshedpur/9e76ea6e604fad.webp',
+      '/images/jamshedpur/8c83fe65722b5f.webp',
+      '/images/jamshedpur/56efdd562e464c.webp',
+      '/images/jamshedpur/2eaf6ef0713a24.webp'
     ]
   },
   {
@@ -50,9 +50,9 @@ export const jamshedpurSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desk_1708154390311%3Falt%3Dmedia%26token%3Db5b2d115-ad37-445a-acf0-4121fa7bd0ef.webp?alt=media&token=195cfa0d-5794-4e7a-be35-f9b5c9365304',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desk_1708154398016%3Falt%3Dmedia%26token%3D2a4d85d7-326c-4f7a-8dcd-098fd3cc0057.webp?alt=media&token=514267be-2122-4b1c-b754-9aea0397cdc9',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desk_1708154409190%3Falt%3Dmedia%26token%3Dfd8eb8dd-b998-4e91-9ef4-5fb0f964c0a1.webp?alt=media&token=ab826953-69f0-4c3d-a3ad-7889bdf22577'
+      '/images/jamshedpur/292232aca9d6ac.webp',
+      '/images/jamshedpur/947383b6f687c5.webp',
+      '/images/jamshedpur/fc8e509aa36901.webp'
     ]
   }
 ];
@@ -78,7 +78,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -90,14 +90,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

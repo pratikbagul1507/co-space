@@ -29,10 +29,10 @@ export const faridabadSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/6b08c945c87dce80730f2d14fdb90bd3_Dqc6pCQgtt.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/cdd0ebb48a4e8e6d69ac5ba18840e752_dh1mWWQJR.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/b7dc6dd08bd7d41291dd0581f8b1c9cc_0a1hK8Id-u.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/52b7445432220a0d7138156fb258664e_8EAAYdC7lE.JPG'
+      '/images/faridabad/c5328dcfca6a5f.webp',
+      '/images/faridabad/b9e85ea60fa361.webp',
+      '/images/faridabad/51955645eac7e3.webp',
+      '/images/faridabad/ad4795460a2322.webp'
     ]
   },
   {
@@ -54,9 +54,9 @@ export const faridabadSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/37ba7ab8cd6c3a4d735618b85b62966b_JE4oL4jM3.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/5d30ef251d65cffa6f5e5b10956fe48c_QaOL32TJIp.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/83e7377cb039470d56f840bacbedf3bc_qIR2sMfTW.jpg'
+      '/images/faridabad/ce45ebb1207ffd.webp',
+      '/images/faridabad/f814c199916433.webp',
+      '/images/faridabad/49c9e2d3ad9b1f.webp'
     ]
   },
   {
@@ -78,10 +78,10 @@ export const faridabadSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1630654033/vnztipynsd3nc0bagdgs.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1630653989/bikfyklgjop8hzlc7tyf.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1630653990/crxydfl70xpluvjwymu5.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1630653990/tsrfdk83ugjhqjg6k4sj.webp'
+      '/images/faridabad/4b27917cd5757c.webp',
+      '/images/faridabad/57da19b1cd5ee5.webp',
+      '/images/faridabad/02f517be5f933d.webp',
+      '/images/faridabad/7b672c38305310.webp'
     ]
   },
   {
@@ -103,10 +103,10 @@ export const faridabadSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1606381569/awk9mcqqi8oa8gsv9twm.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1688204300/qctxktkopma5t03qqzit.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1688204300/jxoujx0bhp2ldryeepaa.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1688204300/drfjxlvwwt2lv0peltiw.jpg'
+      '/images/faridabad/64514556788051.webp',
+      '/images/faridabad/abf823d800877d.webp',
+      '/images/faridabad/4984436f65076a.webp',
+      '/images/faridabad/9c49290a71528f.webp'
     ]
   },
   {
@@ -127,10 +127,10 @@ export const faridabadSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1605770573/e87xff6wmakfrecfiw4u.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1605614457/rvdrsjiglmx5hhj8at7d.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1605614470/ny5y9mcugvjq1osywqgd.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1605770466/sf40cmmxe6foeul1fxbl.webp'
+      '/images/faridabad/c3205844a326fe.webp',
+      '/images/faridabad/61b17d342e8c62.webp',
+      '/images/faridabad/e3561f7b8a52ce.webp',
+      '/images/faridabad/17363cde7dd54a.webp'
     ]
   },
   {
@@ -152,10 +152,10 @@ export const faridabadSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1524486505/l8dpcr87ejjn4xmkc1wl.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1524486787/hbgndm32dkiatmejgptl.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1524486787/xlsxp71xyrdccderduo5.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1524486795/qa0cg1usqiw9cuoy6sxj.webp'
+      '/images/faridabad/0aa7d4fd551d24.webp',
+      '/images/faridabad/5fa3e6fcc562dd.webp',
+      '/images/faridabad/99f0572b5adc55.webp',
+      '/images/faridabad/5bc45556836624.webp'
     ]
   },
   {
@@ -176,10 +176,10 @@ export const faridabadSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2021/10/NanSat-Coworking-4-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2021/10/NanSat-Coworking-1-min-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2021/10/NanSat-Coworking-5-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2021/10/NanSat-Coworking-2-min-1.jpg'
+      '/images/faridabad/b44aa446f9c6be.webp',
+      '/images/faridabad/5864560df120d7.webp',
+      '/images/faridabad/0339a38cc381df.webp',
+      '/images/faridabad/b65ad47db01983.webp'
     ]
   },
   {
@@ -200,10 +200,10 @@ export const faridabadSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2021/10/IDEASHACKS-CO.WORKING-3-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2021/10/IDEASHACKS-CO.WORKING-1-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2021/10/IDEASHACKS-CO.WORKING-2-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2021/10/IDEASHACKS-CO.WORKING-5-min.jpg'
+      '/images/faridabad/ce717ac503d38d.webp',
+      '/images/faridabad/39556e05ad225a.webp',
+      '/images/faridabad/7305a2f82c8b7c.webp',
+      '/images/faridabad/4ad4c9e41dfdda.webp'
     ]
   },
   {
@@ -224,10 +224,10 @@ export const faridabadSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2021/10/work-Co-working-1-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2021/10/work-Co-working-4-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2021/10/work-Co-working-2-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2021/10/work-Co-working-3-min.jpg'
+      '/images/faridabad/0f75dcd6bf6fc6.webp',
+      '/images/faridabad/efc8216354b7eb.webp',
+      '/images/faridabad/bafc53cae535a8.webp',
+      '/images/faridabad/9af80912f96b8a.webp'
     ]
   },
   {
@@ -248,9 +248,9 @@ export const faridabadSpaces = [
     priceNote: 'Per desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/images%2FDedicated-Desks-Sector-15A_1768980357264.webp?alt=media&token=eee867b1-c184-4e83-b2b9-0644099b28e2',
-      'https://cdn.app.gofloaters.com/images%2FDedicated-Desks-Sector-15A_1768980364182.webp?alt=media&token=ab48cc75-a1fa-478d-a9b0-a9f89acbbe7a',
-      'https://cdn.app.gofloaters.com/images%2FDedicated-Desks-Sector-15A_1768980371600.webp?alt=media&token=9fb49307-364a-4ecd-b513-e371414c0527'
+      '/images/faridabad/b7a995152c2092.webp',
+      '/images/faridabad/cf4ff829463968.webp',
+      '/images/faridabad/b6f5df39bf7e78.webp'
     ]
   },
   {
@@ -271,7 +271,7 @@ export const faridabadSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2021/10/SimpliPhi-Works-4-min.jpg'
+      '/images/faridabad/bbf4e4389ecb9b.webp'
     ]
   }
 ];
@@ -297,7 +297,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -309,14 +309,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

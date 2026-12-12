@@ -27,9 +27,9 @@ export const meerutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/a94852a49f4661eceaee70a6f5db2415_wuWP1O8902.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/b896c6441c914ab89312874945710cac_I_kJqst7ss.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/eabdf867a430913c9bb600cb72ca7576_3hizMzfEw.jpg'
+      '/images/meerut/3f62b529f461f1.webp',
+      '/images/meerut/fa1ee91a24bade.webp',
+      '/images/meerut/92d72926600cee.webp'
     ]
   },
   {
@@ -51,9 +51,9 @@ export const meerutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/0d1c29a8d36c0b3c598d530036222804_fpwZTpw-5.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/c53ce6dbd7185246b31760cee480db5f_JG6uCw453.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/e82aa4ba58fbf5da2523e023f2b735bd_zwEF7cySZ.jpg'
+      '/images/meerut/5d0742963d4b0a.webp',
+      '/images/meerut/cd86c46004622e.webp',
+      '/images/meerut/927604328dda9a.webp'
     ]
   },
   {
@@ -74,9 +74,9 @@ export const meerutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1604049449/i045brytzifu2jvbv2pk.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1604049449/xljct7qwza36s4ophvjo.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1604049449/m7vkegdd98t2bplwzqts.jpg'
+      '/images/meerut/f4259a484ec4c5.webp',
+      '/images/meerut/4740e8fe05766c.webp',
+      '/images/meerut/ccd4d60334bbfc.webp'
     ]
   },
   {
@@ -98,9 +98,9 @@ export const meerutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/e432f5febcb70700006deb8f71f5b62a_XriG_7gkL.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/d4f922241480bb888cf6be42bd2d7f9a_5wAUhmzVgh.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/0b2a08452b1efb85fdb2fe1ec2989e55_v_IfIHM7Z3.JPG'
+      '/images/meerut/4cc40f0ebda57a.webp',
+      '/images/meerut/c692659081e994.webp',
+      '/images/meerut/bfc3ba1ec6bf59.webp'
     ]
   },
   {
@@ -122,9 +122,9 @@ export const meerutSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1714471335/xzrikduntovgtuye4ujh.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1714150993/c2qonxrj1qp57bwjodmq.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1714471224/ipc1boemhgidqjxmokkc.webp'
+      '/images/meerut/af7eadde8df5fb.webp',
+      '/images/meerut/76dc3fa65949c3.webp',
+      '/images/meerut/07a14b194e7390.webp'
     ]
   }
 ];
@@ -150,7 +150,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -162,14 +162,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

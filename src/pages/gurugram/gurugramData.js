@@ -37,12 +37,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹11,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/52606ec5ef483108a97b4d41500d9665fe5bf202.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0a1337092d96af7533cb32b38f64961fce8e6ecb.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5707612ddbaeac1d6a4dd709fae14d6def81b5d2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b4dc7ec8a60b316ec75cf3ed5ade666cffa7568f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/96a9fe9715e6d799475c18927f1444eeec83ab49.webp',
-      'https://img.cofynd.com/images/latest_images_2024/86995b9ae18a98cd1ea0341007a091accec06cff.webp'
+      '/images/gurugram/434a82fca06292.webp',
+      '/images/gurugram/8fc0ebde49e712.webp',
+      '/images/gurugram/90a19c8fb21050.webp',
+      '/images/gurugram/3c664dfb91f346.webp',
+      '/images/gurugram/493f262f49fa01.webp',
+      '/images/gurugram/c2a3b234045327.webp'
     ]
   },
   // 2. Awfis Paras Trinity - Golf Course Extension Road
@@ -58,12 +58,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/eff19476b276a0c84ed61b987f1c382e93178860.webp',
-      'https://img.cofynd.com/images/latest_images_2024/dabbbde940872bd547b866e481a8d7ac386fe99e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/9d53be606bf5dc03cd857c494d5aefe9c8de4fec.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a6f1a5bd3548b42b4237358b19f7a34cf6425062.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ff30f8e93ccdfb5ee4fcf58b33e9addce3623d0e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e6cd9436af8e8e4fe2ecdb745656158b7bed07d0.webp'
+      '/images/gurugram/5cb20d1bbbf439.webp',
+      '/images/gurugram/a4fa6928504ffb.webp',
+      '/images/gurugram/400f1424c4205a.webp',
+      '/images/gurugram/74bee8ca7a1b27.webp',
+      '/images/gurugram/a69c5d80dfddd4.webp',
+      '/images/gurugram/65572e2b6a53dd.webp'
     ]
   },
   // 3. Wonder Works - Sector 32
@@ -79,12 +79,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/8abd233438e9ff92dd797e00fafd4925b300229b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e53f886396b2d1d6d6e69146654a0eeafec426ed.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f69f6ae8bfb78c0012274af02b7be2d64e7164a7.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a8b091e7f3ebdc2b33f7861f0b16e79ee847fedb.webp',
-      'https://img.cofynd.com/images/latest_images_2024/96f5f3d5b6d1e0189163ca460db7143deb6f6b9f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b4e8c4154544cf6b67ae9e523a6f0819e5fefc0e.webp'
+      '/images/gurugram/03be6035626041.webp',
+      '/images/gurugram/9268040c8d5cbe.webp',
+      '/images/gurugram/a7149932e13ba8.webp',
+      '/images/gurugram/814fa4ed8e60b7.webp',
+      '/images/gurugram/a260fd91e66789.webp',
+      '/images/gurugram/291e09aed6549b.webp'
     ]
   },
   // 4. CoWrks Paras Twin Towers A - Golf Course Road
@@ -100,12 +100,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹18,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/7f9292b15f5f3b4cf54d8c8fc1206642bbc3ac4a.webp',
-      'https://img.cofynd.com/images/original/2c58b160b4ee7050ff466bcd9bfe68d760c15cd0.jpg',
-      'https://img.cofynd.com/images/original/53278d33b99d4bcfa4e09552c2d208c0bb025fb1.jpg',
-      'https://img.cofynd.com/images/original/b0c9bfe110623b34e0defbd00b9bd5e4b2d3d706.jpg',
-      'https://img.cofynd.com/images/original/72361f076d3733ad051ced11ca50d2ad3d281fe1.jpg',
-      'https://img.cofynd.com/images/original/8979328470f18fc10c38a28ec7abc4f4b9b502d6.jpg'
+      '/images/gurugram/6bde12f73749bd.webp',
+      '/images/gurugram/ba2fcea5941c79.webp',
+      '/images/gurugram/09e0c140c21bbb.webp',
+      '/images/gurugram/652c69bf95b233.webp',
+      '/images/gurugram/00f30f579676e8.webp',
+      '/images/gurugram/a838265f417226.webp'
     ]
   },
   // 5. 91springboard Sector 44 - Sector 44
@@ -121,11 +121,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/eb7b461ed58d5d77e77fe5848a3800a9587ec9ad.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d4d0c776761bb50e6ef4d2fdbc224a02edf44684.webp',
-      'https://img.cofynd.com/images/latest_images_2024/92143f5b52b49c6f0589f1adcd121790ef45ecc4.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d913774060599ed61be9f92d9d46a8fe3558436d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b90d57b82fbba02ee1fa56aeb4e2b6544311137f.webp'
+      '/images/gurugram/3c3ad5993a5e4a.webp',
+      '/images/gurugram/6ec2f1089d2a9f.webp',
+      '/images/gurugram/8f016650cc6a3e.webp',
+      '/images/gurugram/17ea4976016416.webp',
+      '/images/gurugram/f38be8799d0fd7.webp'
     ]
   },
   // 6. Awfis Ambience Mall - DLF Cyber City
@@ -141,11 +141,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹10,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/3f7ae804b6d0d5a0ea41145a133040990555d75c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/40983a0c1f36b7ddba49e43d65f792e0493a6da1.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5ad5ca6d5ddf10919472cc1341cab90646640a01.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ca33925bfadb653441c1c98512db11e8496913ff.webp',
-      'https://img.cofynd.com/images/latest_images_2024/82dc3985a12802f5257e3242d7b698174ce7461d.webp'
+      '/images/delhi/3c28307aebad60.webp',
+      '/images/delhi/f14b9a43dc3ee1.webp',
+      '/images/delhi/cdb39aa48d0626.webp',
+      '/images/delhi/edde5d5ddf0276.webp',
+      '/images/delhi/7c2d874cd9aeb5.webp'
     ]
   },
   // 7. VentureX Sector 29 - Sector 29
@@ -161,13 +161,13 @@ export const gurugramSpaces = [
     priceFormatted: '₹12,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/7221a72a4922bd209ec41c915588fb222b52e131.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b20c95aa8c91e9c438e1d7f78c0e914e9f5ebdb9.webp',
-      'https://img.cofynd.com/images/latest_images_2024/54afd0bc50ab6c0cafe5554e4645ad1bdc4b5f46.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e898431ddfcf9ec89f775f0cd10077c6fe78d33b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f6f76f31b6a1940a027252aa803fd946858a3fdd.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6412a5f72fc77ad0d30d8990de89b66e124a37a2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/23574cf51bfbc549f613cdd2d6d8b0897e5b470c.webp'
+      '/images/gurugram/ede669d5d2b386.webp',
+      '/images/gurugram/ee043d1da3894d.webp',
+      '/images/gurugram/79110e99b4a707.webp',
+      '/images/gurugram/80faab90e7a440.webp',
+      '/images/gurugram/5a084f6997a8d0.webp',
+      '/images/gurugram/8cf248cc0fedec.webp',
+      '/images/gurugram/79d68588d7443e.webp'
     ]
   },
   // 8. Work2share - Udyog Vihar
@@ -183,12 +183,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹5,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/ce5eabef27446ba27b0ff814170d65a23be5a998.webp',
-      'https://img.cofynd.com/images/latest_images_2024/52b174da941a6a2c6992d307cd2abe63b5219664.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d060c02bbb91010ff918a255025c53d1d0743873.webp',
-      'https://img.cofynd.com/images/latest_images_2024/082413f0f300d3b69dbfda41319ebe7df84f1900.webp',
-      'https://img.cofynd.com/images/latest_images_2024/94729fdf1855cd79cd3debeaac06c25535e7ef80.webp',
-      'https://img.cofynd.com/images/latest_images_2024/44b113c03084f8e9b7f1abac4bfa2aba1cedaada.webp'
+      '/images/gurugram/fec78992c6130e.webp',
+      '/images/gurugram/3943d131647aaa.webp',
+      '/images/gurugram/65232c6c28b955.webp',
+      '/images/gurugram/20510aeeed98e5.webp',
+      '/images/gurugram/e990c57b3456a8.webp',
+      '/images/gurugram/2e09f25888d617.webp'
     ]
   },
   // 9. Regus JMD Regent Square - MG Road
@@ -204,11 +204,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹12,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/c61a4caad36616be8ccd405580b4537b40bc94f1.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ca1a924373dad7656e9d362c2776d481110d87e0.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6fc3b0fcda552c924d4644dbd6a6792100dbb28e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6ed81b861a220cd3db5c9c88ac7b591c1653f0b9.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b892fe2d0a916ac040ef1859dacf20e9a0259f15.webp'
+      '/images/gurugram/b275b5baa12e87.webp',
+      '/images/gurugram/9ab553cec2cac8.webp',
+      '/images/gurugram/188acb6de41cf8.webp',
+      '/images/gurugram/74e32ae3e45129.webp',
+      '/images/gurugram/a550f881859f45.webp'
     ]
   },
   // 10. Awfis Unitech Cyber Park - Sector 39
@@ -224,13 +224,13 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/c92a705bcd016a3bb78a3f639e4ba1eed0b455e5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f16ee9b3598275fc7fa2a24a07787836cf8434e1.webp',
-      'https://img.cofynd.com/images/latest_images_2024/383025c310c6b1c6c00d1b30c3aba849e726bcdf.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ff518633880a22d0696e2e6ff9873ef6b753e542.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b86e6db8044e30873b4004da6728207cfcc556a5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/be455fe51f60b0d9e4a8a0f94fce20bf9e270375.webp',
-      'https://img.cofynd.com/images/latest_images_2024/3e8ed1f71773d4f6d75b17f8fd0fde30f8d5fbc3.webp'
+      '/images/gurugram/dcd24d58022b45.webp',
+      '/images/gurugram/ad95d1f3f6c4c2.webp',
+      '/images/gurugram/ca423486fa5351.webp',
+      '/images/gurugram/7ce5e096175a52.webp',
+      '/images/gurugram/aa05cb1015afa6.webp',
+      '/images/gurugram/cc5c0ae6e7b4d5.webp',
+      '/images/gurugram/1a070d38e3e9d8.webp'
     ]
   },
   // 11. Awfis Augusta Point - Golf Course Road
@@ -246,12 +246,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹9,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/6ecc79cea9aa111192b6860cb1ebe7b0c9b0e076.webp',
-      'https://img.cofynd.com/images/original/9613555df27f3bf56afa379dba0197aae921393c.jpg',
-      'https://img.cofynd.com/images/original/35a69cc6dea37ed8bac00bef42c8cd10de070e68.jpg',
-      'https://img.cofynd.com/images/original/29f7c32fae7798c9733f5b891af3e0ded7031a85.jpg',
-      'https://img.cofynd.com/images/original/c8417c3e6228a073f5af9977f3bfb058535b430d.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/b0ffd0e8a803a03deb30f7d57d77b37f08e54d6c.webp'
+      '/images/gurugram/d0d0b486eb54ff.webp',
+      '/images/gurugram/f5466a099926ac.webp',
+      '/images/gurugram/0ee2514689d361.webp',
+      '/images/gurugram/b258ab4be45960.webp',
+      '/images/gurugram/97945d311a5a27.webp',
+      '/images/gurugram/b643e1afd329ad.webp'
     ]
   },
   // 12. Regus 49 Sohna Road - Sohna Road
@@ -267,12 +267,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹9,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/8dbc0e8a7450a68f6b6acb4ccad5adfda2d0121b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/19248b9fb16eb80e8ffba0d2bb55e97ef7c5095b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d51d452457ee1941c4c55ad3b33a4518aceaf118.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7ede6a8950fc2e17e34bb48db5fd5d64ff424c99.webp',
-      'https://img.cofynd.com/images/latest_images_2024/bc85a3d2bdfdd0f097b95fb6d97832cea7f397ab.webp',
-      'https://img.cofynd.com/images/latest_images_2024/898e258a43f45af82c4ef8c24db8a3d003bebf05.webp'
+      '/images/gurugram/a7e3e4019511d6.webp',
+      '/images/gurugram/5e7248bbcb303a.webp',
+      '/images/gurugram/b80af3975935b2.webp',
+      '/images/gurugram/539a4f8c849f91.webp',
+      '/images/gurugram/79364b97fee198.webp',
+      '/images/gurugram/fffe4585780e3d.webp'
     ]
   },
   // 13. Regus Unitech Cyber Park - Sector 39
@@ -288,13 +288,13 @@ export const gurugramSpaces = [
     priceFormatted: '₹10,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/ed2bf9dc82af4e248d728069b47fc8064ac6b67c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a32c62f5ca81e60f3d4b9ff6f1479e254747076d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/38c96125b91e6dc14ef62135545ef294c482e526.webp',
-      'https://img.cofynd.com/images/latest_images_2024/94851299a6db8e21958a413ef5a79b499b70a7dc.webp',
-      'https://img.cofynd.com/images/latest_images_2024/debdc9dc8f063ff6ed7e3c2138c28bb6d9042f80.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2d270df0f391a7aace93b1ab56f54076ee02f07f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5c2b266b18f453e912797a9431af8e09ec5336ba.webp'
+      '/images/gurugram/64be067263e049.webp',
+      '/images/gurugram/a2783ea85c8549.webp',
+      '/images/gurugram/e340f4624b0f0c.webp',
+      '/images/gurugram/26bb520dff1ed5.webp',
+      '/images/gurugram/ebf1aeca1a9639.webp',
+      '/images/gurugram/a925c3d8462907.webp',
+      '/images/gurugram/49471d7a3fa71f.webp'
     ]
   },
   // 14. Awfis Suncity Success Tower - Golf Course Extension Road
@@ -310,11 +310,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/9a09440def4587acc77372cf44d092ebb65b7d80.webp',
-      'https://img.cofynd.com/images/latest_images_2024/04b91d1f90764302be183d7dc451d628b6813496.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8a586e1aad7b3283cad59710387b7996c1e2fb57.webp',
-      'https://img.cofynd.com/images/latest_images_2024/37e6df2ca9148d62378f637a45df386dbe66af27.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5ae1047ce84014c0ac24704acf4d5039f070a8da.webp'
+      '/images/gurugram/85c517a677c7f4.webp',
+      '/images/gurugram/18ae278d4db931.webp',
+      '/images/gurugram/f6bef4d9942fdc.webp',
+      '/images/gurugram/65ff12fefba868.webp',
+      '/images/gurugram/0bd0f652347305.webp'
     ]
   },
   // 15. The Executive Center DLF Downtown - DLF Cyber City
@@ -330,12 +330,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹59,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/2bd002a1553ffd64a5a974225f5b65bb5bb4a8e6.webp',
-      'https://img.cofynd.com/images/latest_images_2024/9ced7a77e67f5f5287571a27aad04844cefcfe52.webp',
-      'https://img.cofynd.com/images/latest_images_2024/93396cd56076641871fd0b7c425cf05ea3605492.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0f418830f9b2b71f4d500acc7ebbcbfc0dd73e18.webp',
-      'https://img.cofynd.com/images/latest_images_2024/53f73f3d4c4fa4eb6515c4ec40ec042d2e30be4f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0e01224f9b0972c129f0aaeae816430a560ea06d.webp'
+      '/images/delhi/8d68d0c94fcf73.webp',
+      '/images/delhi/f5a4c58f716c20.webp',
+      '/images/gurugram/64e4c95df3f5f3.webp',
+      '/images/delhi/da9426d8417111.webp',
+      '/images/delhi/d8b19c745ed35a.webp',
+      '/images/delhi/ce33d3e1921d14.webp'
     ]
   },
   // 16. The Executive Center One Horizon Center - Golf Course Road
@@ -351,11 +351,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹39,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/33a3db72faf31fe974b4ca93383a9c97f316a0f7.webp',
-      'https://img.cofynd.com/images/latest_images_2024/984273e5a2f045d6fdde8afaedf1abeecc4dea1b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cb4e78f8d8ee1025ea3d077f255297ac2b22e6f3.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c2307b73dcbb6dc1f59c5b79ebb1e0cb98f3dbce.webp',
-      'https://img.cofynd.com/images/latest_images_2024/556872a25dec098a93247bc53cdb8413e6aad4bc.webp'
+      '/images/gurugram/b84115d01f7d35.webp',
+      '/images/gurugram/5e9f9606d6ba5b.webp',
+      '/images/gurugram/a7946ba8e75a76.webp',
+      '/images/gurugram/74807c707a3ba2.webp',
+      '/images/gurugram/5ef663d64698e7.webp'
     ]
   },
   // 17. Innov8 CLC - Sector 44
@@ -371,11 +371,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/d519813682285a5a4ce7dc3a9c430405c972ba04.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4f2634df883962c0dca24ccecf0fe9c14ff98d1f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/dc4e5eadcd1cee2eac58b5b60cef7b45cca93ca4.webp',
-      'https://img.cofynd.com/images/latest_images_2024/489e78c344e34e362281ec64261f61446831a7fd.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e81b4f486e974f11de37e1b40c8a4378332bb0ea.webp'
+      '/images/gurugram/a146340068d4f8.webp',
+      '/images/gurugram/e4d3bf58912edc.webp',
+      '/images/gurugram/18f44b130e9040.webp',
+      '/images/gurugram/f4817a71588bc7.webp',
+      '/images/gurugram/1c2e860e3ce703.webp'
     ]
   },
   // 18. The Executive Centre DLF Cyber City - DLF Cyber City
@@ -391,12 +391,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹14,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/e65260eadd93e5ef22aa59594f82eb6789f3cb94.webp',
-      'https://img.cofynd.com/images/latest_images_2024/057225e860cf6639fb6513d4955c6bfa9032c1bc.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d101290546e566f6bfdc38e48936f6fa3a8b012d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/81517afbf153c5dd52edeb130c295eb2ea56b193.webp',
-      'https://img.cofynd.com/images/latest_images_2024/1bc52c0b4b13b00e542fa4fe5c908cbcba258848.webp',
-      'https://img.cofynd.com/images/latest_images_2024/75828130f0b4a9be247be238f928672b40fb7768.webp'
+      '/images/gurugram/1f8514b6f0e52d.webp',
+      '/images/gurugram/fa6704e91da2c1.webp',
+      '/images/gurugram/1126b1d8900161.webp',
+      '/images/gurugram/7c0ae76e055d6e.webp',
+      '/images/gurugram/cb1dc019fd6a05.webp',
+      '/images/gurugram/885b0d21a57761.webp'
     ]
   },
   // 19. The Office Pass Paras Downtown Center - Golf Course Road
@@ -412,12 +412,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹13,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/e28df29c04eb14362194a9d973a2af46ed7c368d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/12576b561a678df5709eb8425cf16ef772b4ce03.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d7ea260c4b119e9ae23024eace7fdeda66855cb6.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b0214a3360652596789bc3f5b717e91c2fb87861.webp',
-      'https://img.cofynd.com/images/latest_images_2024/1bc75a651b310fe78756fa742ed227f3dde50b9a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/39a3a2c7803871204195af2d3db8345520190224.webp'
+      '/images/gurugram/429d57d8bac0bb.webp',
+      '/images/gurugram/b4d9a2d4152d69.webp',
+      '/images/gurugram/84e421418ef6fc.webp',
+      '/images/gurugram/2c338ec96d83b7.webp',
+      '/images/gurugram/afe266f2adef92.webp',
+      '/images/gurugram/9aa42dcbd780ad.webp'
     ]
   },
   // 20. The Executive Center Two Horizon Center - Golf Course Road
@@ -433,12 +433,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹44,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/afa18c7ee3d0fecde9684c54b0ff558f943177d1.webp',
-      'https://img.cofynd.com/images/latest_images_2024/757f03ac25e93adffeb12e46b012ecf191a43695.webp',
-      'https://img.cofynd.com/images/latest_images_2024/94d71a28ac746a54384fefe1336cf48c5986ed43.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4b0957258037f08518dca41e408d915490c3f244.webp',
-      'https://img.cofynd.com/images/latest_images_2024/473acb7fcc2dfd09e12d1ffaf8a26928d5e78249.webp',
-      'https://img.cofynd.com/images/latest_images_2024/466cf9fbaae8c590ee6658970605f6afa469906a.webp'
+      '/images/gurugram/c208763cc39085.webp',
+      '/images/gurugram/6eb88a127419cb.webp',
+      '/images/gurugram/78210094e1dc16.webp',
+      '/images/gurugram/465428a0fe7125.webp',
+      '/images/gurugram/54ac93af719016.webp',
+      '/images/gurugram/b575ee4f170138.webp'
     ]
   },
   // 21. Innov8 Unitech Cyber Park - Unitech Cyber Park
@@ -454,12 +454,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹11,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/9ff66841bc37049f1dd4ec05851cb213503f05a3.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5d27f3db73c64bcb31f9541854ad159477f69489.webp',
-      'https://img.cofynd.com/images/latest_images_2024/980e1e384f78c1784a2c02426aacad99f0f6ab91.webp',
-      'https://img.cofynd.com/images/latest_images_2024/888116205f0a21d5c2bb27727f2ab13877133318.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a73643804c6b9a63c9de9f5d4c7640d66696b9a0.webp',
-      'https://img.cofynd.com/images/latest_images_2024/85cfb86718f1692884646e2d32b52dc54fbdf017.webp'
+      '/images/gurugram/71b2882ca2e9da.webp',
+      '/images/gurugram/19cd5337db5138.webp',
+      '/images/gurugram/796886f81cef4c.webp',
+      '/images/gurugram/47d07a3eec6d91.webp',
+      '/images/gurugram/83df3782372a22.webp',
+      '/images/gurugram/73c5618cc34841.webp'
     ]
   },
   // 22. Smartworks RK Four Square - DLF Cyber City
@@ -475,12 +475,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹19,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/d4a3ce6d67438135cfdf69f36027e385a22873e6.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8f4e7e020f1ce549ada68a8b4a4d1830525f6d8e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/54e753d27befd731712660b19b88c07799c6dfc0.webp',
-      'https://img.cofynd.com/images/latest_images_2024/998bea022a790d3ee873380a6182f207eadcacdc.webp',
-      'https://img.cofynd.com/images/latest_images_2024/83915e30b8ee4025bed7bed66e3cd2f4c4aee0c5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f7426e84f966b1a92a2ab925dc1510d224ea1ef0.webp'
+      '/images/gurugram/ef22eb40ce19e6.webp',
+      '/images/gurugram/3f05eecdc31c4c.webp',
+      '/images/gurugram/b8771d7e1ab014.webp',
+      '/images/gurugram/f4f8b2abcc64c8.webp',
+      '/images/gurugram/f4a72a90f956a7.webp',
+      '/images/gurugram/3ec352e8b47e92.webp'
     ]
   },
   // 23. The Executive Center DLF Cyber Park - DLF Cyber City
@@ -496,11 +496,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹59,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/b278992c7b3914a68f73d290edac2593b691f735.webp',
-      'https://img.cofynd.com/images/latest_images_2024/12d137181be5e575acc4a843c7bde501e4175581.webp',
-      'https://img.cofynd.com/images/latest_images_2024/349ebb14d662bc20fab1d7537dbca1ea1ebbebc6.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7d73806e1753c8bd0b3c564d6f67c840087a166a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d0f55ba2bc6a5d96c23109f8d002230e07b713b6.webp'
+      '/images/gurugram/f4eca595441e07.webp',
+      '/images/gurugram/e3ae4d9e17a589.webp',
+      '/images/gurugram/74fc6faf7446b7.webp',
+      '/images/gurugram/6184ad5e4b2801.webp',
+      '/images/gurugram/ef930026466c41.webp'
     ]
   },
   // 24. The Office Pass Operation Control Center - DLF Cyber City
@@ -516,13 +516,13 @@ export const gurugramSpaces = [
     priceFormatted: '₹11,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/f349d8502f7586afcce2811f12c7cf47f2ef2baf.webp',
-      'https://img.cofynd.com/images/original/d1b990ac61ba58de3868e4e3117a62efb48ae2c3.jpg',
-      'https://img.cofynd.com/images/original/912195f066a66b74f56556156079e6a5be214482.jpg',
-      'https://img.cofynd.com/images/original/a494a8f8c161b9c42cc5ff8c95986d70e6e33ce1.jpg',
-      'https://img.cofynd.com/images/original/ad3e47ecac9feebf935c81756b2c2316f2ce7714.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/fc8016fd293b5359fb3ef0b9fb81e12527a67db5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4d96486e21b95af89be080c1c07a0a81bb4060cb.webp'
+      '/images/gurugram/c9883d51e145c7.webp',
+      '/images/gurugram/6f6df9a925b265.webp',
+      '/images/gurugram/35f21eacfcfdd6.webp',
+      '/images/gurugram/3ff0b86ee6db17.webp',
+      '/images/gurugram/48ffbad4c4f439.webp',
+      '/images/gurugram/47bd5d744f25c4.webp',
+      '/images/gurugram/d9b168bfbd48f9.webp'
     ]
   },
   // 25. CoWrks Cyber City - DLF Cyber City
@@ -538,13 +538,13 @@ export const gurugramSpaces = [
     priceFormatted: '₹19,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/eff9bc63b19f9f628faa8a33be7c625a1efe06ae.webp',
-      'https://img.cofynd.com/images/original/47143c615c3e06f5b8f1e5a4ef9f56ca5b49f68b.jpg',
-      'https://img.cofynd.com/images/original/9eeb0b5f48892eb0bcca14abe1b8e9a5faa051fe.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/4cef12c024dcc65af921f50231dd49abc0fab5c8.webp',
-      'https://img.cofynd.com/images/original/4cf253ab133638715b42702160ee9c2dcc8c666b.jpg',
-      'https://img.cofynd.com/images/original/fce2ba0141bb92fae1360230ec95147249fd9a3d.jpg',
-      'https://img.cofynd.com/images/original/b066f606859a079991a9b70d8e6b2434cbfc134e.jpg'
+      '/images/gurugram/9f9e40ee6f4f4d.webp',
+      '/images/gurugram/faac9a2377035a.webp',
+      '/images/gurugram/8272f1b933502d.webp',
+      '/images/gurugram/7d8b4bc43a852f.webp',
+      '/images/gurugram/5fb9beef768f29.webp',
+      '/images/gurugram/d9bc33c523e14b.webp',
+      '/images/gurugram/d6ea4c8c7bb2d8.webp'
     ]
   },
   // 26. Smartworks Golf View Towers - Golf Course Road
@@ -560,12 +560,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹12,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/27afa01158ac6029c52771e8b091d8ca41604f00.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a7e437c8993aeb315b4f314ab5e588b335c8fed5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c3b88442ea185f84426c910de6c559675ad23c81.webp',
-      'https://img.cofynd.com/images/latest_images_2024/eaaf7593d75f9c7277cf7e765b18fc725081c3c0.webp',
-      'https://img.cofynd.com/images/latest_images_2024/61c8623c4986009ea01fc858dda15a51baef1bb2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8db76d6018830c8126165f231e401891a2205142.webp'
+      '/images/gurugram/01047bfac3f3ab.webp',
+      '/images/gurugram/f8ebffebbeefa1.webp',
+      '/images/gurugram/89542083ea39db.webp',
+      '/images/gurugram/f3e7f5e7a7decc.webp',
+      '/images/gurugram/a5b75c72acd2cd.webp',
+      '/images/gurugram/f7cdf15571cf5b.webp'
     ]
   },
   // 27. Innov8 Orchid Center - Golf Course Road
@@ -581,13 +581,13 @@ export const gurugramSpaces = [
     priceFormatted: '₹11,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/2b9b4f717b3bf058a0f98276ae331087adbcb4d7.webp',
-      'https://img.cofynd.com/images/original/886ddef88ba2818f9d669bfde6f0086a9edb3199.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/781c9542534087c84d4be0b1ddb986e7c41b76eb.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a89c87a0fb24028e2404155dfce10d102113b2a2.webp',
-      'https://img.cofynd.com/images/original/475b4b5ecc2f03baf8973403555fb8167ca0c4fb.jpg',
-      'https://img.cofynd.com/images/original/8aa2d894804cdf95434822ec292ff3c1c704015f.jpg',
-      'https://img.cofynd.com/images/original/72810ffc2028fbf44e2b1e0e53b883ed17a858ae.jpg'
+      '/images/gurugram/98d2c82990bcea.webp',
+      '/images/gurugram/66eecc673f9373.webp',
+      '/images/gurugram/a354b598a80d72.webp',
+      '/images/gurugram/3679788c13337d.webp',
+      '/images/gurugram/418499ca5ef1b6.webp',
+      '/images/gurugram/d1b04eb60d0640.webp',
+      '/images/gurugram/621c7b155815b3.webp'
     ]
   },
   // 28. Smartworks ASF Insignia - Vatsal Valley
@@ -603,10 +603,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹14,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/48b8a4939c5c6ebc6dc96984b211866e429f209e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/1974d92e38ffc35c27eae6636bd93d734d7c30f2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/12d3701c1332bde0a94858ca983e090e8bdb53ee.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fd4065bfaa3634f0db05903ff3e1d3c196ffa3d2.webp'
+      '/images/gurugram/b8b0b2c5c6aa13.webp',
+      '/images/gurugram/8ee8d6a5af2e2b.webp',
+      '/images/gurugram/b4b6a5d209593d.webp',
+      '/images/gurugram/64f62f3aafad90.webp'
     ]
   },
   // 29. IndiQube Vatika - Golf Course Road
@@ -622,10 +622,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹14,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/d7b318081870cc873302a1bee8116a612c9b040a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4da8d07f0078e2455e88c07f60b6ec5bf1d1861d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4b6362bb065847cd387c06c0b07000390c986a3c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/21acfec01f54fc86b423613d120ee6015f3ca9f0.webp'
+      '/images/gurugram/7728b652134460.webp',
+      '/images/gurugram/9502b254db5962.webp',
+      '/images/gurugram/64dedb32a621d5.webp',
+      '/images/gurugram/e6c10ca39dd223.webp'
     ]
   },
   // 30. The Office Pass JMD Megapolis - Sohna Road
@@ -641,12 +641,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/a51cfb0a9c479b3993ad7f8b19ac76d76c05c9ac.webp',
-      'https://img.cofynd.com/images/latest_images_2024/686cd3ebd630102fa298d59cf37764764a8b3eb5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/9c4af04d94a643170c393b0e904a0b9a934d50b2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d11a2cfce942dfb24b5e54652175f8eda0b94f4d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/291207713c4b09fae71ac9df8c6294d4760be88e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5298b6255e8158db744dbf61025139d6e3cd22f4.webp'
+      '/images/gurugram/34153100842534.webp',
+      '/images/gurugram/b9a2cc210a7f29.webp',
+      '/images/gurugram/053e5eac402061.webp',
+      '/images/gurugram/d939b88a665565.webp',
+      '/images/gurugram/be19e5c96af8b1.webp',
+      '/images/gurugram/b381f0b72ead5b.webp'
     ]
   },
   // 31. IndiQube Unitech Cyber Park - Unitech Cyber Park
@@ -662,11 +662,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹14,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/5bcdd7f5300be3501e740dcf3647ce0a244a1f5d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b2e8d6515598b4214d7e60b9f319e9acbde62110.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b495c15a2f0fbf3bb02da39d05d0bd37de0d1402.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8cfb554832172a3238308dea729780d0d5a8ecb2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/576efc7390b71ff698320c929bd5e695a02a44d2.webp'
+      '/images/gurugram/61d1a11454c3b3.webp',
+      '/images/gurugram/b577f7b99ad522.webp',
+      '/images/gurugram/98d0531815d26d.webp',
+      '/images/gurugram/67dbf565ad6d02.webp',
+      '/images/gurugram/e5e8132d26f14d.webp'
     ]
   },
   // 32. VentureX Silverton Tower - Golf Course Extension Road
@@ -682,11 +682,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹9,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/f5ce787b6cfe0de8a31cb71a7cf6be0fe98aa09b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/9fdeae657363036a61dab74afdaabb6c2f62f886.webp',
-      'https://img.cofynd.com/images/latest_images_2024/26868fbf898209862b7b1522bbf4bb3895d21c39.webp',
-      'https://img.cofynd.com/images/latest_images_2024/400ea50194f8f297e0f58b3a3eeb5359ed307611.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ac13ca1d0456e7481ed244c1d68a5950689fd0c0.webp'
+      '/images/gurugram/89ab95715ecefe.webp',
+      '/images/gurugram/ef95217b3a9ebb.webp',
+      '/images/gurugram/4ee2e23c54a32a.webp',
+      '/images/gurugram/e3f51ffb17a36e.webp',
+      '/images/gurugram/993b6d7239e510.webp'
     ]
   },
   // 33. AltF Orchid Business Park - Sohna Road
@@ -702,12 +702,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/115e1c67b9a0f0a1a2162553290cd35b75eb6f54.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a9aec2ab1b0178b56320afcfb83bfd1701b790cf.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b2d875ef2edd762cde32f702c45e3b9bb74a28a5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/3c8a8b181154538e68d64fecfdeb7894f0a9d1ad.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5688a14af959947c08198507560f54f0df26a01f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a4fc1d06cf99771de446a7fd9194a62156bb160e.webp'
+      '/images/gurugram/7ae3247d1eee49.webp',
+      '/images/gurugram/e88d56bd48afe4.webp',
+      '/images/gurugram/c8641763a3d77e.webp',
+      '/images/gurugram/5487a675665083.webp',
+      '/images/gurugram/13acf5150860f4.webp',
+      '/images/gurugram/3941a27c8c0509.webp'
     ]
   },
   // 34. AltF MGF Megacity - MG Road
@@ -723,11 +723,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹9,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/70df798fef8e6c4bbc763489f3a99fd52486fb7d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/435397aa59c6bfc4022af9bc0db9f19bd1522f42.webp',
-      'https://img.cofynd.com/images/original/b11a5e08dbb616ef2484279803b59d967603ae02.jpg',
-      'https://img.cofynd.com/images/original/e7af3abc402f952c04a80cd2f559bb487f69183f.jpg',
-      'https://img.cofynd.com/images/original/68189417a2a5ad700ec940844054f46c11645783.jpg'
+      '/images/gurugram/bde4233b85a53e.webp',
+      '/images/gurugram/05cdede2a19748.webp',
+      '/images/gurugram/f3677fd398f57b.webp',
+      '/images/gurugram/1f003b166f199d.webp',
+      '/images/gurugram/230fd9cf493716.webp'
     ]
   },
   // 35. Plus Offices - Golf Course Extension Road
@@ -743,12 +743,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/147093df143728af836c81546dbd69b5aa145d87.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c1bf9e9fa0d64decfe9271ddc7f9a0cb8ef31a71.webp',
-      'https://img.cofynd.com/images/original/6c44a74a173e7796c7e1c93533413b6d4973423c.jpg',
-      'https://img.cofynd.com/images/original/346caa67f2cfc71b4946eba543b6e220c0a30ec2.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/789e17c966bea32f3e2e7af0df6df86e11eb839c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4447602096c5b98834d72cda6ba3d6cda02c9a09.webp'
+      '/images/gurugram/bf5c90f1624408.webp',
+      '/images/gurugram/c6093ed156f902.webp',
+      '/images/gurugram/7f4f0eabb23f52.webp',
+      '/images/gurugram/e7d2eb6a270973.webp',
+      '/images/gurugram/b974202edf93fb.webp',
+      '/images/gurugram/e6c55ea9d629fe.webp'
     ]
   },
   // 36. Venture X Landmark Cyberpark - Golf Course Extension Road
@@ -764,12 +764,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹12,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/fa079ab7f69fc0c82e3f012b208d6af96bf6838e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/459696615d6363117e9ca594b5bb5a134612feec.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f8189b83704b32426996dae9ca953648dbd1aef8.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4b22b7ab3becf355a2170bca1d1c8015df007577.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ebd075b20931f2f72736d990716eed5cf4d3aa00.webp',
-      'https://img.cofynd.com/images/latest_images_2024/02bd125ca96ba64cfa141ca9c4aa3e7f6790212a.webp'
+      '/images/gurugram/bcf6fb486b0278.webp',
+      '/images/gurugram/2248d8b099f819.webp',
+      '/images/gurugram/6259fd6f711450.webp',
+      '/images/gurugram/31170f2056c99d.webp',
+      '/images/gurugram/57e66508630aa4.webp',
+      '/images/gurugram/aaf1af9f975fbb.webp'
     ]
   },
   // 37. Divine Workspace - Sector 27
@@ -785,10 +785,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹14,000 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://divineworkspace.com/wp-content/uploads/2026/01/Gemini_Generated_Image_mxjlb9mxjlb9mxjl11.png',
-      'https://divineworkspace.com/wp-content/uploads/elementor/thumbs/Conference-Room-rmnv40qwvqam3abvt63kcl6w2q9y8950v5wc6f7hww.jpg',
-      'https://divineworkspace.com/wp-content/uploads/elementor/thumbs/Dedicated-Desk-e1777362509164-rmnvb78j364gs1wevrtyw9ynfovw10n7ipav5ik8ds.jpeg',
-      'https://divineworkspace.com/wp-content/uploads/elementor/thumbs/Phonebooth1-rmnv58xbsxz38yjpn7713s1jzu87a10ep8k5qfdzsg.jpeg'
+      '/images/gurugram/17e904a0792c51.webp',
+      '/images/gurugram/6fdb04c382b4b2.webp',
+      '/images/gurugram/97a00d13422938.webp',
+      '/images/gurugram/4ae997ed30dbc6.webp'
     ]
   },
   // 38. CoworkInsta - DLF Phase IV
@@ -804,10 +804,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://th.bing.com/th/id/OLC.zlFQUPMhb2NABw480x360?w=323&h=200&c=8&rs=1&qlt=90&o=6&cdv=1&dpr=1.3&pid=Local',
-      'https://th.bing.com/th/id/OLC.Ecv5jpPUSThaug480x360?w=323&h=200&c=8&rs=1&qlt=90&o=6&cdv=1&dpr=1.3&pid=Local',
-      'https://www.coworkinsta.com/images/cabins/2.png',
-      'https://www.coworkinsta.com/images/cabins/3.png',
+      '/images/gurugram/206e6937017375.webp',
+      '/images/gurugram/848768a5db3f0f.webp',
+      '/images/gurugram/6aea6927cbfdd9.webp',
+      '/images/gurugram/10048c667cadc3.webp',
     ]
   },
   // 39. AltF Coworking JMD Empire Square - MG Road
@@ -823,12 +823,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹10,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/357b95df09472d27232e9ca949f5ff10b6bb262a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0359a90ae8f8cd8e99ce62885b105515d4538390.webp',
-      'https://img.cofynd.com/images/latest_images_2024/dcb9d6f51ef87632380a797a67db8ff7069f4d02.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0151e1a984514d11bd222cc5a60382d96d4aebc1.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b95b6570c8cf46edac21dc64c765cd42d317c416.webp',
-      'https://img.cofynd.com/images/latest_images_2024/752772b9a80b9109dbf3643569fdc71dc35c6619.webp'
+      '/images/gurugram/6d1282e71c1f3b.webp',
+      '/images/gurugram/e8e6145a5b01fa.webp',
+      '/images/gurugram/67518da1aa9185.webp',
+      '/images/gurugram/3c46989fff5614.webp',
+      '/images/gurugram/404070b2128d57.webp',
+      '/images/gurugram/a42e20dc2641bb.webp'
     ]
   },
   // 40. Co Offiz - Golf Course Extension Road
@@ -844,11 +844,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/9b190a724a00292cac2850dd582e59f267494729.jpg',
-      'https://img.cofynd.com/images/original/278d9488bc0247c8aa6f5d323986ab96661dcafe.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/262c765a13a39dd8f25c58c479ae36a80a5f933a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7dcaa9d67dc03a13b523937e9d67e355b8bcbef9.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ed89abd86772ccdbb11fd96a2fce4890dcadd3b3.webp'
+      '/images/gurugram/13b93861dd41c8.webp',
+      '/images/gurugram/9b5226c9fef504.webp',
+      '/images/gurugram/781d287dcc2ce2.webp',
+      '/images/gurugram/4a969d5f4843ce.webp',
+      '/images/gurugram/129552bcc5e18f.webp'
     ]
   },
   // 41. AltF Coworking Suncity Success Tower - Golf Course Extension Road
@@ -864,12 +864,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/701ea9ebae6080e6ee56d00319d76564195bcd43.webp',
-      'https://img.cofynd.com/images/original/0117f0ea11d33cdfa2e96f57326c45cf05b428e1.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/7a73b48a08f200315aa945d56c94e242b4f573df.webp',
-      'https://img.cofynd.com/images/latest_images_2024/76f61853294ab8ef7e4daaff247c80d8c03c23d7.webp',
-      'https://img.cofynd.com/images/latest_images_2024/38566c42bc50359793d025d1ad59815a6da05bb4.webp',
-      'https://img.cofynd.com/images/original/41435f0fd5d6eca65e733b3cab6b64c2f1485404.jpg'
+      '/images/gurugram/80ac8168944d35.webp',
+      '/images/gurugram/ce4b59870b5517.webp',
+      '/images/gurugram/9b993b471e957d.webp',
+      '/images/gurugram/ff4300b6fb24c1.webp',
+      '/images/gurugram/68d07e5beb444c.webp',
+      '/images/gurugram/eefa515231c3d6.webp'
     ]
   },
   // Photos added 13 Nov 2026 from https://www.coworkingcafe.com/coworking-property/in/hr/gurugram/truworx-golf-course-rd/
@@ -885,11 +885,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.coworkingcafe.com/images/EA578476-740B-40BB-B6E5-E9A26909E6B7/22512.jpg',
-      'https://cdn.coworkingcafe.com/images/E3D6E574-6D04-4237-B4E6-9D95FE8B61E1/22512.jpg',
-      'https://cdn.coworkingcafe.com/images/CBC93C35-F435-460B-BAC8-F6BB4C8A5B52/22512.jpg',
-      'https://cdn.coworkingcafe.com/images/497D075B-5236-4E86-BC8C-53411F12DCEB/22512.jpg',
-      'https://cdn.coworkingcafe.com/images/9ABB982B-8E76-4B5F-A2A0-7D0E0AF8A9D8/22512.jpg'
+      '/images/gurugram/14dd094116fdca.webp',
+      '/images/gurugram/295e006f8e46cf.webp',
+      '/images/gurugram/7faf8ec660e556.webp',
+      '/images/gurugram/e95b02fa1510f6.webp',
+      '/images/gurugram/4acfd9f473539e.webp'
     ]
   },
   // 42. Truworx - DLF Phase 1
@@ -906,14 +906,14 @@ export const gurugramSpaces = [
     priceFormatted: '₹5,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/9da94af653b311af11167906acfc94d950f46922.jpg',
-      'https://img.cofynd.com/images/original/b14ab021173a216fb935c4595efe8a12f6d8b97d.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/1d8bd716fa20c891f7e5a9c9c22309e526d337b8.webp',
-      'https://img.cofynd.com/images/latest_images_2024/3f13d66381c9aaead39c07949775a5baa4cad938.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c29deab6fff25058482eeb755e02f3496db7936e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6ad867062211136000e40739dbdf6c50c1ae38ae.webp',
-      'https://img.cofynd.com/images/original/4129cb5012772dece9a85cb8d429599916c807f2.jpg',
-      'https://img.cofynd.com/images/original/4ac2562a6e06a4fe9d77cfa08234fa5a80716858.jpg'
+      '/images/gurugram/cfb7bf6d847842.webp',
+      '/images/gurugram/b256c5a772b906.webp',
+      '/images/gurugram/4445c4e3dba7f9.webp',
+      '/images/gurugram/507bc7a0bd77a7.webp',
+      '/images/gurugram/818bd4595aeea8.webp',
+      '/images/gurugram/07b930687ec373.webp',
+      '/images/gurugram/89ef09c41f585c.webp',
+      '/images/gurugram/297397870ab3a3.webp'
     ]
   },
   // 44. Cowos - Sohna Road
@@ -929,11 +929,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/bb4f4d6aa08c88298efa372500a86d096de1da8f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/876cd5c53203bce542c4c81739db4cec04c90b3d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/78ddc2d4c6585cb7e67f2d2c4f8d68abf5369065.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d66c2576845a117924e82555eefb213b7623f7bc.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b1662883df43dbeba8402563abf6cf84bca0353d.webp'
+      '/images/gurugram/e27b0465a83029.webp',
+      '/images/gurugram/daa73349f046af.webp',
+      '/images/gurugram/22f4b61cdca71b.webp',
+      '/images/gurugram/1a72135545d1a9.webp',
+      '/images/gurugram/e2692e14041fef.webp'
     ]
   },
   // 45. Vatika First India Place - MG Road
@@ -949,11 +949,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹24,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/4157d5affcbc2d4723eca8c246e3e1f62ee3e635.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/3d646c6f9f3fe66b1c5389c530a660476eb67b3f.webp',
-      'https://img.cofynd.com/images/original/fbb91ddd1fc422a67e3ab3691c2dd2308da09c56.jpg',
-      'https://img.cofynd.com/images/original/1bf513a8b44732617339d0cca5fce792fb03e763.jpg',
-      'https://img.cofynd.com/images/original/e0312c3494d46f0bc0c35eadb5371a4b63e185e4.jpg'
+      '/images/gurugram/f2951ae972e194.webp',
+      '/images/gurugram/28d3831cd7229d.webp',
+      '/images/gurugram/96707f4687e966.webp',
+      '/images/gurugram/33c1d72a302cfd.webp',
+      '/images/gurugram/d1c5287aabd01b.webp'
     ]
   },
   // 46. SupremeWork - Sohna Road
@@ -969,13 +969,13 @@ export const gurugramSpaces = [
     priceFormatted: '₹4,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/8ec35f47432380c98a7a8cf62f83ce6bd27c05c4.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4f269b9705b546791cd67e5620c325d4fb35950f.webp',
-      'https://img.cofynd.com/images/original/c78f372da50958a3138bdbc5d665770a1daab4b9.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/d9e67f8157a32e46e99addfb8c5cb967c9328d8c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/1c1d14ddcad14b815b0d7bf510924fef6767fbc9.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6b9cbedc6186aeef7f685ead43209a595c6492c7.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2347c825f451755c5fef37d45356b7579a8de469.webp'
+      '/images/gurugram/f4f2526f8f6452.webp',
+      '/images/gurugram/c4ea6eb0565250.webp',
+      '/images/gurugram/ebd4a740c52102.webp',
+      '/images/gurugram/331ee2902fbba6.webp',
+      '/images/gurugram/1e8e0f4c0c3a93.webp',
+      '/images/gurugram/7bbc5d470b8774.webp',
+      '/images/gurugram/fccdb11d1d5699.webp'
     ]
   },
   // 47. STEP 01 WorkSpaces - Sector 32
@@ -991,12 +991,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/22743ae67cf475781c3476cfa3effdf967cb2af3.webp',
-      'https://img.cofynd.com/images/original/46ccc5ebb0411ab0f5b0b219b46fb4488d5e2c28.jpg',
-      'https://img.cofynd.com/images/original/38632147214f0bd14d62a91a175121a46e40cd27.jpg',
-      'https://img.cofynd.com/images/original/984995ab9618064885077b32fe7d0aa7d1635e29.jpg',
-      'https://img.cofynd.com/images/original/9e2552c27557e0a97bf0fcf932770791a648f358.jpg',
-      'https://img.cofynd.com/images/original/2f87ccba882016a9d980f041e3bb40d1ab6e586a.jpg'
+      '/images/gurugram/c215f77c5db46e.webp',
+      '/images/gurugram/38e6a7a2757e39.webp',
+      '/images/gurugram/e90eff94dd5ae7.webp',
+      '/images/gurugram/043aa2d3e3a4c6.webp',
+      '/images/gurugram/fe89aebd0e5d55.webp',
+      '/images/gurugram/198df326ef7d72.webp'
     ]
   },
   // 48. The OfficeBay - Manesar
@@ -1011,12 +1011,7 @@ export const gurugramSpaces = [
     period: '/ Month',
     priceFormatted: '₹4,999 / Month',
     ctaText: 'Get Quote',
-    images: [
-      'https://theofficebay.in/assets/img/3.jpg',
-      'https://theofficebay.in/assets/img/1.jpg',
-      'https://theofficebay.in/assets/img/2.jpg',
-      'https://theofficebay.in/assets/img/sl4.jpg'
-    ]
+    images: ['/images/placeholder.svg']
   },
   // 49. Vatika Business Centre Vatika Triangle - MG Road
   {
@@ -1031,13 +1026,13 @@ export const gurugramSpaces = [
     priceFormatted: '₹11,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/9abe93e3d903c645d2a0666f908d77dd43618f4b.jpg',
-      'https://img.cofynd.com/images/original/672d4dd6f3bb71a52399412bb26b458eeac474b2.jpg',
-      'https://img.cofynd.com/images/original/4469d9bec9a0d8b18854cf94fe932af8c859412a.jpg',
-      'https://img.cofynd.com/images/original/47f2384e892f409c894f8c9fa82595fbadb843ed.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/8308a62769daa03537f8454f77dbb15823768479.webp',
-      'https://img.cofynd.com/images/original/ab3033d5dcab5fbdfbb34158680ac33ab1e5a2de.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/a59cdbb2b1c43425823ff98836e93e51e6508bcd.webp'
+      '/images/gurugram/7526df202cbc1a.webp',
+      '/images/gurugram/883022e60fa03a.webp',
+      '/images/gurugram/d6df441fdf82d8.webp',
+      '/images/gurugram/47e8fb6489a576.webp',
+      '/images/gurugram/b987b7ba6bce0f.webp',
+      '/images/gurugram/57ffe822faca77.webp',
+      '/images/gurugram/1435ed7b10c777.webp'
     ]
   },
   // Photos added 13 Nov 2026 from https://coworkingers.com/?p=14366
@@ -1053,10 +1048,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹9,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2021/10/Shulin-Enterprises-Sector-32.jpg',
-      'https://coworkingers.com/wp-content/uploads/2021/10/Shulin-Enterprises-Sector-33.jpg',
-      'https://coworkingers.com/wp-content/uploads/2021/10/Shulin-Enterprises-Sector-34.jpg',
-      'https://coworkingers.com/wp-content/uploads/2021/10/Shulin-Enterprises-Sector-35.jpg'
+      '/images/gurugram/e268c4563b84ce.webp',
+      '/images/gurugram/e095ae5df35570.webp',
+      '/images/gurugram/7a873c6f8fc0b1.webp',
+      '/images/gurugram/03cca97adf94f7.webp'
     ] // TODO: add images
   },
   // 50. Shulin Enterprises - Sector 3
@@ -1073,11 +1068,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹13,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/8dd0c9d447eeb213e73c9ef36cced8edec8276c7.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/78959c9f5c2b8a7fb6181935eb90a2069f904e40.webp',
-      'https://img.cofynd.com/images/original/b53488fb995f49cf0e60f51b38e71f319987ceed.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/cc1fb722963f1755a07b9d18d3cc6edfd13e05c5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/155c5685f1198229185ffb0691e105f24888a08d.webp'
+      '/images/gurugram/17c01c372c2694.webp',
+      '/images/gurugram/acd2e4e4b7ac93.webp',
+      '/images/gurugram/6b7260eed61fbe.webp',
+      '/images/gurugram/aa2bd73fbf5f7b.webp',
+      '/images/gurugram/869947ccb620db.webp'
     ]
   },
   // 52. ThinkValley B-17 - Sector 32
@@ -1093,13 +1088,13 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/5f07c1a45a935c1318315095f1cb887ef360386f.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/200b42d1452cbdeeafc1ea2a35400a32af08c953.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fbf63ffecb198c7637201a91b59e48057241a513.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7c92ed132ed6df001e4b40ea5b1b7da9d677027f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/afeaedf623353a7e0514768ecb62011532686d72.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2dba13efdcb7d3015e7415b3fdbf93b05a7554fc.webp',
-      'https://img.cofynd.com/images/original/9ae899282f2c2e96cea4ac9b610498998f2ed7d0.jpg'
+      '/images/gurugram/252d9613bc13bd.webp',
+      '/images/gurugram/81d9efb1e097cf.webp',
+      '/images/gurugram/7b0ff69bfbbedd.webp',
+      '/images/gurugram/8578770d508a47.webp',
+      '/images/gurugram/52b13118702fc0.webp',
+      '/images/gurugram/d40e4b504b47f1.webp',
+      '/images/gurugram/58377464b5ed52.webp'
     ]
   },
   // 53. 91springboard - Udyog Vihar
@@ -1115,14 +1110,14 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/bb3750f63db36199103bef178a4ccf691186672d.jpg',
-      'https://img.cofynd.com/images/original/4633b1f7db5cb4d092a9fd43f7f1724ee5979110.jpg',
-      'https://img.cofynd.com/images/original/0f69a2654cc56ce52b573d0b6806ff2d27070aa6.jpg',
-      'https://img.cofynd.com/images/original/818cf18dc2023c99c962b711e762094d088f8415.jpg',
-      'https://img.cofynd.com/images/original/7d67e2b016210f3b2c70ec2696b457aab4a230c6.jpg',
-      'https://img.cofynd.com/images/original/59a94c451b2d4499e3a6cbb5a33df2d8f06601cd.jpg',
-      'https://img.cofynd.com/images/original/bf3727f21974b63559f8a9a1a0363a0cc9657bba.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/df83899a67768631ffea64b6cd30624328653eca.webp'
+      '/images/gurugram/629a7fdb07ba78.webp',
+      '/images/gurugram/c91bb930f8608b.webp',
+      '/images/gurugram/b76d93e16e0a58.webp',
+      '/images/gurugram/faa21fa4edc035.webp',
+      '/images/gurugram/099a49c2de98dc.webp',
+      '/images/gurugram/699fc1dc66b30a.webp',
+      '/images/gurugram/f34acb9e870869.webp',
+      '/images/gurugram/2ee2df627048cd.webp'
     ]
   },
   // 54. Work Bee India JMD Megapolis - Sohna Road
@@ -1138,12 +1133,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/a025865e5cd90cd092e2d1ceaedd7f649254899a.webp',
-      'https://img.cofynd.com/images/original/78f8b035cf28bf5df60f8a6818ed8fcf82cbcb13.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/d40dcd101f75e2f20d8952c960b14ce5178e7420.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fb527f724b17518d4f4b871d0bd2456bfd4bcfb4.webp',
-      'https://img.cofynd.com/images/original/bf126997b1ae6c85f043166799399f92ac68cbed.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/81a03ad41477a41e87d57a6332e45fc6b65a4f71.webp'
+      '/images/gurugram/8eceda05a78551.webp',
+      '/images/gurugram/1b00ae8fa26eb9.webp',
+      '/images/gurugram/8ce5d36ecf6241.webp',
+      '/images/gurugram/3eef6a382f3db7.webp',
+      '/images/gurugram/d2e07f4186472a.webp',
+      '/images/gurugram/893dc49dfe0f18.webp'
     ]
   },
   // 55. Workie - Sector 44
@@ -1159,14 +1154,14 @@ export const gurugramSpaces = [
     priceFormatted: '₹10,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/f60d1cd6daa284296bc9115d3b1f8a78907d565c.jpg',
-      'https://img.cofynd.com/images/original/ed08a7034c3fe3118414ada91e4690937040f27e.jpg',
-      'https://img.cofynd.com/images/original/11e5ad94fbfbb01b8a2ae2ca29681a653e7a88dd.jpg',
-      'https://img.cofynd.com/images/original/3a5b744c49cc64c7c1e1ca2c00830be4c46e3db0.jpg',
-      'https://img.cofynd.com/images/original/0281752763638765d35b16bd465ef40294718804.jpg',
-      'https://img.cofynd.com/images/original/478c35d672c5b8205c11dbe780acb8419c8f5fba.jpg',
-      'https://img.cofynd.com/images/original/f05046bc95b9dc669895ecaea9eb2c612e389132.jpg',
-      'https://img.cofynd.com/images/original/37264fd99bf6ba9e6f7337e0a808f556ee0b8794.jpg'
+      '/images/gurugram/92977335f8d7ff.webp',
+      '/images/gurugram/42fffb8d600736.webp',
+      '/images/gurugram/c6b7a0fadeddaf.webp',
+      '/images/gurugram/f70d369d956e03.webp',
+      '/images/gurugram/095f123f068ee6.webp',
+      '/images/gurugram/7ce0d63de17476.webp',
+      '/images/gurugram/241408c3a4838a.webp',
+      '/images/gurugram/e1fedd620e9cbe.webp'
     ]
   },
   // 56. Nimble Cowork - Udyog Vihar
@@ -1182,13 +1177,13 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/25a73d3ce02c88ad47675a1b49bc8fef938961af.jpg',
-      'https://img.cofynd.com/images/original/2fb0fd4a0be647b5f2384fc5efa66ec985da471a.jpg',
-      'https://img.cofynd.com/images/original/2564fb90911cca6bb7e664efe9b04a6cfcb67def.jpg',
-      'https://img.cofynd.com/images/original/aad1375b7eff1f9b10306f2e399bb21252460c7a.jpg',
-      'https://img.cofynd.com/images/original/924969dd76bbde1ec7821b1f0b5ce3d1a80ab586.jpg',
-      'https://img.cofynd.com/images/original/f36601ed479cb2230da28192a0a64785dbe9616b.jpg',
-      'https://img.cofynd.com/images/original/ce66e149bcd394a10b780cdb06a9611dcb3dbb5f.jpg'
+      '/images/gurugram/4444656debaad9.webp',
+      '/images/gurugram/9863c6f5562d93.webp',
+      '/images/gurugram/a4690ed86ccf83.webp',
+      '/images/gurugram/eb0ac011839ed9.webp',
+      '/images/gurugram/a1f6d28d0f0453.webp',
+      '/images/gurugram/60ded1000e9e63.webp',
+      '/images/gurugram/9e22fb025c9e74.webp'
     ]
   },
   // 57. Apeejay Business Centre - DLF Cyber City
@@ -1204,12 +1199,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹23,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/f04c0d783082b51e8f90ff2f6e796118b688f630.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0b0da2842461d74f522f58ede4ef1a22a2610f88.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c6e03b8a4e8b2e5a7b753b6d25f392bcbabe4f3b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/af9d67978cb3c7b682a7cd17d38c21b30e6dfb7a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/81a827b6cf37a77598205545dc808cd135cfb838.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4e7075bbfff0c4e98e1e8a6df5d863a1b52f5d2d.webp'
+      '/images/gurugram/7026fac36ce986.webp',
+      '/images/gurugram/5ba74f3c24c7dc.webp',
+      '/images/gurugram/1951d51defb3e2.webp',
+      '/images/gurugram/cbf7cb99b9ea64.webp',
+      '/images/gurugram/593c397e94cc2d.webp',
+      '/images/gurugram/a67b79b7a981cc.webp'
     ]
   },
   // 58. Plus Offices - Sector 44
@@ -1225,11 +1220,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/56f4e684e4b15a569422f8ef61e356579eb9a34c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7ff56844a6928864602f48c1ba930b136427425d.webp',
-      'https://img.cofynd.com/images/original/d5e3d09e77bec35c8c28fc86d8baef3527dbe685.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/b422ebc0a3b8cf0a3836232d55915d72d000b9e0.webp',
-      'https://img.cofynd.com/images/latest_images_2024/07a0ad9ebc4f3acd7328ac370b0ba77cb54a3904.webp'
+      '/images/gurugram/95ffd509e7efc9.webp',
+      '/images/gurugram/69718ecaee7bde.webp',
+      '/images/gurugram/c385230867339d.webp',
+      '/images/gurugram/c4727737cc8635.webp',
+      '/images/gurugram/17b71b0fa2d622.webp'
     ]
   },
   // 59. The Office Pass - Unitech Cyber Park
@@ -1245,11 +1240,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/ceabc9bf9f7c4c0f554695dd32b5230085eb1b80.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c82e809ac1ac571dca66a481ce5775d5f0f94625.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a0cf23a85bc1b3c8dcbd6fca0bcd1bc48a5202cc.webp',
-      'https://img.cofynd.com/images/latest_images_2024/583fcf8d25a674e7b526e358c1428f3ffe7aa27e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/bba8781baaa5b794e0eda3d9ed3c871ec4229fa9.webp'
+      '/images/gurugram/3d898b1cda8760.webp',
+      '/images/gurugram/fe7efbbff68aea.webp',
+      '/images/gurugram/c8f50f51b79d20.webp',
+      '/images/gurugram/08b583cb06c4db.webp',
+      '/images/gurugram/890ce5dc8a48a3.webp'
     ]
   },
   // 60. Cube8 MM Towers - Udyog Vihar
@@ -1265,11 +1260,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/c5aac62d9446803990235fe99820569c955c99f9.webp',
-      'https://img.cofynd.com/images/original/bf6cbce7ed4f8ff85f4eeaad5c571f031d8e0288.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/4b3d7226c6e55453b5673f8fc1160f8b9c579e52.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cd0d53c8e42e6ce70b11959d9ff497d977319301.webp',
-      'https://img.cofynd.com/images/original/8d8b572f7946dee677e17d59cb2c763d43d712c7.jpg'
+      '/images/gurugram/7daf727df0cd3d.webp',
+      '/images/gurugram/7baaae81eb9de0.webp',
+      '/images/gurugram/b5282ce7e5a77c.webp',
+      '/images/gurugram/6f3a9ff5e11460.webp',
+      '/images/gurugram/95d7974ccae88b.webp'
     ]
   },
   // 61. AltF Plaza Mall - MG Road
@@ -1285,12 +1280,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/058d19ea408da2927078adf1f735c81ef7ca71c4.jpg',
-      'https://img.cofynd.com/images/original/41d1e473425a106136043b7a51b542df3f56e1a6.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/5bed144bd19afdd058001ab2ddecc89258e7ae3b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/bd67b1671a92118eff8b091d7149830c92c476e7.webp',
-      'https://img.cofynd.com/images/latest_images_2024/1f64bac35b25dc994cc91f5f9ab1dbfada02e8b9.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8936301287ef35b1d1cbdedbffcea1c06b9dc7cf.webp'
+      '/images/gurugram/f003a2f63072e5.webp',
+      '/images/gurugram/6b81a4ecf8c0bb.webp',
+      '/images/gurugram/b1bc34d1953b60.webp',
+      '/images/gurugram/c78f3af3a0485d.webp',
+      '/images/gurugram/c52324a0c5a9c2.webp',
+      '/images/gurugram/77df71f91ae9cd.webp'
     ]
   },
   // 62. My Offiz - Udyog Vihar
@@ -1306,12 +1301,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/0b4ed11704a082dce2f53741ee3a16599ab29e29.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c210c000c65d44dfd3b515d99c58c5cb49d66da8.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d5010934ddab23e58666d1e2b2f74bb3c4b8f570.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8b7773b8bfd363949fea8a133bca45975f2caeb8.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2078dac6dc3494111484fe1b55c8a5aab2041078.webp',
-      'https://img.cofynd.com/images/latest_images_2024/39feea9ee1202a95a919422454819cf153610a2e.webp'
+      '/images/gurugram/b61a83c7940e8f.webp',
+      '/images/gurugram/1d8dc1f7d9f1c4.webp',
+      '/images/gurugram/c6c8c869ff55a3.webp',
+      '/images/gurugram/756eed1cd4b2cd.webp',
+      '/images/gurugram/39da39e5bbd98f.webp',
+      '/images/gurugram/5e67217957b7e7.webp'
     ]
   },
   // 63. Desker - Golf Course Road
@@ -1327,16 +1322,16 @@ export const gurugramSpaces = [
     priceFormatted: '₹19,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      "https://cdn.coworkingcafe.com/images/9CD7F362-EDA6-4D12-B90F-E55510A117F6/81679.jpg",
-      "https://cdn.coworkingcafe.com/images/5E6D1D75-5F8E-43B8-9621-E8924FFD174A/81679.jpg",
-      "https://cdn.coworkingcafe.com/images/38F29A80-1114-4C64-8FED-61E9CEC5A2C0/81679.jpg",
-      "https://cdn.coworkingcafe.com/images/389B4B39-6269-4B54-A90A-B9E6C771970D/81679.jpg",
-      "https://cdn.coworkingcafe.com/images/A00E02EE-521A-4F90-8EE0-87047CCA4933/81679.jpg",
-      "https://cdn.coworkingcafe.com/images/2638F003-48B5-445D-9D87-10BE733F4F91/81679.jpg",
-      "https://cdn.coworkingcafe.com/images/C6F9071E-262B-424A-B1D5-FED9E81A7D3A/81679.jpg",
-      "https://cdn.coworkingcafe.com/images/59485DB6-38BE-48CC-98C8-F45BB1EC71AB/81679.jpg",
-      "https://cdn.coworkingcafe.com/images/BBDD6B55-41A1-4AF6-9234-073AB14FC6D0/81679.jpg",
-      "https://cdn.coworkingcafe.com/images/9E289038-7115-480C-9983-32C7505470C7/81679.jpg"
+      "/images/gurugram/9fc6887c7a4d23.webp",
+      "/images/gurugram/d7b860b686c6e1.webp",
+      "/images/gurugram/82e4448c907d59.webp",
+      "/images/gurugram/0a8556ba380ab5.webp",
+      "/images/gurugram/5b95c00245219f.webp",
+      "/images/gurugram/0153c7955c935f.webp",
+      "/images/gurugram/43071e971d944c.webp",
+      "/images/gurugram/ed306c08c5bcef.webp",
+      "/images/gurugram/438405bbab1a20.webp",
+      "/images/gurugram/eab957a0c86eff.webp"
 
     ]
   },
@@ -1353,12 +1348,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹24,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/dc04f70250ffedaaf78b3dc0c20db21446174361.jpg',
-      'https://img.cofynd.com/images/original/50752ec06ce8400dbc2c4923ca360a80e78a5a59.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/3727a65246d638ef2a8b197b363ae4ddf9e89e7e.webp',
-      'https://img.cofynd.com/images/original/17b641cc63d603716c3a9a578c49b3069890a4a1.jpg',
-      'https://img.cofynd.com/images/original/27490facef5b547c25fdebe0cd49fc72600fe979.jpg',
-      'https://img.cofynd.com/images/original/a4353ffb384ceaaad223b7a7f2062ef5a522476a.jpg'
+      '/images/gurugram/53c364ce536214.webp',
+      '/images/gurugram/56054b203bdb22.webp',
+      '/images/gurugram/dd191a94fd0a3b.webp',
+      '/images/gurugram/d8f5e91970eeab.webp',
+      '/images/gurugram/4cce9b9c929aca.webp',
+      '/images/gurugram/ab9ae314a679f1.webp'
     ]
   },
   // 65. iWorkk - Sector 14
@@ -1374,11 +1369,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/a09ec8f5b8fa5d726bda3fe29ae74108bd979aef.jpg',
-      'https://img.cofynd.com/images/original/f55f3cffbca54cfcc939176bcb4d6d3b6711d5c8.jpg',
-      'https://img.cofynd.com/images/original/11215a539697a24f595b97e148ecd95619571569.jpg',
-      'https://img.cofynd.com/images/original/ac5cd7bbef9eac150afac54d1facae5ac5a01ec6.jpg',
-      'https://img.cofynd.com/images/original/94012a52ecb1c8b4e3297ed8809f7f3466a7d3f1.jpg'
+      '/images/gurugram/5c4ba80dea2da6.webp',
+      '/images/gurugram/cae401a827af9b.webp',
+      '/images/gurugram/3745a87a7c7a0f.webp',
+      '/images/gurugram/d8daed84b6e7a4.webp',
+      '/images/gurugram/33989aa2a51726.webp'
     ]
   },
   // 66. CoElevate DLF Corporate Greens - Sector 74A
@@ -1394,15 +1389,15 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      "https://officehub.s3.amazonaws.com/Assets/images/50118/Serviced-Office-%28Classic%29-Haryana-Gurugram-Sector-74a-unnamed.webp",
-      "https://officehub.s3.amazonaws.com/Assets/images/51762/Serviced-Office-%28Classic%29-Haryana-Gurugram-Tower-1-Sector-74a-20220903173230-1024x461.webp",
-      "https://officehub.s3.amazonaws.com/Assets/images/50118/Serviced-Office-%28Classic%29-Haryana-Gurugram-Sector-74a-2022-09-03.webp",
-      "https://officehub.s3.amazonaws.com/Assets/images/51762/Serviced-Office-%28Classic%29-Haryana-Gurugram-Tower-1-Sector-74a-IMG-20230511-WA0020-1024x576.webp",
-      "https://officehub.s3.amazonaws.com/Assets/images/50118/Serviced-Office-%28Classic%29-Haryana-Gurugram-Sector-74a-2022-01-17.webp",
-      "https://officehub.s3.amazonaws.com/Assets/images/50118/Serviced-Office-%28Classic%29-Haryana-Gurugram-Sector-74a-2022-03-02.webp",
-      "https://officehub.s3.amazonaws.com/Assets/images/50118/Serviced-Office-%28Classic%29-Haryana-Gurugram-Sector-74a-2023-11-22.webp",
-      "https://officehub.s3.amazonaws.com/Assets/images/51762/Serviced-Office-%28Classic%29-Haryana-Gurugram-Tower-1-Sector-74a-img4002-1-1024x768.webp",
-      "https://officehub.s3.amazonaws.com/Assets/images/51762/Serviced-Office-%28Classic%29-Haryana-Gurugram-Tower-1-Sector-74a-DLF-Corporate-Greens---Tower-112206920180522001.jpg",
+      "/images/gurugram/94bbf9ab137d80.webp",
+      "/images/gurugram/8cfef874063b0e.webp",
+      "/images/gurugram/1f52fb58256c7c.webp",
+      "/images/gurugram/10540d5109246a.webp",
+      "/images/gurugram/a97012e96b0488.webp",
+      "/images/gurugram/ca724193d6ee8b.webp",
+      "/images/gurugram/07707c2d0cd8c2.webp",
+      "/images/gurugram/25e53a91ab1681.webp",
+      "/images/gurugram/198c8986af37ab.webp",
 
     ]
   },
@@ -1419,11 +1414,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹13,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/f35d596e4d6bf6319d40c182aa1203e7a43d88f0.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ba692f5a1a2dbe925252c63ba23f842c20ec018d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0abd74944c1d4e59c172028fb68daf16dcb51afe.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e31ba091b4da9426c739e9dc0af4b8df3e49f53b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5b7d14eaac593730fc8bf0b3a7d9b534c432446d.webp'
+      '/images/gurugram/0458e6049cb0aa.webp',
+      '/images/gurugram/9276b0ea828218.webp',
+      '/images/gurugram/c0dcf511533420.webp',
+      '/images/gurugram/368d5719de0cf3.webp',
+      '/images/gurugram/ea9168c92bbf6b.webp'
     ]
   },
   // 68. Coactives - Sector 44
@@ -1439,13 +1434,13 @@ export const gurugramSpaces = [
     priceFormatted: '₹5,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/771049adb3279f259b94248b8175b0177646d738.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/48d7dea67181b0a6af69e3e97e1a2234cb6a36b4.webp',
-      'https://img.cofynd.com/images/latest_images_2024/1fd59e2244d92f363dbbde23fffe8ac1037ded44.webp',
-      'https://img.cofynd.com/images/original/a2f11379e6790e5e931d98dc4e6e2beeec264730.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/6dd854edc5b9912c69a8ddd32a57721619881dd2.webp',
-      'https://img.cofynd.com/images/original/12e60417d3bbad7c4c5d8518a697ddd12013554c.jpg',
-      'https://img.cofynd.com/images/original/af6121b44cadd726eac9520f0b6c286ac9167181.jpg'
+      '/images/gurugram/0b4d79042a0776.webp',
+      '/images/gurugram/7492637cbf5207.webp',
+      '/images/gurugram/fc8732804ccf7d.webp',
+      '/images/gurugram/fa582026f3a932.webp',
+      '/images/gurugram/f09e2980e30489.webp',
+      '/images/gurugram/546e0d123f31ea.webp',
+      '/images/gurugram/6ce9f47e7bae87.webp'
     ]
   },
   // 69. Vorkzone JMD Megapolis - Sohna Road
@@ -1461,11 +1456,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹5,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/25b5ffca273dd4adf9353c3eebae063ea5f8fc0f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/1c3253737518cd81d9ed3b7e41a8c9b00fad4e56.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ecea4bb37d0ace4a10deedb75c3e4fa46d502a01.webp',
-      'https://img.cofynd.com/images/latest_images_2024/207a7f52526ed6952b64093c242e709a3db5405d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/24697cf345fae4788d0833a396a2fbd4ca235285.webp'
+      '/images/gurugram/9d0441b5eaf66f.webp',
+      '/images/gurugram/651e2d09332025.webp',
+      '/images/gurugram/345f515b9deb96.webp',
+      '/images/gurugram/89f255f4391639.webp',
+      '/images/gurugram/064cbe9e884957.webp'
     ]
   },
   // 70. Incuspaze - Udyog Vihar
@@ -1481,12 +1476,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/5b1bd7bb2e07e45333c1ed034e653fe4271edb60.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cbc1e70336d99bba5df69db26d149ceb64ca2109.webp',
-      'https://img.cofynd.com/images/latest_images_2024/09176d030824c878427be4384f2d2e348797c27f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8de6d3851be1a63484e458bceacc0ac81dc4bf91.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c1969a765fe6b743519ddb7380795fb3260badb8.webp',
-      'https://img.cofynd.com/images/latest_images_2024/efb6f77b9ef0af73bc2610c02f54c5d836271463.webp'
+      '/images/gurugram/7a8bb3a2908236.webp',
+      '/images/gurugram/486e7534109ea3.webp',
+      '/images/gurugram/47f657dcc2aa57.webp',
+      '/images/gurugram/aab77b375dc0bf.webp',
+      '/images/gurugram/4099613437a095.webp',
+      '/images/gurugram/35274c49935a40.webp'
     ]
   },
   // 71. Oahfeo Workspaces - Sector 46
@@ -1502,12 +1497,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹4,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/9495771ff84aece577d6b73631e5bf8f4699f042.webp',
-      'https://img.cofynd.com/images/original/c88775fa5d769a803cb4d10013fa13eb56e527a8.jpg',
-      'https://img.cofynd.com/images/original/d3d838053fab3d89a3e409e88a7d9185b88995b7.jpg',
-      'https://img.cofynd.com/images/original/e8a9501cab724849e2d53f9ae0d9e69f74e4c5eb.jpg',
-      'https://img.cofynd.com/images/original/0b7710299bb28d0f3cf731a24ca9e47260661cf9.jpg',
-      'https://img.cofynd.com/images/original/fa43f5d14e3aecf6701fbde4ee66367518668d02.jpg'
+      '/images/gurugram/fda67fa5fa1f15.webp',
+      '/images/gurugram/c3a25e4a04948c.webp',
+      '/images/gurugram/1c1d803519c3a1.webp',
+      '/images/gurugram/98cde14a01ea65.webp',
+      '/images/gurugram/8f4238783dcecb.webp',
+      '/images/gurugram/75f92066fba9dc.webp'
     ]
   },
   // 72. 91springboard - Udyog Vihar
@@ -1523,12 +1518,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹9,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/ecafa974d23d516fab40e391df950a2782ca25d5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5dab9cfb3b6624e89649b7235a465b1ef1eaa966.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e8111dd45b932628821cb3166f8779a261acc129.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a17ac852ac28355d6c0834e7429c6b951e976102.webp',
-      'https://img.cofynd.com/images/latest_images_2024/947e2c156c9b0757de0c5f263772a18098e1dd25.webp',
-      'https://img.cofynd.com/images/latest_images_2024/55e3e19b32da98fe1506f98f1920f9aa9b629985.webp'
+      '/images/gurugram/8b7118320211f6.webp',
+      '/images/gurugram/3d5addc9636e40.webp',
+      '/images/gurugram/0c0ee85f2877f6.webp',
+      '/images/gurugram/90b07a4e586da7.webp',
+      '/images/gurugram/b3850ee06d24d5.webp',
+      '/images/gurugram/38b10995a70b18.webp'
     ]
   },
   // 73. Innohouse - Sector 32
@@ -1544,11 +1539,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/5a9361ca1345fdcfbece2d578558bcea640164e7.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6d8725cbfe3f4d59e4b8cc1489b52eeb430b9c19.webp',
-      'https://img.cofynd.com/images/latest_images_2024/99bc50c112c5bc5613e9ec4caa75a29851d6a387.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7963c1f4997b89b99a197a8af14984a5b240ad9b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e631c030fe9d2d51840b26732e6c3e0daf0c5468.webp'
+      '/images/gurugram/b117e6c092d370.webp',
+      '/images/gurugram/46e8c27a0a74dd.webp',
+      '/images/gurugram/e562e91b0d0063.webp',
+      '/images/gurugram/5cd1272aeb3146.webp',
+      '/images/gurugram/1801a0c081f7e2.webp'
     ]
   },
   // 74. Redbasil - DLF Phase 1
@@ -1564,10 +1559,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/w_750/f_auto/workspaces/redbasil-ashokmarg/dedicated/csycmv.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/w_384/f_auto/workspaces/redbasil-ashokmarg/dedicated/vnf5q3.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/w_384/f_auto/workspaces/redbasil-ashokmarg/dedicated/u73vfn.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/w_384/f_auto/workspaces/redbasil-ashokmarg/dedicated/nxrcd5.jpg'
+      '/images/gurugram/b6d5b8338f81dd.webp',
+      '/images/gurugram/9a51769ac55a6e.webp',
+      '/images/gurugram/7eb474cc6d0d18.webp',
+      '/images/gurugram/7ac586cecafeac.webp'
     ]
   },
   // 75. Team CoWork - Sector 26
@@ -1583,12 +1578,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/c255113cc1beaebdd49df72f2dbbcfa11041376b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/54043fc0e39964d277c426b890caf99da77e8157.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6c472b06a7d7ac2e5ae0cb3bf05732528ad779b1.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2b87f0d7e40503cd6d9bcc963a5d3a684f518486.webp',
-      'https://img.cofynd.com/images/original/93759afc9d41a2b3b4b87d072f31352df977e497.jpg',
-      'https://img.cofynd.com/images/original/d84a5322ccc7c61132169d70306c776c8dfaa47b.jpg'
+      '/images/gurugram/0f98109c0fbcb8.webp',
+      '/images/gurugram/5f4efdffa1d92c.webp',
+      '/images/gurugram/510a4c4e441c19.webp',
+      '/images/gurugram/993259f5512f9b.webp',
+      '/images/gurugram/efc32f9ff2397c.webp',
+      '/images/gurugram/8ae1837255fff8.webp'
     ]
   },
   // 76. BuildUP WorkSpaces - Udyog Vihar
@@ -1604,11 +1599,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹4,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/2c9f3e11e19a652e21a0406ae0e2d215b9a0af48.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d6c37d26348f5530e438c94b82b464adcd9e4466.webp',
-      'https://img.cofynd.com/images/latest_images_2024/436484f26a149d6f36b66ea63494f514845cbd65.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fd128ca7cece811156ff45d161c072041cb5e13b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8f25e853857ad98fc53f3a46c3e0cd6e3d7b437f.webp'
+      '/images/gurugram/4bfc5bc36792e3.webp',
+      '/images/gurugram/863e430ce8966d.webp',
+      '/images/gurugram/9b6148d592b297.webp',
+      '/images/gurugram/96de98a13fa024.webp',
+      '/images/gurugram/b8c85330280080.webp'
     ]
   },
   // 77. 91Springboard Vatika Triangle - MG Road
@@ -1624,13 +1619,13 @@ export const gurugramSpaces = [
     priceFormatted: '₹15,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/e4f8692d45e9524394e898ab703367708f63a8d8.webp',
-      'https://img.cofynd.com/images/latest_images_2024/9fea82fbb665e62d86d1e122cd423bd6bd94560a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/23447cfc1374ed53e0fc3a4d242a0c0987493302.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b9848cd9d153212595d038b67eb38a31e0f38a36.webp',
-      'https://img.cofynd.com/images/latest_images_2024/64e1faac7cde403acdb35fd3296d2c4dc2171c01.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fa90de415cbc84ecb38e7596907b12c32be1b4a7.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7400623df8714d25fbbaec18167dd719a1688b9f.webp'
+      '/images/gurugram/06b26c660d9bb1.webp',
+      '/images/gurugram/015668a86e0600.webp',
+      '/images/gurugram/a9356f3201318c.webp',
+      '/images/gurugram/44dd51af7c20d8.webp',
+      '/images/gurugram/ad0dd0488f52b0.webp',
+      '/images/gurugram/c72b58fc85351a.webp',
+      '/images/gurugram/152f40bd4d910f.webp'
     ]
   },
   // 78. 91springboard DLF Building No 7A - DLF Cyber City
@@ -1646,16 +1641,16 @@ export const gurugramSpaces = [
     priceFormatted: '₹24,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      "https://www.91springboard.com/wp-content/uploads/2024/01/DLF-Cyber-City-Desk.png",
-      "https://www.91springboard.com/wp-content/uploads/2023/11/DLF-1.png",
-      "https://www.91springboard.com/wp-content/uploads/2023/11/DLF-2.png",
-      "https://www.91springboard.com/wp-content/uploads/2023/11/DLF-3.png",
-      "https://www.91springboard.com/wp-content/uploads/2023/11/DLF-4.png",
-      "https://www.91springboard.com/wp-content/uploads/2023/11/DLF-5.png",
-      "https://www.91springboard.com/wp-content/uploads/2023/11/DLF-6.png",
-      "https://officehub.s3.amazonaws.com/Assets/images/51378/Serviced-Office-%28Classic%29-Haryana-Haryana-7a-Dlf-Cyber-City-Dlf-Phase-2-Sector-24-mbgwtz.webp",
-      "https://officehub.s3.amazonaws.com/Assets/images/33638/Coworking-Space-Haryana-Gurugram-Dlf-Phase-2-Sector-242023-12-06%20%286%29.jpg",
-      "https://officehub.s3.amazonaws.com/Assets/images/33638/Coworking-Space-Haryana-Gurugram-Dlf-Phase-2-Sector-242023-12-06%20%2810%29.jpg"
+      "/images/gurugram/03fc1580fb72d8.webp",
+      "/images/gurugram/4fc75a5c3814cf.webp",
+      "/images/gurugram/9f00f309a59c8a.webp",
+      "/images/gurugram/6f1c6755f9b5a2.webp",
+      "/images/gurugram/c2dca88e73597b.webp",
+      "/images/gurugram/64b6246a815391.webp",
+      "/images/gurugram/236f7d1bdf71d0.webp",
+      "/images/gurugram/0c75d817d942a3.webp",
+      "/images/gurugram/4a64af71f3f244.webp",
+      "/images/gurugram/3951fb30953b86.webp"
 
     ]
   },
@@ -1686,11 +1681,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/8100f631d979a701ff6195f414b5956c5cd19e25.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6cac8c89bb9240c1b8515ea13ecf68c018135881.webp',
-      'https://img.cofynd.com/images/latest_images_2024/079f49b2f5b205f368fdfd3afa06ff38ef7943f9.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6fa1eee40690206302900363179f2caaa37d0f6c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8f2a0a107f6acb201d37449290b3be394e8bf2cc.webp'
+      '/images/gurugram/9c68914f25f370.webp',
+      '/images/gurugram/aecb423c57bfe0.webp',
+      '/images/gurugram/968d7ce678c078.webp',
+      '/images/gurugram/9468a068d45793.webp',
+      '/images/gurugram/b757c27d8590f9.webp'
     ]
   },
   // 81. TRIOS Akaya One - Sector 32
@@ -1706,11 +1701,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/e1a43f80b88622656cbb8c3b2647eff729359ddd.webp',
-      'https://img.cofynd.com/images/latest_images_2024/205fd677389eab3f9aa633d9612e5b93c351e08a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/63dd0d9d31cbc6d38399274866b8aeda88460b98.webp',
-      'https://img.cofynd.com/images/latest_images_2024/1529283127543a90e046ce8c62a1f2210e5ac4b9.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4ddb4571a4a50451c0c2d33ffd71be24203091b8.webp'
+      '/images/gurugram/6762081f0ae8fc.webp',
+      '/images/gurugram/f23ce214038211.webp',
+      '/images/gurugram/fbf5fde24c5246.webp',
+      '/images/gurugram/0881efb1df55a3.webp',
+      '/images/gurugram/41ca394bc7b6dd.webp'
     ]
   },
   // 82. The Circle Work Palm Spring Plaza - Golf Course Road
@@ -1726,10 +1721,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹19,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/the-circlework-palm-springs-plaza/exterior/uj92qa.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/the-circlework-palm-springs-plaza/dedicated/9u7t7x.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/the-circlework-palm-springs-plaza/dedicated/sjye5h.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/the-circlework-palm-springs-plaza/dedicated/cc42sz.jpg'
+      '/images/gurugram/c777743fc1ee26.webp',
+      '/images/gurugram/7687e8200451fc.webp',
+      '/images/gurugram/9a88aee6a7b6da.webp',
+      '/images/gurugram/dc45186c1d5813.webp'
     ]
   },
   // 83. One Co.Work - Sushant Lok Phase I
@@ -1745,10 +1740,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹5,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/one-co.work-sushant-lok/dedicated/832jdd.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/one-co.work-sushant-lok/dedicated/ys2pb7.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/one-co.work-sushant-lok/dedicated/rcw7t4.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/one-co.work-sushant-lok/dedicated/8h7yde.jpg'
+      '/images/gurugram/443e3329e99140.webp',
+      '/images/gurugram/090a21c0debb4e.webp',
+      '/images/gurugram/e47236d288cded.webp',
+      '/images/gurugram/81f596be40010f.webp'
     ]
   },
   // 84. SupremeWork - Sohna Road
@@ -1764,9 +1759,9 @@ export const gurugramSpaces = [
     priceFormatted: '₹4,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://imgcdn.houssed.com/assets/Files/Projects/147020/Sample%20Apartment/trade-2-1755430981-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/147020/Sample%20Apartment/trade-3-1755430981-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/147020/Sample%20Apartment/trade-1-1755430981-thumb.webp'
+      '/images/gurugram/7459a6de8e7425.webp',
+      '/images/gurugram/b4104575e708c9.webp',
+      '/images/gurugram/f020c999d28fd9.webp'
     ]
   },
   // 85. Startup Office 101 - Golf Course Road
@@ -1781,12 +1776,7 @@ export const gurugramSpaces = [
     period: '/ Month',
     priceFormatted: '₹11,999 / Month',
     ctaText: 'Get Quote',
-    images: [
-      "https://startupoffices.in/wp-content/uploads/2021/07/office-seating-space-gurgaon-office-potrait.jpg",
-      "https://startupoffices.in/wp-content/uploads/2023/08/types-of-office-space-scaled.jpg",
-      "https://startupoffices.in/wp-content/uploads/2023/08/flexible-working-office-1024x678.jpg",
-      "https://startupoffices.in/wp-content/uploads/2024/01/shared-work-space-min-1024x683.jpg"
-    ]
+    images: ['/images/placeholder.svg']
   },
   // 86. Regus Unitech Cyber Park 2 - Sector 39
   {
@@ -1801,10 +1791,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹12,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/regus-unitech-cyber-park-2/vypjse.jpg',
-      "https://imagedelivery.net/hqJxI8rUiqlrmmYC5X1wIA/96782d8f-34d0-470e-1e26-559e09c2c300/public",
-      "https://imagedelivery.net/hqJxI8rUiqlrmmYC5X1wIA/bf9f70b3-fe21-4896-8de7-0c22a9e9ad00/public",
-      "https://imagedelivery.net/hqJxI8rUiqlrmmYC5X1wIA/085120df-dc85-4b70-c8fd-49f08d1ad400/public"
+      '/images/gurugram/d20ffd97bb95a8.webp',
+      "/images/gurugram/e60173af0a3c53.webp",
+      "/images/gurugram/98f23b610915ba.webp",
+      "/images/gurugram/4fa1e34345c370.webp"
 
     ]
   },
@@ -1821,10 +1811,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹9,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/india-accelerator-bptp-centra-one/flexi/plans/flexi-desk/qt3ft7.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/india-accelerator-bptp-centra-one/flexi/9s7e7j.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/india-accelerator-bptp-centra-one/flexi/yqc7f9.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/india-accelerator-bptp-centra-one/flexi/ggz524.jpg'
+      '/images/gurugram/8d1bef18154b45.webp',
+      '/images/gurugram/3590d444eca803.webp',
+      '/images/gurugram/b745448c83b8fe.webp',
+      '/images/gurugram/ca33c50d388e8c.webp'
     ]
   },
   // 88. Spring House Welldone Tech Park - Sohna Road
@@ -1840,12 +1830,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹5,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.coworkingcafe.com:443/images/F85E87A6-7E05-4F28-9A50-B39782CCF236/22863.jpg',
-      'https://cdn.coworkingcafe.com:443/images/8DF8D76A-E674-4B29-B24D-A1D9B8D16BAF/22863.jpg',
-      'https://cdn.coworkingcafe.com:443/images/41338FFB-49C1-46ED-BD18-806FD9CB3092/22863.jpg',
-      'https://cdn.coworkingcafe.com:443/images/ABFD2418-4B64-4F4A-BE6A-16537AE65766/22863.jpg',
-      'https://cdn.coworkingcafe.com:443/images/A039136F-3BA6-43A3-9360-43C0DEF98457/22863.jpg',
-      'https://cdn.coworkingcafe.com:443/images/1E70D182-70FF-48E5-BA54-5684F30C58FA/22863.jpg'
+      '/images/gurugram/90235392ea47d0.webp',
+      '/images/gurugram/1d274f3965f992.webp',
+      '/images/gurugram/f28cc406ee4694.webp',
+      '/images/gurugram/f285e045f8db41.webp',
+      '/images/gurugram/39fbb9908008d0.webp',
+      '/images/gurugram/d8911268252d54.webp'
     ]
   },
   // 89. DesqWorx JMD Megapolis - Sohna Road
@@ -1861,12 +1851,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://imgcdn.houssed.com/assets/Files/Projects/146630/Sample%20Apartment/dddd-1-1755093871-thumb.webp',
-      "https://imgcdn.houssed.com/assets/Files/Projects/146630/Sample%20Apartment/dddd-1-1755093871.webp",
-      "https://imgcdn.houssed.com/assets/Files/Projects/146630/Sample%20Apartment/dddd-2-1755093871.webp",
-      "https://imgcdn.houssed.com/assets/Files/Projects/146630/Sample%20Apartment/dddd-3-1755093871.webp",
-      "https://imgcdn.houssed.com/assets/Files/Projects/146630/Sample%20Apartment/dddd-4-1755093871.webp",
-      "https://imgcdn.houssed.com/assets/Files/Projects/146630/Sample%20Apartment/dddd-5-1755093871.webp"
+      '/images/gurugram/e8d16910ce76b6.webp',
+      "/images/gurugram/f7978683121d82.webp",
+      "/images/gurugram/ddde118d2ef0ca.webp",
+      "/images/gurugram/ef2a7d8035659f.webp",
+      "/images/gurugram/f7f601a7eed26a.webp",
+      "/images/gurugram/b1901001cead21.webp"
 
     ]
   },
@@ -1883,14 +1873,14 @@ export const gurugramSpaces = [
     priceFormatted: '₹14,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      "https://cdn.coworkingcafe.com/images/2265A32E-2703-4E43-BCB0-81BA2EEBBE5B/78107.jpg",
-      "https://cdn.coworkingcafe.com/images/6DCBD410-9328-4E8D-9C0F-55F8F94D9B4B/78107.jpg",
-      "https://cdn.coworkingcafe.com/images/972E61A4-A8A5-47E9-815C-7EC43465906B/78107.jpg",
-      "https://cdn.coworkingcafe.com/images/DAA445C5-9216-450F-85F0-4B494107A8A8/78107.jpg",
-      "https://cdn.coworkingcafe.com/images/040A0958-BC9A-4839-A405-B5B852919ABA/78107.jpg",
-      "https://cdn.coworkingcafe.com/images/1706301B-0CDE-43D2-8989-986C23166E0D/78107.jpg",
-      "https://cdn.coworkingcafe.com/images/4453CD14-507A-40B0-9BAD-C1E97A9253B0/78107.jpg",
-      "https://cdn.coworkingcafe.com/images/559AE539-5EE6-4F46-8DC1-B58E462B6069/78107.jpg"
+      "/images/gurugram/d2710a3758540a.webp",
+      "/images/gurugram/95fbced5b3e4c8.webp",
+      "/images/gurugram/c4356e089a8f02.webp",
+      "/images/gurugram/049da6f06dd1b0.webp",
+      "/images/gurugram/c32ce6b8b6f48a.webp",
+      "/images/gurugram/e422ea25dc0b6f.webp",
+      "/images/gurugram/7063e95f93d9dd.webp",
+      "/images/gurugram/c064920e9367ed.webp"
     ]
   },
   // 91. Corporate Nexus - Sector 18
@@ -1906,10 +1896,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/corporate-nexus-intellect/b8wvjt.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/corporate-nexus-intellect/pnhtgm.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/corporate-nexus-intellect/gn2q8q.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/corporate-nexus-intellect/mme8eg.jpg'
+      '/images/gurugram/5dc5f24528aa30.webp',
+      '/images/gurugram/a8daa622ba2cb0.webp',
+      '/images/gurugram/58f2d6789cb4a9.webp',
+      '/images/gurugram/5677985a73e67f.webp'
     ]
   },
   // 92. WorkPod - Sector 44
@@ -1925,10 +1915,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/workpod-sector44gurgaon/dedicated/fs6pgv.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/workpod-sector44gurgaon/dedicated/4uxxbr.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/workpod-sector44gurgaon/dedicated/bbya38.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/workpod-sector44gurgaon/dedicated/vb2b7e.jpg'
+      '/images/gurugram/e9a2ade3651814.webp',
+      '/images/gurugram/197f1d55a7e870.webp',
+      '/images/gurugram/4a78770d43ffcf.webp',
+      '/images/gurugram/118a5d984a74e3.webp'
     ]
   },
   // 93. Spring House JMD Galleria - DLF Phase IV
@@ -1944,10 +1934,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/springhouse-jmd-galleria/managed-office/5fr75n.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/springhouse-jmd-galleria/managed-office/4kaxjr.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/springhouse-jmd-galleria/managed-office/auqzaa.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/springhouse-jmd-galleria/managed-office/qu3s4r.jpg'
+      '/images/gurugram/08371e3bec592a.webp',
+      '/images/gurugram/1888ff8651aa67.webp',
+      '/images/gurugram/5197497d313425.webp',
+      '/images/gurugram/33c0ce966f7000.webp'
     ]
   },
   {
@@ -1977,9 +1967,9 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://imgcdn.houssed.com/assets/Files/Projects/147018/Sample%20Apartment/ocus-3-1755429640-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/147018/Sample%20Apartment/ocus-1-1755429640-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/147018/Sample%20Apartment/ocus-2-1755429640-thumb.webp'
+      '/images/gurugram/a3b32424273f43.webp',
+      '/images/gurugram/64fef9de9f9d18.webp',
+      '/images/gurugram/a32dd3444373f9.webp'
     ]
   },
   // 96. Innov8 DLF Cybergreen - DLF Cyber Greens
@@ -1995,10 +1985,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹20,999 / Year',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/innov8-cybergreen-cybercity-dlf-cybergreen/exterior/pux6y6.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/innov8-cybergreen-cybercity-dlf-cybergreen/9yswrz.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/innov8-cybergreen-cybercity-dlf-cybergreen/7xq38y.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/innov8-cybergreen-cybercity-dlf-cybergreen/qnxn23.jpg'
+      '/images/gurugram/a6e59b00f81b91.webp',
+      '/images/gurugram/39de55c088762b.webp',
+      '/images/gurugram/2abdd765028726.webp',
+      '/images/gurugram/059ee4e6b02822.webp'
     ]
   },
   // 97. Avanta Business Centre - MG Road
@@ -2014,10 +2004,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹14,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/avanta-business-centre-mgf-metropolis-mall/flexi/xym7m6.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/avanta-business-centre-mgf-metropolis-mall/flexi/9ad43x.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/avanta-business-centre-mgf-metropolis-mall/flexi/yup6md.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/avanta-business-centre-mgf-metropolis-mall/flexi/uxqt9r.jpg'
+      '/images/gurugram/1366d6510defe6.webp',
+      '/images/gurugram/a10fae1b8ae74d.webp',
+      '/images/gurugram/c01d396af0bf60.webp',
+      '/images/gurugram/fa042783dbc92f.webp'
     ]
   },
   // 98. SupremeWork Eros City Square Mall - Sector 49
@@ -2033,12 +2023,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.coworkingcafe.com:443/images/D95C1D14-8326-4F6B-8F87-774F522FBE79/92790.jpg',
-      'https://cdn.coworkingcafe.com:443/images/591EE010-B631-4F8D-9921-AE16FA609C6B/92790.jpg',
-      'https://cdn.coworkingcafe.com:443/images/4ECC64F0-B02A-4DB8-955F-B22C9E38B4A9/92790.jpg',
-      'https://cdn.coworkingcafe.com:443/images/A9269ECF-CC1A-4877-9893-79549EC36E7B/92790.jpg',
-      'https://cdn.coworkingcafe.com:443/images/317996F7-7A89-48B0-8DB6-F3467F8F9664/92790.jpg',
-      'https://cdn.coworkingcafe.com:443/images/6227857D-A6DC-466E-B243-BBAB7DD12D27/92790.jpg'
+      '/images/gurugram/d1ae86e787ab1d.webp',
+      '/images/gurugram/ed39e3919dc8ea.webp',
+      '/images/gurugram/f0a44beef03ce9.webp',
+      '/images/gurugram/8e5229772e792b.webp',
+      '/images/gurugram/c508725463a8a5.webp',
+      '/images/gurugram/cb124e8e712a0b.webp'
     ]
   },
   // 99. Spring House Grand Mall - MG Road
@@ -2054,10 +2044,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹11,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://imgcdn.houssed.com/assets/Files/Projects/146828/Sample%20Apartment/Mall-4-1755238607-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146828/Sample%20Apartment/Mall-3-1755238607-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146828/Sample%20Apartment/Mall-1-1755238607-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146828/Sample%20Apartment/Mall-2-1755238607-thumb.webp'
+      '/images/gurugram/bc2360fc21cf68.webp',
+      '/images/gurugram/1f8b517491042b.webp',
+      '/images/gurugram/2a54d82258972a.webp',
+      '/images/gurugram/6a80a7e6e50efc.webp'
     ]
   },
   // 100. Fume Coworking 1.0 - Sector 18
@@ -2073,11 +2063,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/fume-coworking-udyogvihar/vnjjmn.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/fume-coworking-udyogvihar/vk9s5v.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/fume-coworking-udyogvihar/hggd5n.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/fume-coworking-udyogvihar/2g3x4e.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/fume-coworking-udyogvihar/fwhr9m.jpg'
+      '/images/gurugram/ae4dccd69b08fb.webp',
+      '/images/gurugram/09b49bbf503bc3.webp',
+      '/images/gurugram/1ba3e36ff57459.webp',
+      '/images/gurugram/816aae2c716fee.webp',
+      '/images/gurugram/7461c23529631f.webp'
     ]
   },
   // 101. Worxspace Coworking Welldone Tech Park - Sohna Road
@@ -2093,10 +2083,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/worxspace-coworking-welldone-tech-park/exterior/m5z2ge.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/worxspace-coworking-welldone-tech-park/dedicated/u6kh4v.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/worxspace-coworking-welldone-tech-park/dedicated/hckq89.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/worxspace-coworking-welldone-tech-park/dedicated/zxmedk.jpg'
+      '/images/gurugram/4bcaff053d451f.webp',
+      '/images/gurugram/76a1a5229606c2.webp',
+      '/images/gurugram/c208040b182aa3.webp',
+      '/images/gurugram/2b01a84ae7494b.webp'
     ]
   },
   // 102. Incuspaze Campus 2 - Sector 18
@@ -2112,11 +2102,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://imgcdn.houssed.com/assets/Files/Projects/145761/Project%20Image/Cmapus2-P-1754311363-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/145761/Sample%20Apartment/Campus2-1-1754311376-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/145761/Sample%20Apartment/Campus2-2-1754311376-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/145761/Sample%20Apartment/Campus2-3-1754311376-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/145761/Sample%20Apartment/Campus2-4-1754311376-thumb.webp'
+      '/images/gurugram/640f67979175c0.webp',
+      '/images/gurugram/10c3a9bd2f4144.webp',
+      '/images/gurugram/68b1386db0431b.webp',
+      '/images/gurugram/10fd59b5879319.webp',
+      '/images/gurugram/d3f165c5415cc3.webp'
     ]
   },
   // 103. Incuspaze M3M Urbana - Golf Course Extension Road
@@ -2132,10 +2122,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://imgcdn.houssed.com/assets/Files/Projects/145762/Sample%20Apartment/Urium-1-1754311863-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/145762/Sample%20Apartment/Urium-4-1754311863-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/145762/Sample%20Apartment/Urium-2-1754311863-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/145762/Sample%20Apartment/uRIUM-3-1754311863-thumb.webp'
+      '/images/gurugram/5fbe1d25a6ad5d.webp',
+      '/images/gurugram/b24b851b4ffce2.webp',
+      '/images/gurugram/6aff18a6208787.webp',
+      '/images/gurugram/e977a77825ba76.webp'
     ]
   },
   // 104. Startup Offices India - Golf Course Road
@@ -2150,18 +2140,7 @@ export const gurugramSpaces = [
     period: '/ Month',
     priceFormatted: '₹7,499 / Month',
     ctaText: 'Get Quote',
-    images: [
-      "https://startupoffices.in/wp-content/uploads/2021/07/co-working-space-49.jpg",
-      "https://startupoffices.in/wp-content/uploads/2021/07/common-seating-area.jpg",
-      "https://startupoffices.in/wp-content/uploads/2021/07/dedicated-desk.jpg",
-      "https://startupoffices.in/wp-content/uploads/2021/07/dedicated-seating.jpg",
-      "https://startupoffices.in/wp-content/uploads/2021/07/private-office.jpg",
-      "https://startupoffices.in/wp-content/uploads/2021/07/private-office-space.jpg",
-      "https://startupoffices.in/wp-content/uploads/2021/07/shared-cowork-seating.jpg",
-      "https://startupoffices.in/wp-content/uploads/2021/07/office-seating-space-gurgaon-office-potrait.jpg",
-      "https://startupoffices.in/wp-content/uploads/2019/11/coworking-space.jpg"
-
-    ]
+    images: ['/images/placeholder.svg']
   },
   // 105. Collabora8 - MG Road
   {
@@ -2176,10 +2155,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹12,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://imgcdn.houssed.com/assets/Files/Projects/147038/Sample%20Apartment/vip-1-1755412438-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/147038/Sample%20Apartment/vip-3-1755412438-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/147038/Sample%20Apartment/vip-2-1755412438-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/147038/Sample%20Apartment/vip-4-1755412438-thumb.webp'
+      '/images/gurugram/a66577a93c8743.webp',
+      '/images/gurugram/fd1d5e70251e06.webp',
+      '/images/gurugram/efd3c602b7043e.webp',
+      '/images/gurugram/6ee79507a54fc1.webp'
     ]
   },
   // 106. Whizdom Club - Golf Course Road
@@ -2194,13 +2173,7 @@ export const gurugramSpaces = [
     period: '/ Month',
     priceFormatted: '₹18,999 / Month',
     ctaText: 'Get Quote',
-    images: [
-      'https://officekhojo.lovable.app/__l5e/assets-v1/3078194b-5c0c-47a2-b667-86b1eefbe6e4/1-20.webp',
-      'https://officekhojo.lovable.app/__l5e/assets-v1/8f98252f-3c0d-4b3e-ab90-13e276a0a474/2-18.webp',
-      'https://officekhojo.lovable.app/__l5e/assets-v1/3174af88-07b2-4af1-9179-21092d94e791/3-20.webp',
-      'https://officekhojo.lovable.app/__l5e/assets-v1/2e08a1d0-821e-4735-a3ba-7d6399c32465/4-18.webp',
-      'https://officekhojo.lovable.app/__l5e/assets-v1/1a776b17-5ff4-4f81-9762-77ed6fd204c9/5-20.webp'
-    ]
+    images: ['/images/placeholder.svg']
   },
   // 107. AltF MPD Tower - Golf Course Road
   {
@@ -2215,12 +2188,12 @@ export const gurugramSpaces = [
     priceFormatted: '₹13,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://imgcdn.houssed.com/assets/Files/Projects/146919/Sample%20Apartment/mdp-6-1755254150-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146919/Sample%20Apartment/mdp-1-1755254150-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146919/Sample%20Apartment/mdp-2-1755254150-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146919/Sample%20Apartment/mdp-3-1755254150-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146919/Sample%20Apartment/mdp-5-1755254150-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146919/Sample%20Apartment/mdp-4-1755254150-thumb.webp'
+      '/images/gurugram/7a14a7cd9a180d.webp',
+      '/images/gurugram/c595421ec5737c.webp',
+      '/images/gurugram/9896d719a6d6e4.webp',
+      '/images/gurugram/665d63afde0e6a.webp',
+      '/images/gurugram/8889ea9534cb75.webp',
+      '/images/gurugram/0c3824a881467c.webp'
     ]
   },
   // 108. SupremeWork - Sector 44
@@ -2236,9 +2209,9 @@ export const gurugramSpaces = [
     priceFormatted: '₹4,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://imgcdn.houssed.com/assets/Files/Projects/147017/Sample%20Apartment/three-2-1755428226-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/147017/Sample%20Apartment/three-3-1755428226-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/147017/Sample%20Apartment/three-1-1755428226-thumb.webp'
+      '/images/gurugram/61e72294cb4344.webp',
+      '/images/gurugram/88d2dacf8a47c3.webp',
+      '/images/gurugram/a16a32dba6ee89.webp'
     ]
   },
   // 109. Cospaces - Sector 44
@@ -2254,16 +2227,16 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      "https://officehub.s3.amazonaws.com/Assets/images/49246/Serviced-Office-%28Classic%29-Haryana-Gurgaon-Plot-17-Dlf-Phase-1-Golf-Course-Road-Sector-28-3931230937253219562787562425743551815922374n.jpg",
-      "https://officehub.s3.amazonaws.com/Assets/images/49246/Serviced-Office-%28Classic%29-Haryana-Gurgaon-Plot-17-Dlf-Phase-1-Golf-Course-Road-Sector-28-32898292233584148910728754150309041000507169n.jpg",
-      "https://officehub.s3.amazonaws.com/Assets/images/49246/Serviced-Office-%28Classic%29-Haryana-Gurgaon-Plot-17-Dlf-Phase-1-Golf-Course-Road-Sector-28-4.png",
-      "https://officehub.s3.amazonaws.com/Assets/images/49246/Serviced-Office-%28Classic%29-Haryana-Gurgaon-Plot-17-Dlf-Phase-1-Golf-Course-Road-Sector-28-5.png",
-      "https://officehub.s3.amazonaws.com/Assets/images/49246/Serviced-Office-%28Classic%29-Haryana-Gurgaon-Plot-17-Dlf-Phase-1-Golf-Course-Road-Sector-28-2024-06-25-2.jpg",
-      "https://officehub.s3.amazonaws.com/Assets/images/49246/Serviced-Office-%28Classic%29-Haryana-Gurgaon-Plot-17-Dlf-Phase-1-Golf-Course-Road-Sector-28-2024-06-25-3.jpg",
-      "https://officehub.s3.amazonaws.com/Assets/images/49246/Serviced-Office-%28Classic%29-Haryana-Gurgaon-Plot-17-Dlf-Phase-1-Golf-Course-Road-Sector-28-2024-06-25-5.jpg",
-      "https://officehub.s3.amazonaws.com/Assets/images/49246/Serviced-Office-%28Classic%29-Haryana-Gurgaon-Plot-17-Dlf-Phase-1-Golf-Course-Road-Sector-28-2024-06-25-6.jpg",
-      "https://officehub.s3.amazonaws.com/Assets/images/49246/Serviced-Office-%28Classic%29-Haryana-Gurgaon-Plot-17-Dlf-Phase-1-Golf-Course-Road-Sector-28-2023-03-28.jpg",
-      "https://dr3h7ptpe31k5.cloudfront.net/Assets/images/49246/Serviced-Office-(Classic)-Haryana-Gurgaon-Plot-17-Dlf-Phase-1-Golf-Course-Road-Sector-28-4068258.jpg"
+      "/images/gurugram/5604939555a6dd.webp",
+      "/images/gurugram/9397a69f8b6689.webp",
+      "/images/gurugram/39f60a9f07eee9.webp",
+      "/images/gurugram/f97df53622c5f7.webp",
+      "/images/gurugram/99ea41fc7619b9.webp",
+      "/images/gurugram/26f794412a3e4f.webp",
+      "/images/gurugram/602f6916294a21.webp",
+      "/images/gurugram/cfb56def29ad46.webp",
+      "/images/gurugram/eeda463f571661.webp",
+      "/images/gurugram/b3f83a5620d23f.webp"
 
     ]
   },
@@ -2280,10 +2253,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹14,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://imgcdn.houssed.com/assets/Files/Projects/146642/Sample%20Apartment/Huda-1-1755150267-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146642/Sample%20Apartment/Huda-2-1755150267-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146642/Sample%20Apartment/Huda-3-1755150267-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146642/Sample%20Apartment/Huda-4-1755150267-thumb.webp'
+      '/images/gurugram/2b07d8fd0c2ba5.webp',
+      '/images/gurugram/8c7ab417a5e72e.webp',
+      '/images/gurugram/369f680d12cad4.webp',
+      '/images/gurugram/3202d6749e258b.webp'
     ]
   },
   // 111. Skootr - DLF Cyber City
@@ -2298,14 +2271,7 @@ export const gurugramSpaces = [
     period: '/ Month',
     priceFormatted: '₹24,999 / Month',
     ctaText: 'Get Quote',
-    images: [
-      'https://officekhojo.lovable.app/__l5e/assets-v1/1e8a386b-a8af-49d5-bcb1-9cf6e3cca630/skootr-1-7.webp',
-      'https://officekhojo.lovable.app/__l5e/assets-v1/30cd7d90-21d8-4796-b04d-b468c5de2d47/skootr-2-6.webp',
-      'https://officekhojo.lovable.app/__l5e/assets-v1/498abd77-5b38-4132-ace9-432b44d11e01/skootr-3-6.webp',
-      'https://officekhojo.lovable.app/__l5e/assets-v1/b513ab86-4f7c-4026-8fa2-76508d9b955f/skootr-4-6.webp',
-      'https://officekhojo.lovable.app/__l5e/assets-v1/3980a720-cd94-4eab-865f-0a8c4f7e72db/skootr-5-7.webp',
-      'https://officekhojo.lovable.app/__l5e/assets-v1/eccbf710-ce1c-4795-af34-cdf60244ffa9/skootr-6-5.webp'
-    ]
+    images: ['/images/placeholder.svg']
   },
   // 112. Acquir Brickworks - Sector 18
   {
@@ -2320,10 +2286,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹5,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/acquir-workspaces-brickworks/exterior/68shpv.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/acquir-workspaces-brickworks/managed-office/462rq8.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/acquir-workspaces-brickworks/managed-office/7kamhy.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/acquir-workspaces-brickworks/managed-office/f3896c.jpg'
+      '/images/gurugram/d8065dc7b73780.webp',
+      '/images/gurugram/f856a19459f4ff.webp',
+      '/images/gurugram/4fc09ac3162869.webp',
+      '/images/gurugram/ffe71b0613af24.webp'
     ]
   },
   // 113. Synq.Work - Sector 29
@@ -2339,10 +2305,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹13,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      "https://officehub.s3.amazonaws.com/Assets/images/49495/Serviced-Office-%28Classic%29-Haryana-Gurugram-Garden-Estate-Dlf-Phase-3-Sector-24-q99422.webp",
-      "https://officehub.s3.amazonaws.com/Assets/images/49495/Serviced-Office-%28Classic%29-Haryana-Gurugram-Garden-Estate-Dlf-Phase-3-Sector-24-2texc5.webp",
-      "https://officehub.s3.amazonaws.com/Assets/images/49495/Serviced-Office-%28Classic%29-Haryana-Gurugram-Garden-Estate-Dlf-Phase-3-Sector-24-pprdrg.webp",
-      "https://officehub.s3.amazonaws.com/Assets/images/49495/Serviced-Office-%28Classic%29-Haryana-Gurugram-Garden-Estate-Dlf-Phase-3-Sector-24-ct2tfb.webp"
+      "/images/gurugram/bb0e89fbb539f5.webp",
+      "/images/gurugram/1948a7c0eeebdd.webp",
+      "/images/gurugram/bfcde152a4af5d.webp",
+      "/images/gurugram/e8421149878e77.webp"
 
     ]
   },
@@ -2359,10 +2325,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/kibu-udyogvihar/flexi/tazqfm.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/kibu-udyogvihar/flexi/de6y57.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/kibu-udyogvihar/flexi/4e4gwr.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/kibu-udyogvihar/flexi/mdkn2s.jpg'
+      '/images/gurugram/75ac5c63df8860.webp',
+      '/images/gurugram/640467adfb4215.webp',
+      '/images/gurugram/adc90f14b76559.webp',
+      '/images/gurugram/7603ad27861dfd.webp'
     ]
   },
   // 115. SevenHive Coworking - Sector 47
@@ -2378,10 +2344,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/sevenhive-coworking-sector47gurgaon/exterior/9nncs2.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/sevenhive-coworking-sector47gurgaon/pmtxqc.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/sevenhive-coworking-sector47gurgaon/yqpcxd.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/sevenhive-coworking-sector47gurgaon/cv9v73.jpg'
+      '/images/gurugram/39bfe317a5935f.webp',
+      '/images/gurugram/1d9ffd0e5941c7.webp',
+      '/images/gurugram/6a1ebfc857d60f.webp',
+      '/images/gurugram/06059a6aba9adb.webp'
     ]
   },
   {
@@ -2410,15 +2376,15 @@ export const gurugramSpaces = [
     period: '/ Month',
     priceFormatted: '₹6,999 / Month',
     ctaText: 'Get Quote',
-    images: ["https://res.cloudinary.com/myhq/image/upload/workspaces/infrapro-sector44gurgaon/3emeeh.jpg",
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/infrapro-sector44gurgaon/dedicated/k5jgqp.jpg",
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/infrapro-sector44gurgaon/dedicated/5jnude.jpg",
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/infrapro-sector44gurgaon/dedicated/vmsdft.jpg",
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/infrapro-sector44gurgaon/dedicated/u48496.jpg",
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/infrapro-sector44gurgaon/virtual-office/uxfzpt.jpg",
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/infrapro-sector44gurgaon/virtual-office/7aq6up.jpg",
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/infrapro-sector44gurgaon/virtual-office/9gmbe5.jpg",
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/infrapro-sector44gurgaon/virtual-office/ynphzm.jpg"
+    images: ["/images/gurugram/ad86c50b0f5be3.webp",
+      "/images/gurugram/64ab6c4c501f19.webp",
+      "/images/gurugram/48737d9de43341.webp",
+      "/images/gurugram/5eb9b02e3c1281.webp",
+      "/images/gurugram/c786b7e8854062.webp",
+      "/images/gurugram/1f7fb1cefa1b48.webp",
+      "/images/gurugram/94fbca0311e4ab.webp",
+      "/images/gurugram/c01f5bcf5f1535.webp",
+      "/images/gurugram/210c44cf482172.webp"
     ]
   },
   // 118. Mooz Coworking - Sector 44
@@ -2434,10 +2400,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://imgcdn.houssed.com/assets/Files/Projects/146986/Sample%20Apartment/black-1-1755344825-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146986/Sample%20Apartment/black-2-1755344825-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146986/Sample%20Apartment/black-3-1755344825-thumb.webp',
-      'https://imgcdn.houssed.com/assets/Files/Projects/146986/Sample%20Apartment/black-4-1755344825-thumb.webp'
+      '/images/gurugram/d1ebfa4af95e4a.webp',
+      '/images/gurugram/4fca5d361f318e.webp',
+      '/images/gurugram/dd0fc7a2fd16ba.webp',
+      '/images/gurugram/555afc38eb87ac.webp'
     ]
   },
   {
@@ -2467,11 +2433,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/quest-coworks-technopolis-knowledge-park/sfgqxn.jpg",
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/quest-coworks-technopolis-knowledge-park/exterior/az4abn.jpg",
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/quest-coworks-technopolis-knowledge-park/ueaxhw.jpg",
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/quest-coworks-technopolis-knowledge-park/w3ef2r.jpg",
-      "https://res.cloudinary.com/myhq/image/upload/workspaces/quest-coworks-technopolis-knowledge-park/9gseyr.jpg"
+      "/images/gurugram/40c211f53edc59.webp",
+      "/images/gurugram/ef601b81939d82.webp",
+      "/images/gurugram/fa9227153ee592.webp",
+      "/images/gurugram/d09e23cb96733c.webp",
+      "/images/gurugram/d986c24ab01d9c.webp"
     ]
   },
   // 121. Oahfeo Impose - Sector 74
@@ -2487,11 +2453,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,500 / Month',
     ctaText: 'Get Quote',
     images: [
-       "https://res.cloudinary.com/myhq/image/upload/workspaces/oahfeo-sector74a/7waqde.jpg",
-  "https://res.cloudinary.com/myhq/image/upload/workspaces/oahfeo-sector74a/exterior/sk92ab.jpg",
-  "https://res.cloudinary.com/myhq/image/upload/workspaces/oahfeo-sector74a/dedicated/ag7fpq.jpg",
-  "https://res.cloudinary.com/myhq/image/upload/workspaces/oahfeo-sector74a/dedicated/6rj7sx.jpg",
-  "https://res.cloudinary.com/myhq/image/upload/workspaces/oahfeo-sector74a/dedicated/cbuztz.jpg"
+       "/images/gurugram/a71026e41daa24.webp",
+  "/images/gurugram/7b947a0210c3a2.webp",
+  "/images/gurugram/5768fd97b0d5cd.webp",
+  "/images/gurugram/0e9aea794d2c09.webp",
+  "/images/gurugram/f068808dc5dfc9.webp"
 
     ] 
   },
@@ -2508,10 +2474,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹7,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/onward-workspace-dlfphaseiv/flexi/plans/flexi-desk/u6ffkz.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/onward-workspace-dlfphaseiv/flexi/plans/flexi-desk/kq7mfn.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/onward-workspace-dlfphaseiv/flexi/plans/flexi-desk/mbvuvc.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/onward-workspace-dlfphaseiv/flexi/plans/flexi-desk/r6fsmj.jpg'
+      '/images/gurugram/f8479b35f1bb67.webp',
+      '/images/gurugram/19c97e8b518dd4.webp',
+      '/images/gurugram/77a2d34ee9f2d9.webp',
+      '/images/gurugram/f05e0c8fc17f82.webp'
     ]
   },
   // 123. Synapse - Udyog Vihar
@@ -2527,10 +2493,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹5,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/synapse-business-udyogviharphasev/7n5n92.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/synapse-business-udyogviharphasev/pvyqup.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/synapse-business-udyogviharphasev/nu5bca.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/synapse-business-udyogviharphasev/mngekr.jpg'
+      '/images/gurugram/d8c674fe212747.webp',
+      '/images/gurugram/b63785940d5492.webp',
+      '/images/gurugram/ad648355502020.webp',
+      '/images/gurugram/57de2d511a063c.webp'
     ]
   },
   // 124. Cospaces Cowork - DLF Phase 1
@@ -2545,12 +2511,7 @@ export const gurugramSpaces = [
     period: '/ Month',
     priceFormatted: '₹7,999 / Month',
     ctaText: 'Get Quote',
-    images: [
-      'https://officekhojo.lovable.app/__l5e/assets-v1/661985c0-cc1f-415f-8d9a-6b8728699ede/3.jpg',
-      'https://officekhojo.lovable.app/__l5e/assets-v1/6b19a2ce-20f0-4deb-bdc7-e0f5ac11759b/3.jpeg',
-      'https://officekhojo.lovable.app/__l5e/assets-v1/b45536ce-e912-4ad5-a680-1d893e73f24e/1-12.webp',
-      'https://officekhojo.lovable.app/__l5e/assets-v1/040a2637-8252-4dcf-9f34-f739fe1a3068/7.webp'
-    ]
+    images: ['/images/placeholder.svg']
   },
   {
     id: 125,
@@ -2579,11 +2540,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹41,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/workspaces/corporatedge-dlf-two-horizon-center/5pcnmj.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/corporatedge-dlf-two-horizon-center/flexi/plans/flexi-desk/hfqsyd.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/corporatedge-dlf-two-horizon-center/flexi/px6ttz.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/corporatedge-dlf-two-horizon-center/flexi/x3tdw6.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/corporatedge-dlf-two-horizon-center/flexi/h7pxmr.jpg'
+      '/images/gurugram/f48008f11a5241.webp',
+      '/images/gurugram/023ef59369f261.webp',
+      '/images/gurugram/2cd0d11f705bec.webp',
+      '/images/gurugram/89d24596e783b0.webp',
+      '/images/gurugram/b6e37ffde22cee.webp'
     ]
   },
   // 127. Beyond Just Work Jmd Empire - Golf Course Extension Road
@@ -2599,10 +2560,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,499 / Month',
     ctaText: 'Get Quote',
     images: [
-        'https://beyondjustwork.com/images/popup/default/2.jpg',
-        'https://beyondjustwork.com/images/popup/default/5.jpg',
-        'https://beyondjustwork.com/images/popup/default/8.jpg',
-        'https://beyondjustwork.com/images/popup/default/3.jpg'
+        '/images/gurugram/360f92c004cb04.webp',
+        '/images/gurugram/30626bff374d13.webp',
+        '/images/gurugram/83904897fffe4d.webp',
+        '/images/gurugram/dbad37edfa468a.webp'
     ] 
   },
   {
@@ -2616,12 +2577,7 @@ export const gurugramSpaces = [
     period: '/ Month',
     priceFormatted: '₹5,999 / Month',
     ctaText: 'Get Quote',
-    images: [
-      'https://livance.co.in/images/ghitorni-lounge-view.jpg',
-      'https://livance.co.in/images/udyog-vihar-1.jpg',
-      'https://livance.co.in/images/ghitorni-boardroom.jpg',
-      'https://livance.co.in/images/ghitorni-cabin.jpg'
-    ]
+    images: ['/images/placeholder.svg']
   },
   // 128. Livance Coworking - Udyog Vihar
   // 129. IREP Workspaces Splendor Spectrum One - Golf Course Extension Road
@@ -2637,10 +2593,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/dncjopbor/image/upload/v1777780272/leasekey/gurgaon/o532gfuilfsoefica1oq.jpg',
-      'https://res.cloudinary.com/dncjopbor/image/upload/v1777780273/leasekey/gurgaon/jygsyb1a63uibsz6nfio.jpg',
-      'https://res.cloudinary.com/dncjopbor/image/upload/v1777780275/leasekey/gurgaon/ujcttazgniodgy3eistv.jpg',
-      'https://res.cloudinary.com/dncjopbor/image/upload/v1777780277/leasekey/gurgaon/iv9lz4tgm2zscbisgkwn.jpg'
+      '/images/gurugram/e6c6b22542e992.webp',
+      '/images/gurugram/bd7fe7bb425e7b.webp',
+      '/images/gurugram/88c79fbc53c16e.webp',
+      '/images/gurugram/12ab1d9f0a0436.webp'
     ] 
   },
   // 130. Worksiva - Sector 15
@@ -2656,11 +2612,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹29,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/workspaces/worksiva-jmd-pacific-square/wtk9cp.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/worksiva-jmd-pacific-square/flexi/plans/flexi-desk/pfxc8r.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/worksiva-jmd-pacific-square/flexi/plans/flexi-desk/rwcrpx.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/worksiva-jmd-pacific-square/flexi/plans/flexi-desk/abcvpx.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/worksiva-jmd-pacific-square/flexi/plans/flexi-desk/78rupp.jpg'
+      '/images/gurugram/ab145d1f7f8d0b.webp',
+      '/images/gurugram/97dc11b9e49ccb.webp',
+      '/images/gurugram/6ddaafb39016b0.webp',
+      '/images/gurugram/79046b3a0d1ef5.webp',
+      '/images/gurugram/3ee116e964d925.webp'
     ]
   },
   // 131. Ananta Coworking - Sohna Road
@@ -2676,10 +2632,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹6,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/ananta-coworking-sohnaroad5/5mzmad.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/ananta-coworking-sohnaroad5/vxe5m6.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/ananta-coworking-sohnaroad5/8q8ufn.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/ananta-coworking-sohnaroad5/f3d83r.jpg'
+      '/images/gurugram/a0ee7871c7ec4a.webp',
+      '/images/gurugram/3b6487d19075d4.webp',
+      '/images/gurugram/58aa412a1b73af.webp',
+      '/images/gurugram/30edf87c24a6bc.webp'
     ]
   },
   // 132. Vibrant Palm - Sector 53
@@ -2695,10 +2651,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹22,500 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/w_750/f_auto/workspaces/vibrant-palm-sector53gurgaon/fa58qu.png',
-      'https://res.cloudinary.com/myhq/image/upload/w_384/f_auto/workspaces/vibrant-palm-sector53gurgaon/4bxxcw.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/w_384/f_auto/workspaces/vibrant-palm-sector53gurgaon/ggs855.png',
-      'https://res.cloudinary.com/myhq/image/upload/w_384/f_auto/workspaces/vibrant-palm-sector53gurgaon/syt4zs.jpg'
+      '/images/gurugram/9d5c5ac46d6912.webp',
+      '/images/gurugram/df60a944f11346.webp',
+      '/images/gurugram/78e86fa38a7740.webp',
+      '/images/gurugram/cd836ca3635d7e.webp'
     ]
   },
   // 133. Deskriver - Pegasus One - Golf Course Road
@@ -2714,11 +2670,11 @@ export const gurugramSpaces = [
     priceFormatted: '₹21,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/deskriver-golf-course-road-pegasus-one/wuqz5a.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/deskriver-golf-course-road-pegasus-one/cyy28h.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/deskriver-golf-course-road-pegasus-one/r7gr65.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/deskriver-golf-course-road-pegasus-one/gckmw6.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/deskriver-golf-course-road-pegasus-one/rdyqeu.jpg'
+      '/images/gurugram/303a2dc9470547.webp',
+      '/images/gurugram/c37d40f486c5fc.webp',
+      '/images/gurugram/f0b117bc824e6d.webp',
+      '/images/gurugram/028e973e67391d.webp',
+      '/images/gurugram/9a6ffbfb9f166f.webp'
     ]
   },
   // 134. Showffice - Sector 44
@@ -2734,10 +2690,10 @@ export const gurugramSpaces = [
     priceFormatted: '₹8,499 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/showffice-coworking-space-southcityi/exterior/xreg7k.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/showffice-coworking-space-southcityi/managed-office/936zry.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/showffice-coworking-space-southcityi/managed-office/9dbg23.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/workspaces/showffice-coworking-space-southcityi/managed-office/e664m4.jpg'
+      '/images/gurugram/b995d50e984b71.webp',
+      '/images/gurugram/9773dccd4821ac.webp',
+      '/images/gurugram/c9d326bf129610.webp',
+      '/images/gurugram/7b6322b72d8195.webp'
     ]
   },
   {
@@ -2775,7 +2731,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 // Content of the "Customized office solutions for your team" banner (title, feature list, button, background photo).
@@ -2788,7 +2744,7 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 // Content of the "Still not able to find coworking space?" banner (title, subtitle, button, background photo).
@@ -2796,7 +2752,7 @@ export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // How many cards are shown on one page.

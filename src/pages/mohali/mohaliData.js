@@ -30,9 +30,9 @@ export const mohaliSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/biggbang1-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/coworking-mohali-1536x2048-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/lunch-and-dine-biggbang-min.jpeg'
+      '/images/mohali/469356158f1001.webp',
+      '/images/mohali/3ac33a4d71f94f.webp',
+      '/images/mohali/e5aadb9ec7aec5.webp'
     ]
   },
   {
@@ -53,9 +53,9 @@ export const mohaliSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/Begin-Coworking-Space-001-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Begin-Coworking-Space-002-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Begin-Coworking-Space-003-min.jpg'
+      '/images/mohali/26e20d58772629.webp',
+      '/images/mohali/abf66249596ced.webp',
+      '/images/mohali/b093333b924b23.webp'
     ]
   },
   {
@@ -76,8 +76,8 @@ export const mohaliSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/Regal-Hive-Coworking-Space-in-Mohali-002-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Regal-Hive-Coworking-Space-in-Mohali-003-min.jpg'
+      '/images/mohali/5b0d5d825f93a9.webp',
+      '/images/mohali/c77bf2918d1cd0.webp'
     ]
   },
   {
@@ -98,9 +98,9 @@ export const mohaliSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/Wotta-Workspace-Chandigarh-001-min-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Wotta-Workspace-Chandigarh-002-min-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Wotta-Workspace-Chandigarh-003-min-1.jpg'
+      '/images/mohali/574cce9e286fdf.webp',
+      '/images/mohali/7ecb5e564fd8f9.webp',
+      '/images/mohali/f626b0eeb69055.webp'
     ]
   },
   {
@@ -121,9 +121,9 @@ export const mohaliSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/Screenshot-2023-08-01-135234-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/Screenshot-2023-08-01-135313-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/Screenshot-2023-08-01-135342-min.jpg'
+      '/images/mohali/d390095f8608cf.webp',
+      '/images/mohali/790541569de1c2.webp',
+      '/images/mohali/3bb5ae850c3ae2.webp'
     ]
   },
   {
@@ -144,9 +144,9 @@ export const mohaliSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/35a5d99cccc7e4f89231d3b0a2a2f2f1dd0fa925-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/265c692ef3eb5b1181e0fae527223b5fdc139f3d-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/d9b7c4b561ecc24b47c673c60385235c21cc9199-min.jpg'
+      '/images/mohali/e2014b7b1cdd51.webp',
+      '/images/mohali/b657676920cc17.webp',
+      '/images/mohali/16bfb0b8f792d8.webp'
     ]
   },
   {
@@ -167,8 +167,8 @@ export const mohaliSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/banner2-min.png',
-      'https://coworkingers.com/wp-content/uploads/2023/08/banner3-min.png'
+      '/images/mohali/2d9bc7a3065282.webp',
+      '/images/mohali/68c7bb5cda2350.webp'
     ]
   },
   {
@@ -189,9 +189,9 @@ export const mohaliSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2020-11-19-min.png',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2020-11-30-min.png',
-      'https://coworkingers.com/wp-content/uploads/2023/08/DSC_0675-min.jpg'
+      '/images/mohali/a05b569dabd851.webp',
+      '/images/mohali/01de081aa56c34.webp',
+      '/images/mohali/cf5e01157f4920.webp'
     ]
   },
   {
@@ -211,9 +211,9 @@ export const mohaliSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/hslide-1-1-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/hslide-2-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/hslide-3-min.jpg'
+      '/images/mohali/8b7995a6cb1dec.webp',
+      '/images/mohali/8c084c0bb310ad.webp',
+      '/images/mohali/c7c3574415100d.webp'
     ]
   },
   {
@@ -233,9 +233,9 @@ export const mohaliSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/1-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/3-min.jpeg'
+      '/images/mohali/1072915b299a55.webp',
+      '/images/mohali/b44c63b2c4c39e.webp',
+      '/images/mohali/b4248c1e2fc37f.webp'
     ]
   },
   {
@@ -255,9 +255,9 @@ export const mohaliSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/03d3410b6d946d4cddd7d924652c7843-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/8cd5732e5dda49daa201687c4d4627c5-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/Unimind-Coworks-min.jpg'
+      '/images/mohali/507dbd5de16224.webp',
+      '/images/mohali/8cef27c4db2035.webp',
+      '/images/mohali/2aaa6d39c6d5e1.webp'
     ]
   },
   {
@@ -278,9 +278,9 @@ export const mohaliSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/front-entrance-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_7519-min-scaled.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/lounge-1-min-scaled.jpg'
+      '/images/mohali/f076369aa315b7.webp',
+      '/images/mohali/89b68b5cc1e1f2.webp',
+      '/images/mohali/03956e1be61099.webp'
     ]
   }
 ];
@@ -306,7 +306,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -318,14 +318,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

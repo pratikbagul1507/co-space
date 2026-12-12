@@ -23,10 +23,10 @@ export const shimlaCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('15929267239437759605'),
     images: [
-      'https://www.mybranch.co.in/public/office/office_images/shimla_cw.webp',
-      'https://www.mybranch.co.in/public/office/office_images/shimla_mr.webp',
-      'https://www.mybranch.co.in/public/office/office_images/shimla_rep.webp',
-      'https://www.mybranch.co.in/public/office/office_images/shimla_caf.webp'
+      '/images/shimla/47081b8932ab6b.webp',
+      '/images/shimla/fb60119320d253.webp',
+      '/images/shimla/80ecb7dae202f2.webp',
+      '/images/shimla/a4edad1c1b4061.webp'
     ]
   },
   {
@@ -43,9 +43,9 @@ export const shimlaCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('7711441103215616960'),
     images: [
-      'https://qdesq.imagekit.io/image/upload/v1683006734/uxmowpuhxpizrrgflb0x.webp',
-      'https://qdesq.imagekit.io/image/upload/v1683006735/l9m6jqefn65ar3ozp52k.webp',
-      'https://qdesq.imagekit.io/image/upload/v1683006742/dwhw3wh5qubjjckxgm5g.webp'
+      '/images/shimla/99d4cb33aa37ae.webp',
+      '/images/shimla/417ca75f27fc0f.webp',
+      '/images/shimla/11e926ab96b0d2.webp'
     ]
   }
 ];
@@ -78,7 +78,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -90,14 +90,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

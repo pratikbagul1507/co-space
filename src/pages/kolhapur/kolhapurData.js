@@ -27,9 +27,9 @@ export const kolhapurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/b84d771bc2651e2e68db83eac051db9c_SwRH_7Rse.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/4c2b0a7fdb23518e70a1c7d75fbd9060__Cq4di__z.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/448f51a60f86cad9a870a5ec4d740dee_bpLk4orsjV.JPG'
+      '/images/kolhapur/0ed72b47a17e54.webp',
+      '/images/kolhapur/01f8b1c8884e82.webp',
+      '/images/kolhapur/8e22b4e1e15efa.webp'
     ]
   }
 ];
@@ -55,7 +55,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -67,14 +67,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

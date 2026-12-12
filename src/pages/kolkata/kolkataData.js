@@ -37,7 +37,7 @@ export const kolkataOfficeCards = [
     "priceFormatted": "₹500 / Hour",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/8ac5937efd6479de486f37f3030ed55786a9ff09.webp"
+      "/images/kolkata/ddb42c3c3a475b.webp"
     ]
   },
   {
@@ -52,10 +52,10 @@ export const kolkataOfficeCards = [
     "priceFormatted": "₹7,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/fbe59cd27d0ffde86716ba97027991758562c562.webp",
-      "https://img.cofynd.com/images/original/71f949fd6a0d8add219dcbeac442efcb9661d4ad.jpg",
-      "https://img.cofynd.com/images/original/6ad83f6747287ebe2d5c76ea16e3e4c759364161.jpg",
-      "https://img.cofynd.com/images/original/9c881b867252daad6adee5f80e506e044915f5eb.jpg"
+      "/images/kolkata/16dc6ecd85b208.webp",
+      "/images/kolkata/d57cc13d1f4d82.webp",
+      "/images/kolkata/a64d5cb78756ad.webp",
+      "/images/kolkata/3a97e780fcbf94.webp"
     ]
   },
   {
@@ -70,7 +70,7 @@ export const kolkataOfficeCards = [
     "priceFormatted": "₹6,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/d9aaeb44a07b8cf1c2b6da8763ec7dbc0da76a49.webp"
+      "/images/kolkata/53837a5c47477c.webp"
     ]
   },
   {
@@ -85,9 +85,9 @@ export const kolkataOfficeCards = [
     "priceFormatted": "₹7,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/350a8a812c4f71ce8fb2922df5f67a126e230ba9.jpg",
-      "https://img.cofynd.com/images/original/2e8c5b13c0ea9d11c0c3b84bf4ea793a403876d7.jpg",
-      "https://img.cofynd.com/images/original/6edb2cb7dd5043361a78bc215e9bc5a7fef2d587.jpg"
+      "/images/kolkata/fc9e7b17a0594b.webp",
+      "/images/kolkata/da1f0c0b5f90ad.webp",
+      "/images/kolkata/88229bb90edcb4.webp"
     ]
   },
   {
@@ -102,9 +102,9 @@ export const kolkataOfficeCards = [
     "priceFormatted": "₹9,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/a4a5f792c688dee45458a567a870081d50b6f5e2.jpg",
-      "https://img.cofynd.com/images/original/fac4912904b517a772b69f554eb47aa4dfbdca70.jpg",
-      "https://img.cofynd.com/images/original/d40a0f77f905552bc55321d3ef20a4a851b6b922.jpg"
+      "/images/kolkata/9f75a67a2fec02.webp",
+      "/images/kolkata/2a8db31d476766.webp",
+      "/images/kolkata/30d2b49083d30b.webp"
     ]
   },
   {
@@ -119,8 +119,8 @@ export const kolkataOfficeCards = [
     "priceFormatted": "₹7,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/e1b88cd998805a9fd79246ee1dd47bf86144f503.jpg",
-      "https://img.cofynd.com/images/original/bd145eef585917d413287ddd3aa2b6c4beece24d.jpg"
+      "/images/kolkata/6cfb0b05e89c93.webp",
+      "/images/kolkata/ca51dcd3e9853f.webp"
     ]
   },
   {
@@ -135,9 +135,9 @@ export const kolkataOfficeCards = [
     "priceFormatted": "₹8,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/1b2ca59b80b3fe335a6477e566a0316c00e9c2fa.jpg",
-      "https://img.cofynd.com/images/original/f3aef798ebe74fbbb9195033cf15ac34dd0fc853.jpg",
-      "https://img.cofynd.com/images/original/1c70637280ba5cfd27b46c371c3a4b9076093dbc.jpg"
+      "/images/kolkata/f52168fd955356.webp",
+      "/images/kolkata/08485caed5185d.webp",
+      "/images/kolkata/611c429faa168b.webp"
     ]
   },
   {
@@ -152,9 +152,9 @@ export const kolkataOfficeCards = [
     "priceFormatted": "₹9,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/fb0143c58e0afa6e2434dfbbede19c5fe6ac3040.webp",
-      "https://img.cofynd.com/images/latest_images_2024/f7b51bcd9ccb51f63a8b3354245af0292fee3d99.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b01a501eb6d5f2ad57b4804992da061dd02682ff.webp"
+      "/images/kolkata/90eebd08cb2538.webp",
+      "/images/kolkata/dae33ef0dce096.webp",
+      "/images/kolkata/295a0d6a6ba023.webp"
     ]
   }
 ];
@@ -172,7 +172,7 @@ export const moreKolkataOfficeCards = [
     "priceFormatted": "₹4,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/6e3f43ce6accd7bdea72352c9a8a57d7fb135b55.jpg"
+      "/images/kolkata/dde02c6fcb5599.webp"
     ]
   },
   {
@@ -187,9 +187,9 @@ export const moreKolkataOfficeCards = [
     "priceFormatted": "₹7,999 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/2f92874d09c627b7b7f01ee229a062d50fcd04d6.jpg",
-      "https://img.cofynd.com/images/latest_images_2024/ca7aac80b09e35706db7b830bf718f575644bc5d.webp",
-      "https://img.cofynd.com/images/original/acfa7197ea896ef5d8fe0962ca709d4843790694.jpg"
+      "/images/kolkata/7f3b09758b522c.webp",
+      "/images/kolkata/fb87b4f9652642.webp",
+      "/images/kolkata/17bfc0388e267d.webp"
     ]
   },
   {
@@ -204,8 +204,8 @@ export const moreKolkataOfficeCards = [
     "priceFormatted": "₹6,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/d0a8789d7e44adb802109ec1c6be4c26990d8a75.jpg",
-      "https://img.cofynd.com/images/original/39f38cfb092f2e1ba42dfe9fc53cdf2295651545.jpg"
+      "/images/kolkata/6c6621115c4bf1.webp",
+      "/images/kolkata/591504e358ee6c.webp"
     ]
   },
   {
@@ -220,8 +220,8 @@ export const moreKolkataOfficeCards = [
     "priceFormatted": "₹6,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/2afc37c8a93c2a663d599b6b6121e2bfd60111f1.jpg",
-      "https://img.cofynd.com/images/original/c826bca4661bbb12214625b44cdc2b639ce26e2c.jpg"
+      "/images/kolkata/8c0f9954088b64.webp",
+      "/images/kolkata/85accf8f1a0227.webp"
     ]
   },
   {
@@ -236,9 +236,9 @@ export const moreKolkataOfficeCards = [
     "priceFormatted": "₹5,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/3549c0d2ef1677f3ed63206143403f81c264ef2b.webp",
-      "https://img.cofynd.com/images/latest_images_2024/e3a4ce471a2605f6470f0f709c90e0e0449cc1c2.webp",
-      "https://img.cofynd.com/images/latest_images_2024/f6749a1ad896f3c18692145aa50b46919e774c27.webp"
+      "/images/kolkata/3cd324c080e719.webp",
+      "/images/kolkata/674a29083aacc3.webp",
+      "/images/kolkata/7bc8228c81b941.webp"
     ]
   },
   {
@@ -253,8 +253,8 @@ export const moreKolkataOfficeCards = [
     "priceFormatted": "₹6,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/6bac298ef8aa3df5e6b1295ecf92ab34848c745e.webp",
-      "https://img.cofynd.com/images/latest_images_2024/5c3eba6061c664b6448e768e9c52e6bd3d1a5dbe.webp"
+      "/images/kolkata/345717418305b2.webp",
+      "/images/kolkata/acd95ea74fae66.webp"
     ]
   },
   {
@@ -269,8 +269,8 @@ export const moreKolkataOfficeCards = [
     "priceFormatted": "₹5,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/63fd320a53ac6ea1ce7a509bfb8c0ffc17b829b3.jpg",
-      "https://img.cofynd.com/images/original/81965b4aa8c9b9b8e40a3dcdcc33ef1a3cc72328.jpg"
+      "/images/kolkata/33d996be1547e7.webp",
+      "/images/kolkata/d02080e922e5b9.webp"
     ]
   },
   {
@@ -285,8 +285,8 @@ export const moreKolkataOfficeCards = [
     "priceFormatted": "₹6,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/6d601fae4318a6dfae34bd84a50980497f4b7564.jpg",
-      "https://img.cofynd.com/images/original/41be242e0bd682628baf9e4076d08577aae6179d.jpg"
+      "/images/kolkata/c30c3be45396d7.webp",
+      "/images/kolkata/a012a2eb155dc6.webp"
     ]
   }
 ];
@@ -297,7 +297,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const finalKolkataOfficeCards = [
@@ -313,9 +313,9 @@ export const finalKolkataOfficeCards = [
     "priceFormatted": "₹5,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/7aa956b7deae33e87a7a22b691118c3837899f0c.jpg",
-      "https://img.cofynd.com/images/latest_images_2024/77ae081438ab5e9dfcf423e3299539e1ca47eb97.webp",
-      "https://img.cofynd.com/images/latest_images_2024/17dc21331001536683747ca81353e6cd8c79297a.webp"
+      "/images/kolkata/c114018b2bcb44.webp",
+      "/images/kolkata/d0812059dc623c.webp",
+      "/images/kolkata/0dea490a90b522.webp"
     ]
   },
   {
@@ -330,8 +330,8 @@ export const finalKolkataOfficeCards = [
     "priceFormatted": "₹11,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/4409a80472525dffe11de7a731dffe6b41e2837a.jpg",
-      "https://img.cofynd.com/images/original/378c1fe9e6ea846a1a13199aeb1cbe026bfad83c.jpg"
+      "/images/kolkata/a8358cec6bb43c.webp",
+      "/images/kolkata/e3b535325dd2fa.webp"
     ]
   },
   {
@@ -346,9 +346,9 @@ export const finalKolkataOfficeCards = [
     "priceFormatted": "₹5,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/e27c79ff537dbbfb56d21969a0f8d26222c1ff51.jpg",
-      "https://img.cofynd.com/images/original/d57683dddf82b3ccb2f81def7e6f70d7776bf7e6.jpg",
-      "https://img.cofynd.com/images/original/bd8e798b883d0fb2574649c52da49d6531d96e33.jpg"
+      "/images/kolkata/777d30abc60d96.webp",
+      "/images/kolkata/6bfa0763a7dd08.webp",
+      "/images/kolkata/7b1d95de171aa8.webp"
     ]
   },
   {
@@ -363,7 +363,7 @@ export const finalKolkataOfficeCards = [
     "priceFormatted": "₹5,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/d5eae6c078980e3dec0af93cc723a18a615e3779.jpg"
+      "/images/kolkata/7d325a9bd3020e.webp"
     ]
   },
   {
@@ -378,9 +378,9 @@ export const finalKolkataOfficeCards = [
     "priceFormatted": "₹6,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/eb0b86a967e8bbfe055c0a29c5f456309aad963c.jpg",
-      "https://img.cofynd.com/images/latest_images_2024/2f8d7c313f335ef85f00f6b63cdbbb4d0f9d393a.webp",
-      "https://img.cofynd.com/images/latest_images_2024/d36694013debf11cfc9b6e5b578d219c3fb4d636.webp"
+      "/images/kolkata/425f61092c9fba.webp",
+      "/images/kolkata/3e5cd60ad3f8ff.webp",
+      "/images/kolkata/3fd3adcfbfdf00.webp"
     ]
   },
   {
@@ -395,8 +395,8 @@ export const finalKolkataOfficeCards = [
     "priceFormatted": "₹9,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/20e0e0ea89db0aa8008063c4fa2e7d2a45697c2b.jpg",
-      "https://img.cofynd.com/images/original/9a1d729a6a990ab5c4aa7f2433bf215446f46b2c.jpg"
+      "/images/kolkata/1eb8d9342945c1.webp",
+      "/images/kolkata/7319393d2619f9.webp"
     ]
   },
   {
@@ -411,8 +411,8 @@ export const finalKolkataOfficeCards = [
     "priceFormatted": "₹8,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/8353b920b1aafddf028d25095556664950c32dcc.jpg",
-      "https://img.cofynd.com/images/original/218d889eaa1c62fd56af4a00087ab95d2d67426b.jpg"
+      "/images/kolkata/e541b162864f76.webp",
+      "/images/kolkata/dee5a39096a7c9.webp"
     ]
   },
   {
@@ -427,7 +427,7 @@ export const finalKolkataOfficeCards = [
     "priceFormatted": "₹8,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/0955754f7c261c948a8b3534eab2f9d4f8e89112.jpg"
+      "/images/kolkata/e7a4a04db5e23c.webp"
     ]
   }
 ];
@@ -445,7 +445,7 @@ export const featuredKolkataOfficeCards = [
     "priceFormatted": "₹5,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/e0d2f95e7583e71c52ce2fac5d7d6d543c1145a3.png"
+      "/images/kolkata/a75fe18b9389e6.webp"
     ]
   },
   {
@@ -460,7 +460,7 @@ export const featuredKolkataOfficeCards = [
     "priceFormatted": "₹6,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/5be2c8494958a19d397d6d85c5b9c376ba86d419.jpg"
+      "/images/kolkata/a94c9c27c045eb.webp"
     ]
   },
   {
@@ -475,8 +475,8 @@ export const featuredKolkataOfficeCards = [
     "priceFormatted": "₹5,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/7e9c481520d35cfd0bc326a8f1cbdc66c15f964b.jpg",
-      "https://img.cofynd.com/images/original/ec740f54c40d47f385184dbb8e71d84378f419bf.jpg"
+      "/images/kolkata/882926f5cd8747.webp",
+      "/images/kolkata/8b5e541804d47f.webp"
     ]
   },
   {
@@ -491,7 +491,7 @@ export const featuredKolkataOfficeCards = [
     "priceFormatted": "₹10,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/63fd320a53ac6ea1ce7a509bfb8c0ffc17b829b3.jpg"
+      "/images/kolkata/33d996be1547e7.webp"
     ]
   },
   {
@@ -506,7 +506,7 @@ export const featuredKolkataOfficeCards = [
     "priceFormatted": "₹7,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/ca7aac80b09e35706db7b830bf718f575644bc5d.webp"
+      "/images/kolkata/fb87b4f9652642.webp"
     ]
   },
   {
@@ -521,8 +521,8 @@ export const featuredKolkataOfficeCards = [
     "priceFormatted": "₹2,499 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/262d21951b0a59b4c551b3043ab16d6f3ef0b63e.jpg",
-      "https://img.cofynd.com/images/original/7f39e05f9a54ce852ff8f54aaa4da172279311a3.jpg"
+      "/images/kolkata/50d6a3be043938.webp",
+      "/images/kolkata/42a8f0ce30ce8a.webp"
     ]
   },
   {
@@ -537,7 +537,7 @@ export const featuredKolkataOfficeCards = [
     "priceFormatted": "₹6,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/218d889eaa1c62fd56af4a00087ab95d2d67426b.jpg"
+      "/images/kolkata/dee5a39096a7c9.webp"
     ]
   },
   {
@@ -552,8 +552,8 @@ export const featuredKolkataOfficeCards = [
     "priceFormatted": "₹7,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/88adcc98bdca109ed4e716dd2767de78ae1750e7.webp",
-      "https://img.cofynd.com/images/original/350a8a812c4f71ce8fb2922df5f67a126e230ba9.jpg"
+      "/images/kolkata/606a3898723fdf.webp",
+      "/images/kolkata/fc9e7b17a0594b.webp"
     ]
   }
 ];
@@ -573,14 +573,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 export const paginationData = {
@@ -609,9 +609,9 @@ export const pageTwoKolkataOfficeCards = [
     "priceFormatted": "₹6,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/8ac5937efd6479de486f37f3030ed55786a9ff09.webp",
-      "https://img.cofynd.com/images/latest_images_2024/c1620ab7ad923e15c3198d1f432aadfff4f5dc1c.webp",
-      "https://img.cofynd.com/images/latest_images_2024/25a333ce6f7ec165637e76405109a0766dd746d4.webp"
+      "/images/kolkata/ddb42c3c3a475b.webp",
+      "/images/kolkata/c69a1b211f83ff.webp",
+      "/images/kolkata/1be1905d056b78.webp"
     ]
   },
   {
@@ -626,8 +626,8 @@ export const pageTwoKolkataOfficeCards = [
     "priceFormatted": "₹7,999 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/2e0895f5d3d7fbfabd79cea18b3be94a0ea7cd5b.webp",
-      "https://img.cofynd.com/images/latest_images_2024/dff57b719cf0bb207a56df9b0176c22bbc11455e.webp"
+      "/images/kolkata/3b2a73d7713f34.webp",
+      "/images/kolkata/661ad58af832a3.webp"
     ]
   },
   {
@@ -642,8 +642,8 @@ export const pageTwoKolkataOfficeCards = [
     "priceFormatted": "₹10,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/e1b88cd998805a9fd79246ee1dd47bf86144f503.jpg",
-      "https://img.cofynd.com/images/original/afe625d08843626c7d91e09b8cd382b6a2ea0105.jpg"
+      "/images/kolkata/6cfb0b05e89c93.webp",
+      "/images/kolkata/8032911a687a29.webp"
     ]
   },
   {
@@ -658,8 +658,8 @@ export const pageTwoKolkataOfficeCards = [
     "priceFormatted": "₹17,999 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/2f8d7c313f335ef85f00f6b63cdbbb4d0f9d393a.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b86c1ee4375540b455d07b76b9574124864f14f4.webp"
+      "/images/kolkata/3e5cd60ad3f8ff.webp",
+      "/images/kolkata/9608af6d63e00b.webp"
     ]
   },
   {
@@ -674,9 +674,9 @@ export const pageTwoKolkataOfficeCards = [
     "priceFormatted": "₹6,999 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/e5273c892bad36336cc788c9e890b12cbaa69c07.jpg",
-      "https://img.cofynd.com/images/original/655fc9c702d44f28bdbdcb6773c854f125de2c15.jpg",
-      "https://img.cofynd.com/images/original/6261108bb5e6c0ac7ed0d8bdb11711bbf9704a31.jpg"
+      "/images/kolkata/518cef566ebf3f.webp",
+      "/images/kolkata/2dabc661b4cc17.webp",
+      "/images/kolkata/c81123f1b50df5.webp"
     ]
   },
   {
@@ -691,8 +691,8 @@ export const pageTwoKolkataOfficeCards = [
     "priceFormatted": "₹500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/a4a5f792c688dee45458a567a870081d50b6f5e2.jpg",
-      "https://img.cofynd.com/images/original/d23755ce8a6e855d77db41ad20098829c6365a4f.jpg"
+      "/images/kolkata/9f75a67a2fec02.webp",
+      "/images/kolkata/c76818701186d5.webp"
     ]
   },
   {
@@ -707,9 +707,9 @@ export const pageTwoKolkataOfficeCards = [
     "priceFormatted": "₹6,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/fbe59cd27d0ffde86716ba97027991758562c562.webp",
-      "https://img.cofynd.com/images/latest_images_2024/0821618f36633fd80a0c1e9c8748c60cff247e8a.webp",
-      "https://img.cofynd.com/images/latest_images_2024/18712a3856a6e91e20076e14ab0fb839e3a0d19e.webp"
+      "/images/kolkata/16dc6ecd85b208.webp",
+      "/images/kolkata/514c45ffdc9130.webp",
+      "/images/kolkata/dada145f9c8aaa.webp"
     ]
   }
 ];
@@ -841,7 +841,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹500 / Hour",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/8ac5937efd6479de486f37f3030ed55786a9ff09.webp"
+        "/images/kolkata/ddb42c3c3a475b.webp"
       ]
     },
     {
@@ -856,7 +856,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/0955754f7c261c948a8b3534eab2f9d4f8e89112.jpg"
+        "/images/kolkata/e7a4a04db5e23c.webp"
       ]
     }
   ],
@@ -873,10 +873,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/fbe59cd27d0ffde86716ba97027991758562c562.webp",
-        "https://img.cofynd.com/images/original/71f949fd6a0d8add219dcbeac442efcb9661d4ad.jpg",
-        "https://img.cofynd.com/images/original/6ad83f6747287ebe2d5c76ea16e3e4c759364161.jpg",
-        "https://img.cofynd.com/images/original/9c881b867252daad6adee5f80e506e044915f5eb.jpg"
+        "/images/kolkata/16dc6ecd85b208.webp",
+        "/images/kolkata/d57cc13d1f4d82.webp",
+        "/images/kolkata/a64d5cb78756ad.webp",
+        "/images/kolkata/3a97e780fcbf94.webp"
       ]
     },
     {
@@ -891,9 +891,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/a4a5f792c688dee45458a567a870081d50b6f5e2.jpg",
-        "https://img.cofynd.com/images/original/fac4912904b517a772b69f554eb47aa4dfbdca70.jpg",
-        "https://img.cofynd.com/images/original/d40a0f77f905552bc55321d3ef20a4a851b6b922.jpg"
+        "/images/kolkata/9f75a67a2fec02.webp",
+        "/images/kolkata/2a8db31d476766.webp",
+        "/images/kolkata/30d2b49083d30b.webp"
       ]
     },
     {
@@ -908,8 +908,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/2afc37c8a93c2a663d599b6b6121e2bfd60111f1.jpg",
-        "https://img.cofynd.com/images/original/c826bca4661bbb12214625b44cdc2b639ce26e2c.jpg"
+        "/images/kolkata/8c0f9954088b64.webp",
+        "/images/kolkata/85accf8f1a0227.webp"
       ]
     },
     {
@@ -924,9 +924,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/eb0b86a967e8bbfe055c0a29c5f456309aad963c.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/2f8d7c313f335ef85f00f6b63cdbbb4d0f9d393a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d36694013debf11cfc9b6e5b578d219c3fb4d636.webp"
+        "/images/kolkata/425f61092c9fba.webp",
+        "/images/kolkata/3e5cd60ad3f8ff.webp",
+        "/images/kolkata/3fd3adcfbfdf00.webp"
       ]
     },
     {
@@ -941,8 +941,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/20e0e0ea89db0aa8008063c4fa2e7d2a45697c2b.jpg",
-        "https://img.cofynd.com/images/original/9a1d729a6a990ab5c4aa7f2433bf215446f46b2c.jpg"
+        "/images/kolkata/1eb8d9342945c1.webp",
+        "/images/kolkata/7319393d2619f9.webp"
       ]
     },
     {
@@ -957,8 +957,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/2e0895f5d3d7fbfabd79cea18b3be94a0ea7cd5b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/dff57b719cf0bb207a56df9b0176c22bbc11455e.webp"
+        "/images/kolkata/3b2a73d7713f34.webp",
+        "/images/kolkata/661ad58af832a3.webp"
       ]
     }
   ],
@@ -975,7 +975,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/d9aaeb44a07b8cf1c2b6da8763ec7dbc0da76a49.webp"
+        "/images/kolkata/53837a5c47477c.webp"
       ]
     }
   ],
@@ -992,9 +992,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/350a8a812c4f71ce8fb2922df5f67a126e230ba9.jpg",
-        "https://img.cofynd.com/images/original/2e8c5b13c0ea9d11c0c3b84bf4ea793a403876d7.jpg",
-        "https://img.cofynd.com/images/original/6edb2cb7dd5043361a78bc215e9bc5a7fef2d587.jpg"
+        "/images/kolkata/fc9e7b17a0594b.webp",
+        "/images/kolkata/da1f0c0b5f90ad.webp",
+        "/images/kolkata/88229bb90edcb4.webp"
       ]
     },
     {
@@ -1009,8 +1009,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/e1b88cd998805a9fd79246ee1dd47bf86144f503.jpg",
-        "https://img.cofynd.com/images/original/afe625d08843626c7d91e09b8cd382b6a2ea0105.jpg"
+        "/images/kolkata/6cfb0b05e89c93.webp",
+        "/images/kolkata/8032911a687a29.webp"
       ]
     }
   ],
@@ -1027,8 +1027,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/e1b88cd998805a9fd79246ee1dd47bf86144f503.jpg",
-        "https://img.cofynd.com/images/original/bd145eef585917d413287ddd3aa2b6c4beece24d.jpg"
+        "/images/kolkata/6cfb0b05e89c93.webp",
+        "/images/kolkata/ca51dcd3e9853f.webp"
       ]
     },
     {
@@ -1043,9 +1043,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/2f92874d09c627b7b7f01ee229a062d50fcd04d6.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/ca7aac80b09e35706db7b830bf718f575644bc5d.webp",
-        "https://img.cofynd.com/images/original/acfa7197ea896ef5d8fe0962ca709d4843790694.jpg"
+        "/images/kolkata/7f3b09758b522c.webp",
+        "/images/kolkata/fb87b4f9652642.webp",
+        "/images/kolkata/17bfc0388e267d.webp"
       ]
     },
     {
@@ -1060,9 +1060,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/3549c0d2ef1677f3ed63206143403f81c264ef2b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e3a4ce471a2605f6470f0f709c90e0e0449cc1c2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f6749a1ad896f3c18692145aa50b46919e774c27.webp"
+        "/images/kolkata/3cd324c080e719.webp",
+        "/images/kolkata/674a29083aacc3.webp",
+        "/images/kolkata/7bc8228c81b941.webp"
       ]
     },
     {
@@ -1077,8 +1077,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/6bac298ef8aa3df5e6b1295ecf92ab34848c745e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5c3eba6061c664b6448e768e9c52e6bd3d1a5dbe.webp"
+        "/images/kolkata/345717418305b2.webp",
+        "/images/kolkata/acd95ea74fae66.webp"
       ]
     },
     {
@@ -1093,9 +1093,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/e27c79ff537dbbfb56d21969a0f8d26222c1ff51.jpg",
-        "https://img.cofynd.com/images/original/d57683dddf82b3ccb2f81def7e6f70d7776bf7e6.jpg",
-        "https://img.cofynd.com/images/original/bd8e798b883d0fb2574649c52da49d6531d96e33.jpg"
+        "/images/kolkata/777d30abc60d96.webp",
+        "/images/kolkata/6bfa0763a7dd08.webp",
+        "/images/kolkata/7b1d95de171aa8.webp"
       ]
     },
     {
@@ -1110,8 +1110,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹2,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/262d21951b0a59b4c551b3043ab16d6f3ef0b63e.jpg",
-        "https://img.cofynd.com/images/original/7f39e05f9a54ce852ff8f54aaa4da172279311a3.jpg"
+        "/images/kolkata/50d6a3be043938.webp",
+        "/images/kolkata/42a8f0ce30ce8a.webp"
       ]
     },
     {
@@ -1126,8 +1126,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹17,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/2f8d7c313f335ef85f00f6b63cdbbb4d0f9d393a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b86c1ee4375540b455d07b76b9574124864f14f4.webp"
+        "/images/kolkata/3e5cd60ad3f8ff.webp",
+        "/images/kolkata/9608af6d63e00b.webp"
       ]
     }
   ],
@@ -1144,9 +1144,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/1b2ca59b80b3fe335a6477e566a0316c00e9c2fa.jpg",
-        "https://img.cofynd.com/images/original/f3aef798ebe74fbbb9195033cf15ac34dd0fc853.jpg",
-        "https://img.cofynd.com/images/original/1c70637280ba5cfd27b46c371c3a4b9076093dbc.jpg"
+        "/images/kolkata/f52168fd955356.webp",
+        "/images/kolkata/08485caed5185d.webp",
+        "/images/kolkata/611c429faa168b.webp"
       ]
     },
     {
@@ -1161,9 +1161,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/7aa956b7deae33e87a7a22b691118c3837899f0c.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/77ae081438ab5e9dfcf423e3299539e1ca47eb97.webp",
-        "https://img.cofynd.com/images/latest_images_2024/17dc21331001536683747ca81353e6cd8c79297a.webp"
+        "/images/kolkata/c114018b2bcb44.webp",
+        "/images/kolkata/d0812059dc623c.webp",
+        "/images/kolkata/0dea490a90b522.webp"
       ]
     }
   ],
@@ -1180,9 +1180,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/fb0143c58e0afa6e2434dfbbede19c5fe6ac3040.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f7b51bcd9ccb51f63a8b3354245af0292fee3d99.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b01a501eb6d5f2ad57b4804992da061dd02682ff.webp"
+        "/images/kolkata/90eebd08cb2538.webp",
+        "/images/kolkata/dae33ef0dce096.webp",
+        "/images/kolkata/295a0d6a6ba023.webp"
       ]
     },
     {
@@ -1197,9 +1197,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/e5273c892bad36336cc788c9e890b12cbaa69c07.jpg",
-        "https://img.cofynd.com/images/original/655fc9c702d44f28bdbdcb6773c854f125de2c15.jpg",
-        "https://img.cofynd.com/images/original/6261108bb5e6c0ac7ed0d8bdb11711bbf9704a31.jpg"
+        "/images/kolkata/518cef566ebf3f.webp",
+        "/images/kolkata/2dabc661b4cc17.webp",
+        "/images/kolkata/c81123f1b50df5.webp"
       ]
     },
     {
@@ -1214,8 +1214,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/a4a5f792c688dee45458a567a870081d50b6f5e2.jpg",
-        "https://img.cofynd.com/images/original/d23755ce8a6e855d77db41ad20098829c6365a4f.jpg"
+        "/images/kolkata/9f75a67a2fec02.webp",
+        "/images/kolkata/c76818701186d5.webp"
       ]
     }
   ],
@@ -1232,7 +1232,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/6e3f43ce6accd7bdea72352c9a8a57d7fb135b55.jpg"
+        "/images/kolkata/dde02c6fcb5599.webp"
       ]
     }
   ],
@@ -1249,8 +1249,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/d0a8789d7e44adb802109ec1c6be4c26990d8a75.jpg",
-        "https://img.cofynd.com/images/original/39f38cfb092f2e1ba42dfe9fc53cdf2295651545.jpg"
+        "/images/kolkata/6c6621115c4bf1.webp",
+        "/images/kolkata/591504e358ee6c.webp"
       ]
     }
   ],
@@ -1267,8 +1267,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/63fd320a53ac6ea1ce7a509bfb8c0ffc17b829b3.jpg",
-        "https://img.cofynd.com/images/original/81965b4aa8c9b9b8e40a3dcdcc33ef1a3cc72328.jpg"
+        "/images/kolkata/33d996be1547e7.webp",
+        "/images/kolkata/d02080e922e5b9.webp"
       ]
     },
     {
@@ -1283,7 +1283,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/63fd320a53ac6ea1ce7a509bfb8c0ffc17b829b3.jpg"
+        "/images/kolkata/33d996be1547e7.webp"
       ]
     }
   ],
@@ -1300,8 +1300,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/6d601fae4318a6dfae34bd84a50980497f4b7564.jpg",
-        "https://img.cofynd.com/images/original/41be242e0bd682628baf9e4076d08577aae6179d.jpg"
+        "/images/kolkata/c30c3be45396d7.webp",
+        "/images/kolkata/a012a2eb155dc6.webp"
       ]
     },
     {
@@ -1316,8 +1316,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/8353b920b1aafddf028d25095556664950c32dcc.jpg",
-        "https://img.cofynd.com/images/original/218d889eaa1c62fd56af4a00087ab95d2d67426b.jpg"
+        "/images/kolkata/e541b162864f76.webp",
+        "/images/kolkata/dee5a39096a7c9.webp"
       ]
     },
     {
@@ -1332,7 +1332,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/218d889eaa1c62fd56af4a00087ab95d2d67426b.jpg"
+        "/images/kolkata/dee5a39096a7c9.webp"
       ]
     },
     {
@@ -1347,8 +1347,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/88adcc98bdca109ed4e716dd2767de78ae1750e7.webp",
-        "https://img.cofynd.com/images/original/350a8a812c4f71ce8fb2922df5f67a126e230ba9.jpg"
+        "/images/kolkata/606a3898723fdf.webp",
+        "/images/kolkata/fc9e7b17a0594b.webp"
       ]
     },
     {
@@ -1363,9 +1363,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/fbe59cd27d0ffde86716ba97027991758562c562.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0821618f36633fd80a0c1e9c8748c60cff247e8a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/18712a3856a6e91e20076e14ab0fb839e3a0d19e.webp"
+        "/images/kolkata/16dc6ecd85b208.webp",
+        "/images/kolkata/514c45ffdc9130.webp",
+        "/images/kolkata/dada145f9c8aaa.webp"
       ]
     }
   ],
@@ -1382,8 +1382,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹11,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/4409a80472525dffe11de7a731dffe6b41e2837a.jpg",
-        "https://img.cofynd.com/images/original/378c1fe9e6ea846a1a13199aeb1cbe026bfad83c.jpg"
+        "/images/kolkata/a8358cec6bb43c.webp",
+        "/images/kolkata/e3b535325dd2fa.webp"
       ]
     }
   ],
@@ -1400,7 +1400,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/d5eae6c078980e3dec0af93cc723a18a615e3779.jpg"
+        "/images/kolkata/7d325a9bd3020e.webp"
       ]
     }
   ],
@@ -1417,7 +1417,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/e0d2f95e7583e71c52ce2fac5d7d6d543c1145a3.png"
+        "/images/kolkata/a75fe18b9389e6.webp"
       ]
     }
   ],
@@ -1434,7 +1434,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/5be2c8494958a19d397d6d85c5b9c376ba86d419.jpg"
+        "/images/kolkata/a94c9c27c045eb.webp"
       ]
     }
   ],
@@ -1451,8 +1451,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/7e9c481520d35cfd0bc326a8f1cbdc66c15f964b.jpg",
-        "https://img.cofynd.com/images/original/ec740f54c40d47f385184dbb8e71d84378f419bf.jpg"
+        "/images/kolkata/882926f5cd8747.webp",
+        "/images/kolkata/8b5e541804d47f.webp"
       ]
     },
     {
@@ -1467,9 +1467,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/8ac5937efd6479de486f37f3030ed55786a9ff09.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c1620ab7ad923e15c3198d1f432aadfff4f5dc1c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/25a333ce6f7ec165637e76405109a0766dd746d4.webp"
+        "/images/kolkata/ddb42c3c3a475b.webp",
+        "/images/kolkata/c69a1b211f83ff.webp",
+        "/images/kolkata/1be1905d056b78.webp"
       ]
     }
   ],
@@ -1486,7 +1486,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/ca7aac80b09e35706db7b830bf718f575644bc5d.webp"
+        "/images/kolkata/fb87b4f9652642.webp"
       ]
     }
   ]
@@ -1510,7 +1510,7 @@ export const similarKolkataOfficeCards = [
     "priceFormatted": "₹500 / Hour",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/8ac5937efd6479de486f37f3030ed55786a9ff09.webp"
+      "/images/kolkata/ddb42c3c3a475b.webp"
     ]
   },
   {
@@ -1525,10 +1525,10 @@ export const similarKolkataOfficeCards = [
     "priceFormatted": "₹7,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/fbe59cd27d0ffde86716ba97027991758562c562.webp",
-      "https://img.cofynd.com/images/original/71f949fd6a0d8add219dcbeac442efcb9661d4ad.jpg",
-      "https://img.cofynd.com/images/original/6ad83f6747287ebe2d5c76ea16e3e4c759364161.jpg",
-      "https://img.cofynd.com/images/original/9c881b867252daad6adee5f80e506e044915f5eb.jpg"
+      "/images/kolkata/16dc6ecd85b208.webp",
+      "/images/kolkata/d57cc13d1f4d82.webp",
+      "/images/kolkata/a64d5cb78756ad.webp",
+      "/images/kolkata/3a97e780fcbf94.webp"
     ]
   },
   {
@@ -1543,7 +1543,7 @@ export const similarKolkataOfficeCards = [
     "priceFormatted": "₹6,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/d9aaeb44a07b8cf1c2b6da8763ec7dbc0da76a49.webp"
+      "/images/kolkata/53837a5c47477c.webp"
     ]
   },
   {
@@ -1558,9 +1558,9 @@ export const similarKolkataOfficeCards = [
     "priceFormatted": "₹7,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/350a8a812c4f71ce8fb2922df5f67a126e230ba9.jpg",
-      "https://img.cofynd.com/images/original/2e8c5b13c0ea9d11c0c3b84bf4ea793a403876d7.jpg",
-      "https://img.cofynd.com/images/original/6edb2cb7dd5043361a78bc215e9bc5a7fef2d587.jpg"
+      "/images/kolkata/fc9e7b17a0594b.webp",
+      "/images/kolkata/da1f0c0b5f90ad.webp",
+      "/images/kolkata/88229bb90edcb4.webp"
     ]
   },
   {
@@ -1575,9 +1575,9 @@ export const similarKolkataOfficeCards = [
     "priceFormatted": "₹9,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/a4a5f792c688dee45458a567a870081d50b6f5e2.jpg",
-      "https://img.cofynd.com/images/original/fac4912904b517a772b69f554eb47aa4dfbdca70.jpg",
-      "https://img.cofynd.com/images/original/d40a0f77f905552bc55321d3ef20a4a851b6b922.jpg"
+      "/images/kolkata/9f75a67a2fec02.webp",
+      "/images/kolkata/2a8db31d476766.webp",
+      "/images/kolkata/30d2b49083d30b.webp"
     ]
   },
   {
@@ -1592,8 +1592,8 @@ export const similarKolkataOfficeCards = [
     "priceFormatted": "₹7,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/e1b88cd998805a9fd79246ee1dd47bf86144f503.jpg",
-      "https://img.cofynd.com/images/original/bd145eef585917d413287ddd3aa2b6c4beece24d.jpg"
+      "/images/kolkata/6cfb0b05e89c93.webp",
+      "/images/kolkata/ca51dcd3e9853f.webp"
     ]
   },
   {
@@ -1608,9 +1608,9 @@ export const similarKolkataOfficeCards = [
     "priceFormatted": "₹8,000 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/1b2ca59b80b3fe335a6477e566a0316c00e9c2fa.jpg",
-      "https://img.cofynd.com/images/original/f3aef798ebe74fbbb9195033cf15ac34dd0fc853.jpg",
-      "https://img.cofynd.com/images/original/1c70637280ba5cfd27b46c371c3a4b9076093dbc.jpg"
+      "/images/kolkata/f52168fd955356.webp",
+      "/images/kolkata/08485caed5185d.webp",
+      "/images/kolkata/611c429faa168b.webp"
     ]
   },
   {
@@ -1625,9 +1625,9 @@ export const similarKolkataOfficeCards = [
     "priceFormatted": "₹9,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/fb0143c58e0afa6e2434dfbbede19c5fe6ac3040.webp",
-      "https://img.cofynd.com/images/latest_images_2024/f7b51bcd9ccb51f63a8b3354245af0292fee3d99.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b01a501eb6d5f2ad57b4804992da061dd02682ff.webp"
+      "/images/kolkata/90eebd08cb2538.webp",
+      "/images/kolkata/dae33ef0dce096.webp",
+      "/images/kolkata/295a0d6a6ba023.webp"
     ]
   },
   {
@@ -1642,7 +1642,7 @@ export const similarKolkataOfficeCards = [
     "priceFormatted": "₹4,500 / Month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/6e3f43ce6accd7bdea72352c9a8a57d7fb135b55.jpg"
+      "/images/kolkata/dde02c6fcb5599.webp"
     ]
   }
 ];
@@ -1687,119 +1687,119 @@ export const topKolkataCoworkingLocations = [
     "id": "loc-camac-street",
     "name": "Camac Street",
     "title": "Coworking Space in Camac Street",
-    "image": "https://img.cofynd.com/images/latest_images_2024/8ac5937efd6479de486f37f3030ed55786a9ff09.webp",
+    "image": "/images/kolkata/ddb42c3c3a475b.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-salt-lake",
     "name": "Salt Lake",
     "title": "Coworking Space in Salt Lake",
-    "image": "https://img.cofynd.com/images/latest_images_2024/fbe59cd27d0ffde86716ba97027991758562c562.webp",
+    "image": "/images/kolkata/16dc6ecd85b208.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-sarani-road",
     "name": "Sarani Road",
     "title": "Coworking Space in Sarani Road",
-    "image": "https://img.cofynd.com/images/latest_images_2024/d9aaeb44a07b8cf1c2b6da8763ec7dbc0da76a49.webp",
+    "image": "/images/kolkata/53837a5c47477c.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-dalhousie",
     "name": "Dalhousie",
     "title": "Coworking Space in Dalhousie",
-    "image": "https://img.cofynd.com/images/original/350a8a812c4f71ce8fb2922df5f67a126e230ba9.jpg",
+    "image": "/images/kolkata/fc9e7b17a0594b.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-new-town",
     "name": "New Town",
     "title": "Coworking Space in New Town",
-    "image": "https://img.cofynd.com/images/original/e1b88cd998805a9fd79246ee1dd47bf86144f503.jpg",
+    "image": "/images/kolkata/6cfb0b05e89c93.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-dharmatala",
     "name": "Dharmatala",
     "title": "Coworking Space in Dharmatala",
-    "image": "https://img.cofynd.com/images/original/1b2ca59b80b3fe335a6477e566a0316c00e9c2fa.jpg",
+    "image": "/images/kolkata/f52168fd955356.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-bidhannagar",
     "name": "Bidhannagar",
     "title": "Coworking Space in Bidhannagar",
-    "image": "https://img.cofynd.com/images/latest_images_2024/fb0143c58e0afa6e2434dfbbede19c5fe6ac3040.webp",
+    "image": "/images/kolkata/90eebd08cb2538.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-kasba",
     "name": "Kasba",
     "title": "Coworking Space in Kasba",
-    "image": "https://img.cofynd.com/images/original/6e3f43ce6accd7bdea72352c9a8a57d7fb135b55.jpg",
+    "image": "/images/kolkata/dde02c6fcb5599.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-rajarhat",
     "name": "Rajarhat",
     "title": "Coworking Space in Rajarhat",
-    "image": "https://img.cofynd.com/images/original/d0a8789d7e44adb802109ec1c6be4c26990d8a75.jpg",
+    "image": "/images/kolkata/6c6621115c4bf1.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-ballygunge",
     "name": "Ballygunge",
     "title": "Coworking Space in Ballygunge",
-    "image": "https://img.cofynd.com/images/original/63fd320a53ac6ea1ce7a509bfb8c0ffc17b829b3.jpg",
+    "image": "/images/kolkata/33d996be1547e7.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-park-street",
     "name": "Park Street",
     "title": "Coworking Space in Park Street",
-    "image": "https://img.cofynd.com/images/original/6d601fae4318a6dfae34bd84a50980497f4b7564.jpg",
+    "image": "/images/kolkata/c30c3be45396d7.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-chowringhee",
     "name": "Chowringhee",
     "title": "Coworking Space in Chowringhee",
-    "image": "https://img.cofynd.com/images/original/4409a80472525dffe11de7a731dffe6b41e2837a.jpg",
+    "image": "/images/kolkata/a8358cec6bb43c.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-golaghata-road",
     "name": "Golaghata Road",
     "title": "Coworking Space in Golaghata Road",
-    "image": "https://img.cofynd.com/images/original/d5eae6c078980e3dec0af93cc723a18a615e3779.jpg",
+    "image": "/images/kolkata/7d325a9bd3020e.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-gariahat",
     "name": "Gariahat",
     "title": "Coworking Space in Gariahat",
-    "image": "https://img.cofynd.com/images/original/e0d2f95e7583e71c52ce2fac5d7d6d543c1145a3.png",
+    "image": "/images/kolkata/a75fe18b9389e6.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-bhowanipore",
     "name": "Bhowanipore",
     "title": "Coworking Space in Bhowanipore",
-    "image": "https://img.cofynd.com/images/original/5be2c8494958a19d397d6d85c5b9c376ba86d419.jpg",
+    "image": "/images/kolkata/a94c9c27c045eb.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-sector-v",
     "name": "Sector V",
     "title": "Coworking Space in Sector V",
-    "image": "https://img.cofynd.com/images/original/7e9c481520d35cfd0bc326a8f1cbdc66c15f964b.jpg",
+    "image": "/images/kolkata/882926f5cd8747.webp",
     "ctaText": "Explore Spaces"
   },
   {
     "id": "loc-bose-road",
     "name": "Bose Road",
     "title": "Coworking Space in Bose Road",
-    "image": "https://img.cofynd.com/images/latest_images_2024/ca7aac80b09e35706db7b830bf718f575644bc5d.webp",
+    "image": "/images/kolkata/fb87b4f9652642.webp",
     "ctaText": "Explore Spaces"
   }
 ];

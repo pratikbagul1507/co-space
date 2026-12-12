@@ -23,11 +23,7 @@ export const aizawlSpaces = [
     priceNote: '1-person private office, Office Hub listing (12-month term)',
     ctaText: 'Get Quote',
     website: 'https://www.mybranch.co.in/coworking-space-in-aizawl-varte-plaza',
-    images: [
-      'https://www.mybranch.co.in/office/office_images/1741600145_284_11zon.jpg',
-      'https://www.mybranch.co.in/office/office_images/1741600145_283_11zon.jpg',
-      'https://www.mybranch.co.in/office/office_images/1741600145_282_11zon.jpg'
-    ]
+    images: ['/images/placeholder.svg']
   },
   {
     // Low confidence: landmark only, and this looks like desks inside a consultancy office rather than a dedicated coworking centre — verify before publishing.
@@ -48,9 +44,9 @@ export const aizawlSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1631519040/azzwte9azfjbabz94vwl.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1631519040/bgm8etexmvdhvv4n9uh5.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1631519042/rjpytbmj5ddavon9wcgm.webp'
+      '/images/aizawl/c91dc83ad0f593.webp',
+      '/images/aizawl/abb1b1ed3c005c.webp',
+      '/images/aizawl/8ef0d352b947ea.webp'
     ]
   }
 ];
@@ -76,7 +72,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -88,14 +84,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

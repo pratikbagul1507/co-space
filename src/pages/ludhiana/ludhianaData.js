@@ -31,11 +31,7 @@ export const ludhianaSpaces = [
     cabinPrice: null,
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
-    images: [
-      'https://www.mybranch.co.in/office/office_images/1739279408_1735625433_3_4_11zon - Copy.jpg',
-      'https://www.mybranch.co.in/office/office_images/1739279408_1735625433_9_10_11zon.jpg',
-      'https://www.mybranch.co.in/office/office_images/1742296560_355_11zon.jpg'
-    ]
+    images: ['/images/placeholder.svg']
   },
   {
     // Sources: https://www.qdesq.com/brand/coworks-by-stm/mall-enclave-ludhiana-ldn009
@@ -56,9 +52,9 @@ export const ludhianaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/ad9193d4fd2e2dd95feb300d40055175_Xn8f9Sycq.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/18af5876fff7f4e47348d74facdceab2_3fPpXvbzd.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/291b30a6a22e0f3ae0d4d3c8afad481d_yINgtC-EF.JPG'
+      '/images/ludhiana/5be7cf08a55b01.webp',
+      '/images/ludhiana/8d182e2146ba3b.webp',
+      '/images/ludhiana/eb7c05a9dae1bb.webp'
     ]
   },
   {
@@ -80,9 +76,9 @@ export const ludhianaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1713274292/zqkysjdzpovhwmk6h11e.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1713274307/xd2jtmsaxdanojmh0v4e.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1713274307/xsm3zr3qvhdizmxiexhd.webp'
+      '/images/ludhiana/8a67a245a2871b.webp',
+      '/images/ludhiana/bb611de7bc0935.webp',
+      '/images/ludhiana/1f2a6af6bdd252.webp'
     ]
   },
   {
@@ -104,9 +100,9 @@ export const ludhianaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/5367a71d82f79aa3d4bda8b95bf67957_4B6IQH_x7C.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/d6377547bba85fabbfbbbfdbbaafe006_WQixBerhsA.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/42fb4b72a30c587347a06456f0b2d137_8288GW4EB.JPG'
+      '/images/ludhiana/699f39018508b0.webp',
+      '/images/ludhiana/4bd319dd0e6911.webp',
+      '/images/ludhiana/c08146047c5fd5.webp'
     ]
   }
 ];
@@ -132,7 +128,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -144,14 +140,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

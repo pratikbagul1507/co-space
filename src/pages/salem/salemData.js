@@ -23,10 +23,10 @@ export const salemCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('14484936244850267957'),
     images: [
-      'https://nammaoffice.com/images/wix/anushka/anushka-03.webp',
-      'https://nammaoffice.com/images/wix/anushka/anushka-04.webp',
-      'https://nammaoffice.com/images/wix/anushka/anushka-05.webp',
-      'https://nammaoffice.com/images/wix/anushka/anushka-06.webp'
+      '/images/salem/2c9e9e7cf72736.webp',
+      '/images/salem/397bf6c94be149.webp',
+      '/images/salem/3d35dbc55c1acc.webp',
+      '/images/salem/61e379190dd7f4.webp'
     ]
   },
   {
@@ -43,11 +43,11 @@ export const salemCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('11981501128689849944'),
     images: [
-      'https://nammaoffice.com/images/wix/rajeshwari/rajeshwari-02.webp',
-      'https://nammaoffice.com/images/wix/rajeshwari/rajeshwari-03.webp',
-      'https://nammaoffice.com/images/wix/rajeshwari/rajeshwari-04.webp',
-      'https://nammaoffice.com/images/wix/rajeshwari/rajeshwari-05.webp',
-      'https://nammaoffice.com/images/wix/rajeshwari/rajeshwari-06.webp'
+      '/images/salem/7a2779201b06a3.webp',
+      '/images/salem/463e74de73f530.webp',
+      '/images/salem/9305f357fea6da.webp',
+      '/images/salem/f0f02f2e81b80d.webp',
+      '/images/salem/384d10aa65dc82.webp'
     ]
   },
   {
@@ -64,11 +64,11 @@ export const salemCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('16409684445398271613'),
     images: [
-      'https://cdn.coworkingcafe.com:443/images/25170297-4149-45BB-AC4E-77BE966EC08F/94467.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/F1B537CF-0080-46CB-9949-358EF17B748D/94467.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/F1A23825-4470-4D78-8FC5-652414D089F3/94467.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/A38EBD3B-8595-4B78-B7D7-E077CBE706A0/94467.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/9759E78A-1CE2-4B24-8245-58B3370AEEF1/94467.jpg?height=675'
+      '/images/salem/8dc285da526bbf.webp',
+      '/images/salem/85dc431a4d7a81.webp',
+      '/images/salem/b5dd9cb5b04f99.webp',
+      '/images/salem/e06de7af4ac562.webp',
+      '/images/salem/034fbfaf4175d8.webp'
     ]
   },
   {
@@ -85,11 +85,11 @@ export const salemCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('1318034277829078847'),
     images: [
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52098/Coworking-Space-Tamil-Nadu-Salem-Itteri-Rd-Meyyanur-2025-03-20-5.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52098/Serviced-Office-%28Classic%29-Tamil-Nadu-Salem-Itteri-Rd-Meyyanur-Coworking-Space-Tamil-Nadu-Salem-Itteri-Rd-Meyyanur-2025-03-.jpg',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52098/Coworking-Space-Tamil-Nadu-Salem-Itteri-Rd-Meyyanur-2025-03-20-2.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52098/Coworking-Space-Tamil-Nadu-Salem-Itteri-Rd-Meyyanur-2025-03-20-1.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52098/Coworking-Space-Tamil-Nadu-Salem-Itteri-Rd-Meyyanur-2025-03-20-4a.jpg'
+      '/images/salem/bcc2ce4a43f71c.webp',
+      '/images/salem/b15e7efa3b1995.webp',
+      '/images/salem/e3d883d196b41f.webp',
+      '/images/salem/56223241df9a9f.webp',
+      '/images/salem/13aba8041af0b5.webp'
     ]
   },
   {
@@ -105,11 +105,11 @@ export const salemCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('14724734659911489420'),
     images: [
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51558/Serviced-Office-%28Classic%29-Tamil-Nadu-Salem-Sarada-College-Rd-Fairlands-2025-01-13.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51558/Serviced-Office-%28Classic%29-Tamil-Nadu-Salem-Sarada-College-Rd-Fairlands-2025-01-15.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51558/Serviced-Office-%28Classic%29-Tamil-Nadu-Salem-Sarada-College-Rd-Fairlands-2025-01-13-3.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51558/Serviced-Office-%28Classic%29-Tamil-Nadu-Salem-Sarada-College-Rd-Fairlands-2025-01-13-2.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51558/Serviced-Office-%28Classic%29-Tamil-Nadu-Salem-Sarada-College-Rd-Fairlands-Screenshot-2025-05-26-153251.png'
+      '/images/salem/8db79c599fb03f.webp',
+      '/images/salem/4d66f6eac4613e.webp',
+      '/images/salem/911f4eb55b88db.webp',
+      '/images/salem/dac40eb1dd8285.webp',
+      '/images/salem/8fdea7c3946452.webp'
     ]
   }
 ];
@@ -142,7 +142,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -154,14 +154,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

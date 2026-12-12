@@ -31,10 +31,10 @@ export const ghaziabadSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/03443c97bbde4168b8ce9b432b6bbae2_qRetU4jUwi.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/523d6d3dd65efa791bdb8ecf7d8d986e_g9jZ_8Uu2.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/b33e195f325e3dceb1ddd7ef632fceb2_TQc33t4zf.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/50066234bc5952122bddf475cc7e3dfd_mhPEWFKYX.jpg'
+      '/images/ghaziabad/3a33cc96062046.webp',
+      '/images/ghaziabad/a0da109412fc82.webp',
+      '/images/ghaziabad/a72cc4c6a55820.webp',
+      '/images/ghaziabad/e09d8d31a2d977.webp'
     ]
   },
   {
@@ -56,10 +56,10 @@ export const ghaziabadSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1626341319/qlp8m1jga2icidonzwqc.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1626341317/urngueeeuosvmiv4kcj5.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1626341317/zien1geqn3ozemkmylwj.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1626341317/odqwbxkgrs8zolwuze2e.jpg'
+      '/images/ghaziabad/ff1b754bed9432.webp',
+      '/images/ghaziabad/d4189d36a925d1.webp',
+      '/images/ghaziabad/04bb736abd68c6.webp',
+      '/images/ghaziabad/ea512053c6ee64.webp'
     ]
   },
   {
@@ -81,10 +81,10 @@ export const ghaziabadSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1710485025/jhglssvl0wtgxhc8j4cx.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1710485036/mhhfzbknrbhmjwa3uvuo.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1710496704/l0q9bwvobcycspxdnhjx.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1710496705/f52d8g5nsnukahftexku.webp'
+      '/images/ghaziabad/8d8a5acae8cfa0.webp',
+      '/images/ghaziabad/95ec022c141be1.webp',
+      '/images/ghaziabad/be6fa500db3b7d.webp',
+      '/images/ghaziabad/f42fb06a082459.webp'
     ]
   },
   {
@@ -104,9 +104,9 @@ export const ghaziabadSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2020-11-12-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/15977399350056329931445825346374-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2020-05-16-1-min.jpg'
+      '/images/ghaziabad/9076b35f483b9d.webp',
+      '/images/ghaziabad/858c135767151b.webp',
+      '/images/ghaziabad/71403012ab86f5.webp'
     ]
   },
   {
@@ -126,9 +126,9 @@ export const ghaziabadSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_20220525_183035-1-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_20220803_174121-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_20220803_174145-min.jpg'
+      '/images/ghaziabad/4954b538029fba.webp',
+      '/images/ghaziabad/e5363d21db4a58.webp',
+      '/images/ghaziabad/2b65eec179e339.webp'
     ]
   },
   {
@@ -149,10 +149,10 @@ export const ghaziabadSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/11-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/13268006_10154030944411013_1953489330213626179_o-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_20191026_141409-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_20191026_143241-min.jpg'
+      '/images/ghaziabad/40bbf1d55d978f.webp',
+      '/images/ghaziabad/34f785b186e648.webp',
+      '/images/ghaziabad/afba48064edac7.webp',
+      '/images/ghaziabad/0387b4d140fdb3.webp'
     ]
   },
   {
@@ -172,10 +172,10 @@ export const ghaziabadSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/Spacious-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/WhatsApp-Image-2022-07-15-at-8.10.10-PM-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/WhatsApp-Image-2022-07-15-at-8.10.11-PM-1-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/WhatsApp-Image-2022-07-15-at-8.10.13-PM-1-min.jpeg'
+      '/images/ghaziabad/c6a6b65ba4e71f.webp',
+      '/images/ghaziabad/d1fc1365905e9f.webp',
+      '/images/ghaziabad/9902899a69b246.webp',
+      '/images/ghaziabad/0b1c535566ae3d.webp'
     ]
   }
 ];
@@ -201,7 +201,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -213,14 +213,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

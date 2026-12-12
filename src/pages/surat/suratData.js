@@ -21,11 +21,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('3165010408710803835'),
     images: [
-      'https://cdn.coworkingcafe.com:443/images/CDFFA1D5-89CB-410B-BE44-E1ABD251B7FC/82515.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/71082A7D-93C1-4475-8E68-F7CF6AE908B8/82515.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/A1A71E9F-0F43-4783-A28D-304AAA16A502/82515.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/895AE926-2EBA-4BCE-A2B8-B7953868AC97/82515.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/F819C9C5-CE52-4E19-9964-871081B192E9/82515.jpg?height=675'
+      '/images/surat/7be41ff3743949.webp',
+      '/images/surat/03c5e9199f73ad.webp',
+      '/images/surat/9b1de1f5b1649f.webp',
+      '/images/surat/58853f8b5a605a.webp',
+      '/images/surat/7509025bd9d21c.webp'
     ]
   },
   {
@@ -41,11 +41,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('12850435920797013711'),
     images: [
-      'https://cdn.coworkingcafe.com:443/images/6C6293BA-1E4A-475A-92F0-C1849877435B/82514.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/0C062A35-1759-4A8B-82F2-702430E100D1/82514.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/36679304-B5FC-4A96-BCCA-5B551612E0E7/82514.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/0654B912-D9FE-4DF3-8239-86E2BBAC1914/82514.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/C4A575CC-B1D6-4729-A6F2-BC96A854ADF6/82514.jpg?height=675'
+      '/images/surat/d003619787ee5c.webp',
+      '/images/surat/33f1dd1175cada.webp',
+      '/images/surat/7cec21d5ab6c11.webp',
+      '/images/surat/551e0f5264f4b9.webp',
+      '/images/surat/2bbf792587e883.webp'
     ]
   },
   {
@@ -61,11 +61,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('17671929780127302364'),
     images: [
-      'https://cdn.coworkingcafe.com:443/images/C9439D5A-0CE3-4F79-BF34-D58E41044942/82516.JPG?height=675',
-      'https://cdn.coworkingcafe.com:443/images/368A907D-8AE0-49CE-8031-F951A15AFB90/82516.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/BA44D5A3-FA3F-4498-BA42-94D169A35083/82516.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/C43EE6B4-6761-4C30-8B1D-569DC995D7FE/82516.JPG?height=675',
-      'https://cdn.coworkingcafe.com:443/images/4B531BAA-37F1-4DC7-902C-93129DD81CF2/82516.JPG?height=675'
+      '/images/surat/f697df4a85b121.webp',
+      '/images/surat/4db5c017909f0e.webp',
+      '/images/surat/4d15b00740be02.webp',
+      '/images/surat/b60506bba200bb.webp',
+      '/images/surat/e3dc39d69f255e.webp'
     ]
   },
   {
@@ -82,11 +82,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('2092154415369854261'),
     images: [
-      'https://cdn.coworkingcafe.com:443/images/D4C951FC-AADC-41CC-B9B2-8AA644DE1D6A/87122.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/6AA081FF-80CF-478B-ADB3-844DADBD97C8/87122.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/F0B8B752-B07E-401C-AF10-4D3B6B4654AB/87122.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/D9B6EB1C-C9BB-4DB7-BB14-9CD2B6344165/87122.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/9666AB26-2323-4BCF-931A-38FEBD88A0CE/87122.jpg?height=675'
+      '/images/surat/f87165724e3f90.webp',
+      '/images/surat/6da339be1a9ad2.webp',
+      '/images/surat/988e4e3a08e2b4.webp',
+      '/images/surat/6d1583fca6b2bb.webp',
+      '/images/surat/2ef3d2617931e5.webp'
     ]
   },
   {
@@ -103,11 +103,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('134712489903277225'),
     images: [
-      'https://cdn.coworkingcafe.com:443/images/A93CEBBE-1399-4396-A09C-4C2008649754/81705.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/C4A775A2-3AD8-44F2-8B43-45759986955A/81705.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/1CA75000-76FC-453B-9875-C8E2C7C0BF72/81705.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/55F4CE6A-19CB-484F-A58D-F06834D2E614/81705.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/5AF51D73-EC3B-4F18-A97B-C0681D3671AB/81705.jpg?height=675'
+      '/images/surat/5338b32c722c87.webp',
+      '/images/surat/3aff5f13dbcdb1.webp',
+      '/images/surat/23c9b9a340a5e5.webp',
+      '/images/surat/4f8882255ad5fb.webp',
+      '/images/surat/9fbe2061d9d180.webp'
     ]
   },
   {
@@ -124,10 +124,10 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('13441907742919623112'),
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/space-lounge-majuragate/7bmfzf.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/space-lounge-majuragate/c6dh2b.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/space-lounge-majuragate/nvtcp5.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/space-lounge-majuragate/w7nhxb.jpg'
+      '/images/surat/1282b29fc38fde.webp',
+      '/images/surat/90736cb6ef5676.webp',
+      '/images/surat/55356d51411f30.webp',
+      '/images/surat/a59f3b9cee1734.webp'
     ]
   },
   {
@@ -143,11 +143,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('9620781222515806738'),
     images: [
-      'https://cdn.coworkingcafe.com:443/images/D37C1066-0D68-4BA2-8112-C69F937CB4F8/78630.JPG?height=675',
-      'https://cdn.coworkingcafe.com:443/images/4F1C4F4C-8C95-4A03-9646-0DE42B153BE2/78630.JPG?height=675',
-      'https://cdn.coworkingcafe.com:443/images/924470BA-C2EF-4F08-96D3-C28B1F60A8F0/78630.JPG?height=675',
-      'https://cdn.coworkingcafe.com:443/images/851755B5-F66A-40C0-9422-26E530923D7B/78630.JPG?height=675',
-      'https://cdn.coworkingcafe.com:443/images/B57A95CD-70C6-4E28-8EF7-B1BACCC6FB58/78630.JPG?height=675'
+      '/images/surat/74960db3bb213e.webp',
+      '/images/surat/aa861cd2a13463.webp',
+      '/images/surat/d1685e2d215abb.webp',
+      '/images/surat/d94c706720a73c.webp',
+      '/images/surat/caf60344b9a6f1.webp'
     ]
   },
   {
@@ -164,11 +164,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=iKoVerk+Althan+Surat',
     images: [
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51195/Serviced-Office-%28Classic%29-Gujarat-Surat-Titaanium-Business-Bhimrad-Rd-Althan-unnamed-2.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51195/Serviced-Office-%28Classic%29-Gujarat-Surat-Titaanium-Business-Bhimrad-Rd-Althan-Screenshot-2025-05-20-155314.png',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51195/Serviced-Office-%28Classic%29-Gujarat-Surat-Titaanium-Business-Bhimrad-Rd-Althan-2024-07-25.jpg',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51195/Serviced-Office-%28Classic%29-Gujarat-Surat-Titaanium-Business-Bhimrad-Rd-Althan-2024-07-25-1.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51195/Serviced-Office-%28Classic%29-Gujarat-Surat-Titaanium-Business-Bhimrad-Rd-Althan-2024-07-25-3.webp'
+      '/images/surat/c30e8a642ec425.webp',
+      '/images/surat/f69ec5064c2ba5.webp',
+      '/images/surat/211be22abcf0e0.webp',
+      '/images/surat/d185642bb78532.webp',
+      '/images/surat/f2237b4edc86ad.webp'
     ]
   },
   {
@@ -184,11 +184,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=iKoVerk+Piplod+Surat',
     images: [
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51197/Serviced-Office-%28Classic%29-Gujarat-Surat-Altair-Besides-Vijay-Sales-Piplod-Dumas-Road-Gaurav-Path-unnamed-1.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51197/Serviced-Office-%28Classic%29-Gujarat-Surat-Altair-Besides-Vijay-Sales-Piplod-Dumas-Road-Gaurav-Path-2024-07-25-2.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51197/Serviced-Office-%28Classic%29-Gujarat-Surat-Altair-Besides-Vijay-Sales-Piplod-Dumas-Road-Gaurav-Path-2024-07-25-3.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51197/Serviced-Office-%28Classic%29-Gujarat-Surat-Altair-Besides-Vijay-Sales-Piplod-Dumas-Road-Gaurav-Path-2024-07-25.jpg',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51197/Serviced-Office-%28Classic%29-Gujarat-Surat-Altair-Besides-Vijay-Sales-Piplod-Dumas-Road-Gaurav-Path-unnamed-2.webp'
+      '/images/surat/9cdd7c4b849a1f.webp',
+      '/images/surat/ff105f054b9c8a.webp',
+      '/images/surat/419e946a6da768.webp',
+      '/images/surat/b7d89d98642c32.webp',
+      '/images/surat/98db027d08b348.webp'
     ]
   },
   {
@@ -205,9 +205,9 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('8261420756567980510'),
     images: [
-      'https://img.cofynd.com/images/original/057c1bebd1932981735d877fcc23fdb8e1165093.jpg',
-      'https://img.cofynd.com/images/original/2d8681c95e0939ef91bbbcc7506507adcd8e66d4.jpg',
-      'https://img.cofynd.com/images/original/9aa1f7e15be6267b9a55fdd0fea6e10a56f42cc2.jpg'
+      '/images/surat/051a5267b7f839.webp',
+      '/images/surat/53028662b2c5a9.webp',
+      '/images/surat/78d021a796681f.webp'
     ]
   },
   {
@@ -223,11 +223,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Wibes+Coworking+Unity+Corner+Pal+Surat',
     images: [
-      'https://cdn.coworkingcafe.com:443/images/B9054D11-6030-427A-BA58-6528BDE83FD0/1.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/2C3D2188-560F-4DA9-B2D4-3223A00D66F3/2.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/DE21B977-0A3F-476D-B9DA-9CDA738BED3B/3.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/CD952B46-5CDC-4FC1-AE85-EC446EFF3871/4.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/20F6739E-1124-4120-81F2-238E193B9B48/5.jpg?height=675'
+      '/images/surat/a8e8f1a56a9bda.webp',
+      '/images/surat/a3cee6cd2de4c9.webp',
+      '/images/surat/da2dff75e817b5.webp',
+      '/images/surat/99d01ef6a05125.webp',
+      '/images/surat/85bad08a3363df.webp'
     ]
   },
   {
@@ -244,10 +244,10 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('15802436840697384422'),
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/heykn-coworking-the-junomoneta-tower/jaqafa.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/heykn-coworking-the-junomoneta-tower/jnzh79.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/heykn-coworking-the-junomoneta-tower/ucss3w.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/heykn-coworking-the-junomoneta-tower/zqf9ys.jpg'
+      '/images/surat/6e01b2b2640fde.webp',
+      '/images/surat/fc3a70e6e82e37.webp',
+      '/images/surat/f8a9bb4551411c.webp',
+      '/images/surat/74709e18857a85.webp'
     ]
   },
   {
@@ -264,9 +264,9 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Kommune+Coworking+Vesu+Surat',
     images: [
-      'https://imagedelivery.net/hqJxI8rUiqlrmmYC5X1wIA/6cdd8498-6f10-45f5-3012-287c49c96800/w=1200',
-      'https://imagedelivery.net/hqJxI8rUiqlrmmYC5X1wIA/42123734-b24b-48b3-1ed7-f0178522d700/w=1200',
-      'https://imagedelivery.net/hqJxI8rUiqlrmmYC5X1wIA/dd634b2a-ff59-45cb-6084-75f62c3e0900/w=1200'
+      '/images/surat/805b3b2de0cba4.webp',
+      '/images/surat/8ee35fc1109992.webp',
+      '/images/surat/6435e91271723b.webp'
     ]
   },
   {
@@ -283,11 +283,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Excluzo+Union+Heights+Vesu+Surat',
     images: [
-      'https://cdn.coworkingcafe.com:443/images/8327815B-3437-4E97-9D63-A6A0B9FC40C2/76687.JPG?height=675',
-      'https://cdn.coworkingcafe.com:443/images/A9D0571D-45B5-4F84-B72F-B0AEFCE6D19C/76687.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/429DCF13-7D8A-44E4-BA29-AC780EBC040E/76687.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/CCE08A43-07B7-4753-BC12-B528F82B5433/76687.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/E80A4DC1-53F7-4C47-BB15-32D25596C9D9/76687.jpg?height=675'
+      '/images/surat/47da7b1db32dba.webp',
+      '/images/surat/e33809dfc69a01.webp',
+      '/images/surat/2d6d5ba990465d.webp',
+      '/images/surat/70884a65d1d7f2.webp',
+      '/images/surat/91e06fa393abe3.webp'
     ]
   },
   {
@@ -303,11 +303,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Provyz+Coworking+SNS+Atria+Vesu+Surat',
     images: [
-      'https://cdn.coworkingcafe.com:443/images/286FE613-563B-4AA1-9ED9-101845D9859A/79914.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/631E2838-AD8D-472C-81A7-37E27EFAEC4F/79914.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/8FC518F8-067F-4B12-9E5F-18220AAB259C/79914.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/1B558CCD-1070-45F5-947D-628B7DEC79CB/79914.jpg?height=675',
-      'https://cdn.coworkingcafe.com:443/images/5D9E1873-FA65-4C46-A558-F89077B11EF8/79914.jpg?height=675'
+      '/images/surat/a1f5c7130eb010.webp',
+      '/images/surat/5d9c271882d770.webp',
+      '/images/surat/ce8286655aef77.webp',
+      '/images/surat/15b2d53a915e0e.webp',
+      '/images/surat/3edde6d154bd31.webp'
     ]
   },
   {
@@ -324,11 +324,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Min+Max+Coworx+Vesu+Surat',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/min-max-coworx-vesu/78f4rx.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/min-max-coworx-vesu/c6e3df.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/min-max-coworx-vesu/g8x2e3.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/min-max-coworx-vesu/kt5em3.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/min-max-coworx-vesu/rt5uhj.jpg'
+      '/images/surat/aaad0abe338f9d.webp',
+      '/images/surat/7471a6feedc1b4.webp',
+      '/images/surat/e652a1785ab0e4.webp',
+      '/images/surat/5723a357acc2cd.webp',
+      '/images/surat/f607a1c07c4456.webp'
     ]
   },
   {
@@ -345,11 +345,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bigbull+Workspace+Vesu+Surat',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/bigbull-workspace-piplod/2x54ha.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/bigbull-workspace-piplod/6v3tw5.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/bigbull-workspace-piplod/ankqrg.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/bigbull-workspace-piplod/wmdemb.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/bigbull-workspace-piplod/zw6yzx.jpg'
+      '/images/surat/caf224f532d825.webp',
+      '/images/surat/f2f0746779b744.webp',
+      '/images/surat/0a4f49241c30cc.webp',
+      '/images/surat/57469f9e2a3172.webp',
+      '/images/surat/95dd90199d68b0.webp'
     ]
   },
   {
@@ -365,11 +365,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=COSTART+workspaces+Vesu+Surat',
     images: [
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51528/Serviced-Office-%28Classic%29-Gujarat-Vesu-Surat-Vip-Road-Ward-2-Screenshot-2025-05-26-114419.png',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51528/Serviced-Office-%28Classic%29-GJ-Surat-ward-2-Vip-Road-image4.jpg',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51528/Serviced-Office-%28Classic%29-Gujarat-Vesu-Surat-Vip-Road-Ward-2-IMG-20220702-WA0029.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51528/Serviced-Office-%28Classic%29-Gujarat-Vesu-Surat-Vip-Road-Ward-2-Screenshot-2025-05-26-114432.png',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51528/Serviced-Office-%28Classic%29-GJ-Surat-ward-2-Vip-Road-image1.jpg'
+      '/images/surat/d8df7064092ccb.webp',
+      '/images/surat/f8886d0077b23a.webp',
+      '/images/surat/a025f66470fbc1.webp',
+      '/images/surat/529ef4139be9ce.webp',
+      '/images/surat/bc1248b24e23ad.webp'
     ]
   },
   {
@@ -386,10 +386,10 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Careeriaa+Co-Working+Joyos+Hubtown+Adajan+Surat',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/careeriaa-adajan/4rcetf.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/careeriaa-adajan/udsmqv.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/careeriaa-adajan/vn43te.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/careeriaa-adajan/zhacr6.jpg'
+      '/images/surat/7a6029da2e17fd.webp',
+      '/images/surat/c1f1c2c336adf9.webp',
+      '/images/surat/dfa0f681796b10.webp',
+      '/images/surat/e0b4a0a9aad70f.webp'
     ]
   },
   {
@@ -406,9 +406,9 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Sai+WorkSpace+Adajan+Surat',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/sai-workspace-adajan/228w4x.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/sai-workspace-adajan/pbfypm.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/sai-workspace-adajan/pd9u46.jpg'
+      '/images/surat/36f29a9bf1e447.webp',
+      '/images/surat/8ad8247ced2d62.webp',
+      '/images/surat/9ca5d664d15d2a.webp'
     ]
   },
   {
@@ -425,9 +425,9 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Mexus+Cowork+Space+Nanpura+Surat',
     images: [
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52230/Serviced-Office-%28Classic%29-Gujarat-Surat-Adajan-Rd-Nanpura-Untitled-design-3.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52230/Serviced-Office-%28Classic%29-Gujarat-Surat-Adajan-Rd-Nanpura-Untitled-design-5.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52230/Serviced-Office-%28Classic%29-Gujarat-Surat-Adajan-Rd-Nanpura-2022-01-27.webp'
+      '/images/surat/efaf60bb3e7372.webp',
+      '/images/surat/8aaf11ca3551ac.webp',
+      '/images/surat/a5990c989fa83c.webp'
     ]
   },
   {
@@ -444,11 +444,11 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=SharingDesk+Katargam+Surat',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/sharingdesk-katargam/95hyq3.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/sharingdesk-katargam/gyb75e.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/sharingdesk-katargam/p7mrnw.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/sharingdesk-katargam/pp4ene.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/sharingdesk-katargam/vh992v.jpg'
+      '/images/surat/1daaed28ecf771.webp',
+      '/images/surat/292aee116245c1.webp',
+      '/images/surat/f028df2b9337f2.webp',
+      '/images/surat/9f8a22af0330eb.webp',
+      '/images/surat/8b8f1e69fc9b65.webp'
     ]
   },
   {
@@ -465,10 +465,10 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Desk26+coworking+Palanpur+Surat',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/desk26-palanpur/3dfzra.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/desk26-palanpur/3e6jrz.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/desk26-palanpur/sedjb2.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/desk26-palanpur/w3gzt4.jpg'
+      '/images/surat/600490f1d75796.webp',
+      '/images/surat/5d14bc2bfa91fb.webp',
+      '/images/surat/246ae50deeb680.webp',
+      '/images/surat/655329f2369671.webp'
     ]
   },
   {
@@ -485,12 +485,12 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Hallstatt+Coworking+Amroli+Surat',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/hallstatt-sns-atria/9qtgx6.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/hallstatt-sns-atria/h5zfya.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/hallstatt-sns-atria/h6yf2a.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/hallstatt-sns-atria/nza522.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/hallstatt-sns-atria/u7nt4e.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/hallstatt-sns-atria/zy7adc.jpg'
+      '/images/surat/c4222fbf6b2138.webp',
+      '/images/surat/5ded1d229f3942.webp',
+      '/images/surat/dd46d9d2a81a83.webp',
+      '/images/surat/0ec342852bbb76.webp',
+      '/images/surat/5e473c3303c1bf.webp',
+      '/images/surat/d15e1baf37401f.webp'
     ]
   },
   {
@@ -507,14 +507,14 @@ export const suratCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=IA+Spaces+Surana+Supremus+Surat',
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/ia-spaces-by-india-accelerator-surana-supremus/776kry.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/ia-spaces-by-india-accelerator-surana-supremus/kdzgqv.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/ia-spaces-by-india-accelerator-surana-supremus/kwptrt.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/ia-spaces-by-india-accelerator-surana-supremus/mc9a74.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/ia-spaces-by-india-accelerator-surana-supremus/pttdjf.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/ia-spaces-by-india-accelerator-surana-supremus/re8tmk.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/ia-spaces-by-india-accelerator-surana-supremus/stsxag.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/ia-spaces-by-india-accelerator-surana-supremus/v32mgn.jpg'
+      '/images/surat/1c67ede79d870f.webp',
+      '/images/surat/fc6231cb5d1564.webp',
+      '/images/surat/cab079de3a0225.webp',
+      '/images/surat/014aed4e156041.webp',
+      '/images/surat/1e2759a83f050d.webp',
+      '/images/surat/12c9ceaeaa4e64.webp',
+      '/images/surat/c825cc05c7d953.webp',
+      '/images/surat/7af089d6375ed6.webp'
     ]
   }
 ];
@@ -547,7 +547,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -559,14 +559,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

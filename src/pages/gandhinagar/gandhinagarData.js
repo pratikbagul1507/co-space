@@ -25,10 +25,10 @@ export const gandhinagarSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/POD3824-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/POD3844-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/POD3849-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2022-09-17-min.jpg'
+      '/images/gandhinagar/d1dc054187d124.webp',
+      '/images/gandhinagar/bd1c746acbb868.webp',
+      '/images/gandhinagar/b42f87fc782634.webp',
+      '/images/gandhinagar/4d7a626b037a3c.webp'
     ]
   },
   {
@@ -48,10 +48,10 @@ export const gandhinagarSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2021-12-07-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/DSC_0910-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/DSC_0916-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/DSC_0918-min.jpg'
+      '/images/gandhinagar/0aad5ffe5322d0.webp',
+      '/images/gandhinagar/c427dd61380a98.webp',
+      '/images/gandhinagar/46f85519a231bc.webp',
+      '/images/gandhinagar/2e986b6590ab6b.webp'
     ]
   }
 ];
@@ -77,7 +77,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -89,14 +89,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

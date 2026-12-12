@@ -38,10 +38,10 @@ export const puneOfficeCards = [
     priceFormatted: '₹5,000 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/4a80ca81d529f233d965d48c442a59eae81aeb8e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/18d01923b21937c81ece74720c4bb548da9e6923.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f1424db42444f8b6a62f588f594c352e5d0ad72e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cb409206a0b378fd158916c34e85aea5f1dac7ee.webp'
+      '/images/pune/2e4490878a473c.webp',
+      '/images/pune/812525c840f5b1.webp',
+      '/images/pune/fa350baa592d42.webp',
+      '/images/pune/f68f71c04e6fdf.webp'
     ]
   },
   {
@@ -56,11 +56,11 @@ export const puneOfficeCards = [
     priceFormatted: '₹4,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/36b634a822eb32b1e9014a4b2872d139e50a05bf.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d364e998ed08b0dc4305c4e7499603e893b01358.webp',
-      'https://img.cofynd.com/images/latest_images_2024/99e7831a54909d51961ae7ad800e4ed8c9072bb2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/69f54df2d8a5a67da9e5995ca93014114a1a8e46.webp',
-      'https://img.cofynd.com/images/latest_images_2024/38d0d6b62bf72240353ba43218afa50393e65030.webp'
+      '/images/pune/1363c33d25b6a4.webp',
+      '/images/pune/4766fcf06f9ebb.webp',
+      '/images/pune/a77fd41c13d1d1.webp',
+      '/images/pune/152e28b418ce6c.webp',
+      '/images/pune/c0886483260f59.webp'
     ]
   },
   {
@@ -75,11 +75,11 @@ export const puneOfficeCards = [
     priceFormatted: '₹6,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/78405af99fbd9ef42ba49f9e4940abbdef53b275.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6ce17f83cc0313cb1fb5e24562ad844b85b72337.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8099fcc66ae30d03f0ada06d685052db2c57fae8.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b6760a4c0e264699a83513b1857d23c8bb786ccb.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6297eae70f6a33a9979f3763f030c34d35c46c1c.webp'
+      '/images/pune/04cca6db878d38.webp',
+      '/images/pune/e6e878b5f641ed.webp',
+      '/images/pune/c4c5b169eea3c8.webp',
+      '/images/pune/c04fd6ec724c52.webp',
+      '/images/pune/68397b5fdff6b7.webp'
     ]
   },
   {
@@ -94,11 +94,11 @@ export const puneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/a7d260dc22a9b5a408205687527cb1a2814cc783.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d64227e9a1882c9baf00c837dae646a58ff8d8cd.webp',
-      'https://img.cofynd.com/images/latest_images_2024/58e38018564757ef1e647239a79c576230d405bf.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d3adf265fe0edf92e91df3e7c03f82f5a302a427.webp',
-      'https://img.cofynd.com/images/latest_images_2024/3fadb97d9dada4a2b1a3366d16e59781a246da3c.webp'
+      '/images/pune/82671ffd862709.webp',
+      '/images/pune/386f99a0b896aa.webp',
+      '/images/pune/ba7e2a67ac1884.webp',
+      '/images/pune/d5690629d1723c.webp',
+      '/images/pune/30c3cd9dad6cff.webp'
     ]
   },
   {
@@ -113,11 +113,11 @@ export const puneOfficeCards = [
     priceFormatted: '₹8,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/06c59d83294874c862ede7bd1d94fc5ce580f343.webp',
-      'https://img.cofynd.com/images/latest_images_2024/30095b957807284ae0a1c8a173fc61dddd3e8b09.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f9020c0eb8bed6c91db98a41e17ce93c062bb3b7.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ae476d3d5c4582235be11375b91936cd4fd67a83.webp',
-      'https://img.cofynd.com/images/latest_images_2024/90979d532fefd7c0961acee1ae483ee558bb2cf7.webp'
+      '/images/pune/db779cfdf8dba4.webp',
+      '/images/pune/9f9740e5dfe2c6.webp',
+      '/images/pune/25e23bc02f72b8.webp',
+      '/images/pune/e1fa1fa84235f3.webp',
+      '/images/pune/66046d5898c483.webp'
     ]
   },
   {
@@ -132,11 +132,11 @@ export const puneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/de45e81c7af7c7382a52a27d9df0ff440a38b8b3.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5017b03422bb879b6b1eabeb14305259c4a9b4fe.webp',
-      'https://img.cofynd.com/images/latest_images_2024/1952b47f70dfb09a734f9be3b4df383f5457e5af.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8f6f26c54ebe3f202228b1e3a6ff24a7fb30d9c2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4daefaf5892734f302c6ea775be2e7f557c3eb3e.webp'
+      '/images/pune/99cb0a875da95b.webp',
+      '/images/pune/c07ce75446508a.webp',
+      '/images/pune/9618a9f405de84.webp',
+      '/images/pune/265f3e82249d48.webp',
+      '/images/pune/5ee2c68c4740b3.webp'
     ]
   },
   {
@@ -151,11 +151,11 @@ export const puneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/df3760d2440e4a576e8ef511ea670410b580d52b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/852410bf19a78735900b092fe6e803baf92482cc.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cd0618a718f4279b30b806ea42d0f0538386f193.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ae089b7ca608b713e7164ab8b9aae9a56f314d93.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ab2b84cb2767391d329a1f317c9abe66948a9172.webp'
+      '/images/pune/2d9ea2f008e857.webp',
+      '/images/pune/a7733a32640689.webp',
+      '/images/pune/e25b572366b560.webp',
+      '/images/pune/a53773c44c3eef.webp',
+      '/images/pune/68645bbdaf10cf.webp'
     ]
   },
   {
@@ -170,11 +170,11 @@ export const puneOfficeCards = [
     priceFormatted: '₹9,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/7f4fb7b109fd1cadff5ca6bdd6c0c46bdda64b2b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d429e811eea41195eddb301fe5587c96c0be3c67.webp',
-      'https://img.cofynd.com/images/latest_images_2024/39b1e738ffde92cb1c710c59de29c8e646e20127.webp',
-      'https://img.cofynd.com/images/latest_images_2024/eb9dfa7f84cac31d7f2b065da8428152dcd79c37.webp',
-      'https://img.cofynd.com/images/latest_images_2024/1fd7fe2d5ba650bc37b59285a27a2a27b355bbda.webp'
+      '/images/pune/1b2666f6cc9985.webp',
+      '/images/pune/408026fdabb7f4.webp',
+      '/images/pune/0f05c8b6a470b5.webp',
+      '/images/pune/baf771fd0e6aaf.webp',
+      '/images/pune/0be0909cf44d84.webp'
     ]
   }
 ];
@@ -192,11 +192,11 @@ export const morePuneOfficeCards = [
     priceFormatted: '₹15,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/70c576585e2c824605936ad8e7673e9c39184ba2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/48f0d77e79a17aeed1cf6cebcdfea9e2e0164a12.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8d55814bd293910552a3f620f21cabb39e5735c4.webp',
-      'https://img.cofynd.com/images/latest_images_2024/25544f614e445f6de20e55eb28644e33a04f7ee4.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2a8a4caef5e0eff769885d4a2cca70c9b45815a2.webp'
+      '/images/pune/65941c333e7160.webp',
+      '/images/pune/a4a7d65adaea7b.webp',
+      '/images/pune/c6f05e4548c5e1.webp',
+      '/images/pune/c19a0d6d54fd2e.webp',
+      '/images/pune/6613f87b6b7cf9.webp'
     ]
   },
   {
@@ -211,11 +211,11 @@ export const morePuneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/257e7838d5ecd76899b5aa07882c06d8be9a1aea.webp',
-      'https://img.cofynd.com/images/latest_images_2024/badddc2ec7c34c920dfa563e34dc9b9b7b95dabe.webp',
-      'https://img.cofynd.com/images/latest_images_2024/95fab10176feeb8c1582592e681b165f45d2078f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/eed15866008aac7b019ca665de5e1288d134a2aa.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e79274eb294face92d52517d40c60bf2ce6aebde.webp'
+      '/images/pune/7d1680bd628a9a.webp',
+      '/images/pune/d18051a8398dd3.webp',
+      '/images/pune/6877ad46358b78.webp',
+      '/images/pune/8a5ba8e20c3e45.webp',
+      '/images/pune/8c04bba185d3e4.webp'
     ]
   },
   {
@@ -230,11 +230,11 @@ export const morePuneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/62b28553fde2a39b015af363ca0d27bf49983053.webp',
-      'https://img.cofynd.com/images/latest_images_2024/78870d1e1c478b3b413cd5306abaec97999bd816.webp',
-      'https://img.cofynd.com/images/latest_images_2024/236827a029f49356c51def78bed14927b49670cc.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ff8aae1c6a11272f670b0b8ee3e6e9942f2c279c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7efef4772e4ef54cf5555525647090a7b525cab9.webp'
+      '/images/pune/de1b2d5af5b5bd.webp',
+      '/images/pune/237f1736e66b92.webp',
+      '/images/pune/a226da4360a4b8.webp',
+      '/images/pune/393770b972103a.webp',
+      '/images/pune/8c46c528b8438a.webp'
     ]
   },
   {
@@ -249,11 +249,11 @@ export const morePuneOfficeCards = [
     priceFormatted: '₹9,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/cd9f04f471f5ea005020617e30a9f4032da22c21.jpg',
-      'https://img.cofynd.com/images/original/cc028d5433b846b6f993f6347065dec9c2cce57b.jpg',
-      'https://img.cofynd.com/images/original/bfff48aef50ccab635f23f52fe972d5e8f016d1c.jpg',
-      'https://img.cofynd.com/images/original/889ee3386c6466869f834312dd34e06f91bdd896.jpg',
-      'https://img.cofynd.com/images/original/69569c8afd62b618624977f0eee1b0ae5dc407d1.jpg'
+      '/images/pune/51a55e54aa3bd3.webp',
+      '/images/pune/f3765bb8d51113.webp',
+      '/images/pune/9136472ae38ffb.webp',
+      '/images/pune/52e6e01ce1e1f5.webp',
+      '/images/pune/69d857cd2e0092.webp'
     ]
   },
   {
@@ -268,11 +268,11 @@ export const morePuneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/d242439f15634648a3cd72b5728bbbbbd59affcc.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7a5ad91589f91323e69786b3bb04dad71a0399f3.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cfdb6702ae302a18df2630088e39a59ec77d5cbd.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6a6172b992ab54ba17aee6548e56d9b31ccda6b0.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e1db668c8c4a3ca5970b4244934c6c3bdb6d2cf5.webp'
+      '/images/pune/f98237b145fc3d.webp',
+      '/images/pune/f0724362552d59.webp',
+      '/images/pune/132d8e057e8b95.webp',
+      '/images/pune/0fd9e85b3a6d13.webp',
+      '/images/pune/8da4d1ff3d380b.webp'
     ]
   },
   {
@@ -287,11 +287,11 @@ export const morePuneOfficeCards = [
     priceFormatted: '₹7,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/bd032c1a6dda500c0e1734e4e2d714bc5752de97.webp',
-      'https://img.cofynd.com/images/latest_images_2024/333efe0ea8ee872444970549a907d5b5672a554d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/556fdf1274ffd47ffe0cf369073e9803f314c648.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a78d38fbe0ad0cf0cf4fad4f4ba8915ba37bc610.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cadcabb6fdef9874e7ea7563a218a5c9179a0468.webp'
+      '/images/pune/e1a7f32984ce83.webp',
+      '/images/pune/17011658de9b9c.webp',
+      '/images/pune/770341f3bd9be3.webp',
+      '/images/pune/83b7b44b3fbd96.webp',
+      '/images/pune/cfeecbc728125e.webp'
     ]
   },
   {
@@ -306,11 +306,11 @@ export const morePuneOfficeCards = [
     priceFormatted: '₹9,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/7258eaa0c58d5ce56e019fc1a8bd55794a98bc5b.jpg',
-      'https://img.cofynd.com/images/original/b8b66cdb907fa9ab1469d1b6f6ee28b15bfd42a4.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/f85e441730783ed847486784d7b110a378e3f824.webp',
-      'https://img.cofynd.com/images/latest_images_2024/956b4f48c69755a7303803dad89b233595fb7ec5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/9be805c73253837d17f48a683d66069a70ed9b93.webp'
+      '/images/pune/7744e0c06338ee.webp',
+      '/images/pune/af79591d1347aa.webp',
+      '/images/pune/eb9f274ff834ac.webp',
+      '/images/pune/93866d260ce16e.webp',
+      '/images/pune/deb0b4f618355e.webp'
     ]
   },
   {
@@ -325,11 +325,11 @@ export const morePuneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/78bc4d88354587a176c6a31ab2ddba293b901b19.jpg',
-      'https://img.cofynd.com/images/original/c5a7db9b91dd6bf706976e9b22da4f55f4a0b025.jpg',
-      'https://img.cofynd.com/images/original/942c600ef2c626e1c17aac5b752bfc450ac4c9c8.jpg',
-      'https://img.cofynd.com/images/original/9b7f24cde4937a98aba76099466eb718d004a15f.jpg',
-      'https://img.cofynd.com/images/original/a1f0861ff263201bb7514438a97b4b2a997355ae.jpg'
+      '/images/pune/5ac5ff067f619c.webp',
+      '/images/pune/c29745427bea79.webp',
+      '/images/pune/6f9935071fd7b6.webp',
+      '/images/pune/cab106b2a64072.webp',
+      '/images/pune/b1651277b1fa01.webp'
     ]
   }
 ];
@@ -340,7 +340,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const finalPuneOfficeCards = [
@@ -356,11 +356,11 @@ export const finalPuneOfficeCards = [
     priceFormatted: '₹7,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/f9281528475c492bf1ed563de855b052d4bd7209.webp',
-      'https://img.cofynd.com/images/original/66e97384b3e8fff86453c74021b59ee823bed78a.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/31fd493b5fab163f9a2d8bddeedf1a1e17a1d885.webp',
-      'https://img.cofynd.com/images/latest_images_2024/448660eb3e7510de6808dfa2128570e3bc29b381.webp',
-      'https://img.cofynd.com/images/latest_images_2024/bbfe22c34e2dfa71e940a05190c8e8ded20db2e6.webp'
+      '/images/pune/2c56b3b782ceff.webp',
+      '/images/pune/819cbce7b3c6fb.webp',
+      '/images/pune/1c65d8d4a086b2.webp',
+      '/images/pune/e95cde28b3447d.webp',
+      '/images/pune/9eb885b2a0ffd7.webp'
     ]
   },
   {
@@ -375,11 +375,11 @@ export const finalPuneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/7a47e648e2f8507f22b0bbe17ffba95c038ccc25.jpg',
-      'https://img.cofynd.com/images/original/1cbff71d3df1dc948c372fb25b209191a08e5b86.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/9988de7ec9e649e7e9ccc0ecd20186d8dc62afd0.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7cac68ecacd3f6a32407f74844adc4d5b797d1a1.webp',
-      'https://img.cofynd.com/images/original/4484d5dc0e0cc0ab0f9ba4d507d679e2ac72830a.jpg'
+      '/images/pune/2e649981d63b56.webp',
+      '/images/pune/a109116210aa37.webp',
+      '/images/pune/5bf9151d170d8c.webp',
+      '/images/pune/e78f80d23a3400.webp',
+      '/images/pune/3386220df86608.webp'
     ]
   },
   {
@@ -394,11 +394,11 @@ export const finalPuneOfficeCards = [
     priceFormatted: '₹7,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/f3301766c8ef599ab9fccf4e79d8ffb05607f8cb.jpg',
-      'https://img.cofynd.com/images/original/bf82d800a2cc9ddc0818624e1675bb69056ff64e.jpg',
-      'https://img.cofynd.com/images/original/f809998409e326eec1589237d62fec35a0f5bff5.jpg',
-      'https://img.cofynd.com/images/original/f2c386881e1c1ffb15fec004a116835ec12d7e03.jpg',
-      'https://img.cofynd.com/images/original/67db7677286bc5d9920525e826712bc117d9fd36.jpg'
+      '/images/pune/4e98b881829cb4.webp',
+      '/images/pune/9f79c6c7142391.webp',
+      '/images/pune/3934760e1a5a27.webp',
+      '/images/pune/9f21fd6dd06926.webp',
+      '/images/pune/afbec7ee6c54fb.webp'
     ]
   },
   {
@@ -413,11 +413,11 @@ export const finalPuneOfficeCards = [
     priceFormatted: '₹8,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/65f1543b7fb401b76756dfbe5269035c952a8dc0.jpg',
-      'https://img.cofynd.com/images/original/3776ddb85db9ac28c248b10c2e2237310889a9b0.jpg',
-      'https://img.cofynd.com/images/original/f65a5b41aa00174147fd42068bfb500eca17bba7.jpg',
-      'https://img.cofynd.com/images/original/f3bce1f518470efc471ddf30b4e8342c03601b4b.jpg',
-      'https://img.cofynd.com/images/original/0a48c90eb5599f802649137a5dad227be87a27ca.jpg'
+      '/images/pune/4b7751c4646cf5.webp',
+      '/images/pune/d95ea43ea6c60f.webp',
+      '/images/pune/da368c09f0662a.webp',
+      '/images/pune/5db993743b82d7.webp',
+      '/images/pune/8f114bdd503ca2.webp'
     ]
   },
   {
@@ -432,11 +432,11 @@ export const finalPuneOfficeCards = [
     priceFormatted: '₹9,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/305b6bd07971b47555e2b79b65cae51810a9bf43.webp',
-      'https://img.cofynd.com/images/latest_images_2024/981f5da85f450667c290067fdb7cc47658012289.webp',
-      'https://img.cofynd.com/images/latest_images_2024/108e44d3d4995d298f0079d63cb29506636e32cd.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5a0c5088f1a3fcd2e21f0b4f8e474bb596ed415b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/643d8a9679b0672534f839ba039c9bf127eb0296.webp'
+      '/images/pune/a6b29e812031c2.webp',
+      '/images/pune/4c680c32fc7cee.webp',
+      '/images/pune/b26d2450ca3dd3.webp',
+      '/images/pune/91e1ba0bcf45bb.webp',
+      '/images/pune/5e827ce2a0a99b.webp'
     ]
   },
   {
@@ -451,11 +451,11 @@ export const finalPuneOfficeCards = [
     priceFormatted: '₹8,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/dd4bdde3ebc28ab3f5905b5b13070c336e9c1dd8.jpg',
-      'https://img.cofynd.com/images/original/4190c14d6af9851f7f075e8c1b0471b19944fdbf.jpg',
-      'https://img.cofynd.com/images/original/5dea17870f98868bd17efb71775486f400b0c615.jpg',
-      'https://img.cofynd.com/images/original/76201988713064871eb760f94795215843ea33d9.jpg',
-      'https://img.cofynd.com/images/original/a3a34bbdddeba830b2202bbc3dec4de594c6e68f.jpg'
+      '/images/pune/b0c32ce2c1f66e.webp',
+      '/images/pune/3b7a7cabf8d917.webp',
+      '/images/pune/625b6654d1f3ab.webp',
+      '/images/pune/6ac19e1473f397.webp',
+      '/images/pune/99bceaac7a8dc9.webp'
     ]
   },
   {
@@ -470,10 +470,10 @@ export const finalPuneOfficeCards = [
     priceFormatted: '₹7,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/20da51b29df772b7e8f6739076112d855b0894f7.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5ab639e6b372917886889378c99795b4e4b7d357.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a56c458480e9e7948160cb4b5a75cc749972128f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/17a121e8dc76faa48ed1587bd39c83bae85918d2.webp'
+      '/images/pune/cb772d549eea7f.webp',
+      '/images/pune/7f2fe97c49435c.webp',
+      '/images/pune/c355d7156ef82e.webp',
+      '/images/pune/f6dcf6215d8186.webp'
     ]
   },
   {
@@ -488,11 +488,11 @@ export const finalPuneOfficeCards = [
     priceFormatted: '₹7,500 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/d558ecaab78df13a1cbd058f1d63fff078c1e0c4.jpg',
-      'https://img.cofynd.com/images/original/115e0f16773a44862496a139117d820d2f21cc4b.jpg',
-      'https://img.cofynd.com/images/original/a16076bde799ff70cfb9ed44994bdb31626f1850.jpg',
-      'https://img.cofynd.com/images/original/2d4abb4e94c65c4e157d5aa6bb6daa90026ea21c.jpg',
-      'https://img.cofynd.com/images/original/f3d377dd0ca6e06dbaaa305f055f543ac8e15bf5.jpg'
+      '/images/pune/614d35cc9c6e0c.webp',
+      '/images/pune/621d33311172b4.webp',
+      '/images/pune/44d233cd290dcb.webp',
+      '/images/pune/a25959f21c195e.webp',
+      '/images/pune/333e98ca360e25.webp'
     ]
   }
 ];
@@ -510,11 +510,11 @@ export const featuredPuneOfficeCards = [
     priceFormatted: '₹8,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/5d6bdce911d2d6d29a01d2a56ae7551421f5fb25.webp',
-      'https://img.cofynd.com/images/latest_images_2024/424d2d95b9d69f017cfd31a532f01b6b67b376ee.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7a3d410415516b1f5c82f9347b1bd0b56304e59e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/dffa9636309a5bd2d9414d44759c37d0a286e88e.webp',
-      'https://img.cofynd.com/images/original/dedd21b7ac35de0f9975a8f9039b13b3f34b4668.jpg'
+      '/images/pune/d0f050049677af.webp',
+      '/images/pune/e7ae6552110399.webp',
+      '/images/pune/fc740d69b795a5.webp',
+      '/images/pune/905a6e2f2fa915.webp',
+      '/images/pune/222170091ccdb3.webp'
     ]
   },
   {
@@ -529,11 +529,11 @@ export const featuredPuneOfficeCards = [
     priceFormatted: '₹6,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/0b7358b353d6a791efd3be1458c65b9c123bc641.jpg',
-      'https://img.cofynd.com/images/original/01fc341f79200ba49965dd140205cca5798c1aea.jpg',
-      'https://img.cofynd.com/images/original/ae0ec2ce28d53b932e1675a714f223a5618ce066.jpg',
-      'https://img.cofynd.com/images/original/f3726d882d9ec8e0bb3b4ea968ad922015e9d4dc.jpg',
-      'https://img.cofynd.com/images/original/8aedd18ca1ff6255b53489882f554edc5130222f.jpg'
+      '/images/pune/829a2afe81fb03.webp',
+      '/images/pune/3b33d99c441658.webp',
+      '/images/pune/61fe94f4bb49f4.webp',
+      '/images/pune/44a5b977a84278.webp',
+      '/images/pune/8ca7d401f8deb9.webp'
     ]
   },
   {
@@ -548,11 +548,11 @@ export const featuredPuneOfficeCards = [
     priceFormatted: '₹5,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/3a09b79b0dcbb5f7958d9470187c8a27ffdf17ad.jpg',
-      'https://img.cofynd.com/images/original/3b31cf2e8881b77e0d2ef66283cb0775fa123281.jpg',
-      'https://img.cofynd.com/images/original/fbf926341143fd97b0df29962e5a54a47dbcf8f8.jpg',
-      'https://img.cofynd.com/images/original/15db7af84400b986b0cd043befb3d6c79295f50c.jpg',
-      'https://img.cofynd.com/images/original/0bb076ef96db49479c8e9b67897f50922e88c90e.jpg'
+      '/images/pune/ce3c858f0bc56e.webp',
+      '/images/pune/9bde7af25a985f.webp',
+      '/images/pune/55cca80a565e17.webp',
+      '/images/pune/5a0447d35a26fc.webp',
+      '/images/pune/c562528e915511.webp'
     ]
   },
   {
@@ -567,10 +567,10 @@ export const featuredPuneOfficeCards = [
     priceFormatted: '₹6,500 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/5176199e84c881a6da33330f0648e84ee0c8263b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ba1da479c668bcde77de2e6da807cc5bfc0c6fdf.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d05ac68e752d48d18a9548d8cb836b81fd95c18a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/42e061a664661b8837b419f2e31407d72d806e20.webp'
+      '/images/pune/edd2ddb15600bd.webp',
+      '/images/pune/8d1dcfef72305a.webp',
+      '/images/pune/45b2a839e4ae51.webp',
+      '/images/pune/acf80a4f08ee87.webp'
     ]
   },
   {
@@ -585,11 +585,11 @@ export const featuredPuneOfficeCards = [
     priceFormatted: '₹5,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/5f7324a00fd749c9b0ad758d47edfd5d580def38.jpg',
-      'https://img.cofynd.com/images/original/adb1c372b80aa8d599d393a466d06e2c45f907c4.jpg',
-      'https://img.cofynd.com/images/original/86890c758fbfc951a1e54e0fe403f14ec6c9e0f4.jpg',
-      'https://img.cofynd.com/images/original/7f5741db7a68d8fdea858bda92cba9cd37b89814.jpg',
-      'https://img.cofynd.com/images/original/83fdd16c008a520c82723ad290e25631b81c686f.jpg'
+      '/images/pune/c071418fe3e015.webp',
+      '/images/pune/0e2f95ff39380b.webp',
+      '/images/pune/fce35e1ed47c95.webp',
+      '/images/pune/0d24ee3be80167.webp',
+      '/images/pune/78da760568da97.webp'
     ]
   },
   {
@@ -604,11 +604,11 @@ export const featuredPuneOfficeCards = [
     priceFormatted: '₹5,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/14dc3097883d00ded75870b6f23b60d047248ea3.jpg',
-      'https://img.cofynd.com/images/original/7d991afab856ff7600aec026003965109021e1b8.jpg',
-      'https://img.cofynd.com/images/original/640b02753a521ca316019b6fb8bf473565b0edd0.jpg',
-      'https://img.cofynd.com/images/original/67761bee47530b701654a4abe1c58a451a279c4c.jpg',
-      'https://img.cofynd.com/images/original/856d9d73fc023c1c3eeab089f859b4ff0e56bc1e.jpg'
+      '/images/pune/a52046f0aa8b48.webp',
+      '/images/pune/6bc3b1b1a1035c.webp',
+      '/images/pune/95930b0fd44bbe.webp',
+      '/images/pune/8d3016093269ec.webp',
+      '/images/pune/06c4ce93365057.webp'
     ]
   },
   {
@@ -623,11 +623,11 @@ export const featuredPuneOfficeCards = [
     priceFormatted: '₹9,200 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/1387d618963b6741df60c64483297d764204863d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b976eea70a1337cf50658510554f881856d8aa63.webp',
-      'https://img.cofynd.com/images/latest_images_2024/54cb1bf58553dedf6708c2e5e0f917b5d00b1c17.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2e17cf37176194d28f07db5eae5d0c71cb1db5de.webp',
-      'https://img.cofynd.com/images/latest_images_2024/9c30a88110350adef969d872838b15c625b2dc90.webp'
+      '/images/pune/85194b54f94d11.webp',
+      '/images/pune/57a03f7ac54c31.webp',
+      '/images/pune/a6a27e182a0e0f.webp',
+      '/images/pune/72128d04313e8e.webp',
+      '/images/pune/c611c6a80553a8.webp'
     ]
   },
   {
@@ -642,11 +642,11 @@ export const featuredPuneOfficeCards = [
     priceFormatted: '₹22,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/94520e6c657a26032275bae6ec5ecb28c2ec3645.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8fb511efff6c4ac3e675feb33da2fed7bab8fea8.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b3b4f02542246091ec686e628f183388997ace01.webp',
-      'https://img.cofynd.com/images/latest_images_2024/800f8563e454a64cd599567bfa7718b836dd7765.webp',
-      'https://img.cofynd.com/images/latest_images_2024/be8dd586067e9fad71f14f885311a3df59edcdd3.webp'
+      '/images/pune/213b91a1772af4.webp',
+      '/images/pune/7b8ccd801477b8.webp',
+      '/images/pune/78411e1b6463db.webp',
+      '/images/pune/6340387406f469.webp',
+      '/images/pune/d7c819ff04a4fd.webp'
     ]
   }
 ];
@@ -666,14 +666,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 export const paginationData = {
@@ -704,11 +704,11 @@ export const pageTwoPuneOfficeCards = [
     ctaText: 'Get Quote',
     // Authentic interior and exterior workspace images from internet
     images: [
-      'https://img.cofynd.com/images/original/2851d6fa3bd6909bca06fc26da49b5cf1cede2ad.jpg',
-      'https://img.cofynd.com/images/original/834fc89f0327b7d9559b17cea07807f9af45fe0e.jpg',
-      'https://img.cofynd.com/images/original/a4eadf8723bbf934307a585ce3a10b87ba80d475.jpg',
-      'https://img.cofynd.com/images/original/cba23fbff5fb9fc8ddd441d8a25f68e8efa1c76b.jpg',
-      'https://img.cofynd.com/images/original/63e2171239c540d2745f634c1f73a3198526040a.jpg'
+      '/images/pune/154111115dc178.webp',
+      '/images/pune/aab5de10b69266.webp',
+      '/images/pune/410ed11b919ca0.webp',
+      '/images/pune/e680846d346e66.webp',
+      '/images/pune/48935891aaeddb.webp'
     ]
   },
   // 2. Collab Workspaces - Kharadi, Pune
@@ -724,11 +724,11 @@ export const pageTwoPuneOfficeCards = [
     priceFormatted: '₹7,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/35a452410dbdb38b098f51e1feab1ac37610660e.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/590357500eab598657f087eef4dec54b672eb91a.webp',
-      'https://img.cofynd.com/images/original/1b34ea2a5d01a9c268cb660dcf83e0b392cf4f3e.jpg',
-      'https://img.cofynd.com/images/original/a1c0106b57c1301b84810b39d1a67aa99c205ec5.jpg',
-      'https://img.cofynd.com/images/original/a3086bd7c780ef6a8e8bf884e4305aebfd493bef.jpg'
+      '/images/pune/e6dd8c95cfdfbd.webp',
+      '/images/pune/dfb0cd334c0a7b.webp',
+      '/images/pune/37615af199ce20.webp',
+      '/images/pune/476612fdce97c9.webp',
+      '/images/pune/12c8ff913d6e49.webp'
     ]
   },
   // 3. Starthub - Koregaon Park, Pune
@@ -744,11 +744,11 @@ export const pageTwoPuneOfficeCards = [
     priceFormatted: '₹7,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/15e7d560c947c6bc900d3fb1003bfe9c77e398d2.jpg',
-      'https://img.cofynd.com/images/original/26959197d965a409b93036e1f4aab351a977fa27.jpg',
-      'https://img.cofynd.com/images/original/3a10fd7f1bedb1d5ecd272f0bf0d16aa347576e7.jpg',
-      'https://img.cofynd.com/images/original/e1e23064d108590bcb3319e45573bc49a2ceb395.jpg',
-      'https://img.cofynd.com/images/original/c1ca5ce9ec9caf7c6c1d9af4e976032b9e3021e1.jpg'
+      '/images/pune/8542b6b5b2ddfa.webp',
+      '/images/pune/bb6f11deb68dc2.webp',
+      '/images/pune/39d116bea43a23.webp',
+      '/images/pune/69fabc432680f1.webp',
+      '/images/pune/0ee2e104195697.webp'
     ]
   },
   // 4. Ideas to Impacts Hub Wakad - Wakad, Pune
@@ -764,10 +764,10 @@ export const pageTwoPuneOfficeCards = [
     priceFormatted: '₹8,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/d26ee13c1e786dfe45bc1dae11d76ba82477721e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/15c32e8ebd07fcd00a84e8012d05ec57383de042.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fe808308012ed34e26268efec85259f3b62b092f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0d0fbf69f720692aaf10184ff0b947bc8caec729.webp'
+      '/images/pune/d3721f5c5543ca.webp',
+      '/images/pune/ffbdd97bd6a1cd.webp',
+      '/images/pune/8585ab2672d9a8.webp',
+      '/images/pune/fb62343856d411.webp'
     ]
   },
   // 5. Ideas to Impacts Hub Viman Nagar - Viman Nagar, Pune
@@ -783,10 +783,10 @@ export const pageTwoPuneOfficeCards = [
     priceFormatted: '₹8,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/2c211a7acced772fe46d723e771d68c2d3cea6fd.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7428c8d0f119ddab9ff4ab9eb8e0c74de5e6021a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/9dc5d741c498203f7560e04bd0ed278b38544631.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a2d5a44ab6b933bc773cb84ac006aa252f914a5b.webp'
+      '/images/pune/3b0b3f2a549ebf.webp',
+      '/images/pune/8137837264461c.webp',
+      '/images/pune/e2bb065de2f406.webp',
+      '/images/pune/e61f9556217184.webp'
     ]
   },
   // 6. TRIOS Lalwani House - Viman Nagar, Pune
@@ -802,11 +802,11 @@ export const pageTwoPuneOfficeCards = [
     priceFormatted: '₹8,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/35ba5f2e7fb3ecea59578755dfb90e57bfa9f84e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f2d5634d7c765d4d1cb6a234a0425d0a8eac3121.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b2509f917049d71b201f04f0aeb01f13356df2d2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b886d41fdbad671c310e7b7fc4c6d69f48c018c0.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5e21f76c961fce9729833e73394892bd65e97464.webp'
+      '/images/pune/952df31c4667b6.webp',
+      '/images/pune/6ea40716795b4e.webp',
+      '/images/pune/076fd68d2db843.webp',
+      '/images/pune/928fb04f3aa26d.webp',
+      '/images/pune/1fcf55f124501a.webp'
     ]
   },
   // 7. FMTOS - Pimpri-Chinchwad, Pune
@@ -822,11 +822,11 @@ export const pageTwoPuneOfficeCards = [
     priceFormatted: '₹8,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/50ffa88db04bd7bb35b184d61839be6b54b2d459.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c2e746539de0b5efcf0599f153b8680c8ad5ffe3.webp',
-      'https://img.cofynd.com/images/latest_images_2024/04985d4ed401b1ecfd9f4b2f3ccd7e310afe7def.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fb62c69f8d4ec70ea2c01cf3cd04997db605bb2d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/851974e26cd07c777d2290f7bd4ca3647868d0c4.webp'
+      '/images/pune/a785c393acf3d1.webp',
+      '/images/pune/b72f946b34e004.webp',
+      '/images/pune/b26bbcd4351033.webp',
+      '/images/pune/7f0eeb1bbe1e9a.webp',
+      '/images/pune/93259e6db3b6ae.webp'
     ]
   },
   // 8. Bootstart Coworking – Arcadian Koregaon Park - Koregaon Park, Pune
@@ -842,11 +842,11 @@ export const pageTwoPuneOfficeCards = [
     priceFormatted: '₹7,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/2f0f1c4e9925f904ea67539c7445b6ea00b901a5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5db3a9a333c060b19ecd3b2ceba811bb7a55c00f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/211b8b898ab041af8f2f5ae2318db7b6a7470949.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e991a43662fa571c2a1977c0975ad0c97461e5a6.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2d9e7739decb78af7960b6956ed5b8e94cbd1e82.webp'
+      '/images/pune/00b890f7407993.webp',
+      '/images/pune/ada585187e53d4.webp',
+      '/images/pune/36e102022b6889.webp',
+      '/images/pune/ad758377f74c7f.webp',
+      '/images/pune/56c6056671ec40.webp'
     ]
   }
 ];
@@ -873,7 +873,7 @@ export const pageTwoMorePuneOfficeCards = [
     priceFormatted: '₹6,500 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/ee864fd84b6a8c54cad355429958fec57cddde5c.jpg'
+      '/images/pune/78ba7e8f53782c.webp'
     ]
   },
   // 2. Quick Office - Hinjewadi-Wakad Road, Pune
@@ -889,7 +889,7 @@ export const pageTwoMorePuneOfficeCards = [
     priceFormatted: '₹6,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/d9c9de21fde512d1abf3c2de44a3ca2c56d75712.jpg'
+      '/images/pune/af62e89f000a54.webp'
     ]
   },
   // 3. Bootstart Coworking – Clover Hills Plaza - NIBM, Pune
@@ -905,7 +905,7 @@ export const pageTwoMorePuneOfficeCards = [
     priceFormatted: '₹7,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/bb629c8a53d66f187aeb5bf553ad5e279af05a5c.webp'
+      '/images/pune/d98e0c4658d93f.webp'
     ]
   },
   // 4. Bootstart Coworking – VCC Vantage Baner - Baner, Pune
@@ -921,7 +921,7 @@ export const pageTwoMorePuneOfficeCards = [
     priceFormatted: '₹8,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/1622dedd6662b77bb61099f9979f10dea0b8818d.webp'
+      '/images/pune/4cc0037455a8a5.webp'
     ]
   },
   // 5. The Living Desk - Pimple Saudagar, Pune
@@ -937,7 +937,7 @@ export const pageTwoMorePuneOfficeCards = [
     priceFormatted: '₹4,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/4f906129fc19084e952849d33f5bbd29d844f076.webp'
+      '/images/pune/a6ccbd1f8c8c55.webp'
     ]
   },
   // 6. CreateX - Ashok Nagar, Kharadi, Pune
@@ -953,7 +953,7 @@ export const pageTwoMorePuneOfficeCards = [
     priceFormatted: '₹6,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/ba093deda85778f9f720eac4409625ef1cba8f9f.jpg'
+      '/images/pune/8361104c8783cc.webp'
     ]
   },
   // 7. Kontor Space - Fatima Nagar, Wanowrie, Pune
@@ -969,7 +969,7 @@ export const pageTwoMorePuneOfficeCards = [
     priceFormatted: '₹5,500 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/84defb26448d63bd51f9935a13db918b8c83b5d0.webp'
+      '/images/pune/0e3e96be24fbcf.webp'
     ]
   },
   // 8. Cowerkz - Baner, Pune
@@ -985,7 +985,7 @@ export const pageTwoMorePuneOfficeCards = [
     priceFormatted: '₹6,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/51ee565b91eea36c875c7ddf996652b81ba22d8b.webp'
+      '/images/pune/9bb821d832555d.webp'
     ]
   }
 ];
@@ -1012,7 +1012,7 @@ export const pageTwoFinalPuneOfficeCards = [
     priceFormatted: '₹7,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/75c99a42549db958c07069acd879e75aa5f112ed.webp'
+      '/images/pune/9e4c1af2dfe45b.webp'
     ]
   },
   // 2. Sprint Epicentre - Shivaji Nagar, Pune
@@ -1028,7 +1028,7 @@ export const pageTwoFinalPuneOfficeCards = [
     priceFormatted: '₹8,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/161abf6511e6b987f78cb460b8dc78f9a47cff41.webp'
+      '/images/pune/64b658a09e225f.webp'
     ]
   },
   // 3. Sprint Antaaya - Balewadi, Pune
@@ -1044,7 +1044,7 @@ export const pageTwoFinalPuneOfficeCards = [
     priceFormatted: '₹7,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/01669a959ca243a0ace85d5cb3d35ad7a0fa0069.webp'
+      '/images/pune/b2c79c09b9f34f.webp'
     ]
   },
   // 4. Divine Coworking Cosmos - Cosmos gardens, Pune
@@ -1060,7 +1060,7 @@ export const pageTwoFinalPuneOfficeCards = [
     priceFormatted: '₹6,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/874e8a3fc6fa04771cc22b68f8c70a64552ee734.jpg'
+      '/images/pune/57e18a276424bd.webp'
     ]
   },
   // 5. ccw pune coworking space - Balewadi, Pune
@@ -1076,7 +1076,7 @@ export const pageTwoFinalPuneOfficeCards = [
     priceFormatted: '₹1,000 / hour',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/0849fb3bf5b76c8c877c9f8eaa670dbe58b24c4c.webp'
+      '/images/pune/5646c3400b7a8b.webp'
     ]
   },
   // 6. Excella Coworking Space - DS Ikon - Baner, Pune
@@ -1092,11 +1092,11 @@ export const pageTwoFinalPuneOfficeCards = [
     priceFormatted: '₹8,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/65f1543b7fb401b76756dfbe5269035c952a8dc0.jpg',
-      'https://img.cofynd.com/images/original/3776ddb85db9ac28c248b10c2e2237310889a9b0.jpg',
-      'https://img.cofynd.com/images/original/f65a5b41aa00174147fd42068bfb500eca17bba7.jpg',
-      'https://img.cofynd.com/images/original/f3bce1f518470efc471ddf30b4e8342c03601b4b.jpg',
-      'https://img.cofynd.com/images/original/0a48c90eb5599f802649137a5dad227be87a27ca.jpg'
+      '/images/pune/4b7751c4646cf5.webp',
+      '/images/pune/d95ea43ea6c60f.webp',
+      '/images/pune/da368c09f0662a.webp',
+      '/images/pune/5db993743b82d7.webp',
+      '/images/pune/8f114bdd503ca2.webp'
     ]
   },
   // 7. ByzBay - Pimpri Chinchwad, Pune
@@ -1112,7 +1112,7 @@ export const pageTwoFinalPuneOfficeCards = [
     priceFormatted: '₹5,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/d61bec0eb50cc1da6c442d4c97de383c393b46cc.webp'
+      '/images/pune/b99d312171fabc.webp'
     ]
   },
   // 8. ScaleUp CoWork - BMCC Road, Pune
@@ -1128,11 +1128,11 @@ export const pageTwoFinalPuneOfficeCards = [
     priceFormatted: '₹7,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/f3301766c8ef599ab9fccf4e79d8ffb05607f8cb.jpg',
-      'https://img.cofynd.com/images/original/bf82d800a2cc9ddc0818624e1675bb69056ff64e.jpg',
-      'https://img.cofynd.com/images/original/f809998409e326eec1589237d62fec35a0f5bff5.jpg',
-      'https://img.cofynd.com/images/original/f2c386881e1c1ffb15fec004a116835ec12d7e03.jpg',
-      'https://img.cofynd.com/images/original/67db7677286bc5d9920525e826712bc117d9fd36.jpg'
+      '/images/pune/4e98b881829cb4.webp',
+      '/images/pune/9f79c6c7142391.webp',
+      '/images/pune/3934760e1a5a27.webp',
+      '/images/pune/9f21fd6dd06926.webp',
+      '/images/pune/afbec7ee6c54fb.webp'
     ]
   }
 ];
@@ -1159,8 +1159,8 @@ export const pageTwoFeaturedPuneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/8e38d64e483da95f8222e8c0f9c3d8bee9b188b4.webp',
-      'https://img.cofynd.com/images/latest_images_2024/75c99a42549db958c07069acd879e75aa5f112ed.webp'
+      '/images/pune/982f2a1add3757.webp',
+      '/images/pune/9e4c1af2dfe45b.webp'
     ]
   },
   // 2. Thinkcowork - Aundh, Pune
@@ -1176,11 +1176,11 @@ export const pageTwoFeaturedPuneOfficeCards = [
     priceFormatted: '₹6,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/0b7358b353d6a791efd3be1458c65b9c123bc641.jpg',
-      'https://img.cofynd.com/images/original/01fc341f79200ba49965dd140205cca5798c1aea.jpg',
-      'https://img.cofynd.com/images/original/ae0ec2ce28d53b932e1675a714f223a5618ce066.jpg',
-      'https://img.cofynd.com/images/original/f3726d882d9ec8e0bb3b4ea968ad922015e9d4dc.jpg',
-      'https://img.cofynd.com/images/original/8aedd18ca1ff6255b53489882f554edc5130222f.jpg'
+      '/images/pune/829a2afe81fb03.webp',
+      '/images/pune/3b33d99c441658.webp',
+      '/images/pune/61fe94f4bb49f4.webp',
+      '/images/pune/44a5b977a84278.webp',
+      '/images/pune/8ca7d401f8deb9.webp'
     ]
   },
   // 3. Enzigma Coworking - Baner, Pune
@@ -1196,8 +1196,8 @@ export const pageTwoFeaturedPuneOfficeCards = [
     priceFormatted: '₹9,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/14bab5b79e13634a0877bdc64d5bbf1d3b2be99f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0849fb3bf5b76c8c877c9f8eaa670dbe58b24c4c.webp'
+      '/images/pune/e8f4ee9be46c8d.webp',
+      '/images/pune/5646c3400b7a8b.webp'
     ]
   },
   // 4. ANA Workspace - Chinchwad, Pune
@@ -1213,11 +1213,11 @@ export const pageTwoFeaturedPuneOfficeCards = [
     priceFormatted: '₹5,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/5f7324a00fd749c9b0ad758d47edfd5d580def38.jpg',
-      'https://img.cofynd.com/images/original/adb1c372b80aa8d599d393a466d06e2c45f907c4.jpg',
-      'https://img.cofynd.com/images/original/86890c758fbfc951a1e54e0fe403f14ec6c9e0f4.jpg',
-      'https://img.cofynd.com/images/original/7f5741db7a68d8fdea858bda92cba9cd37b89814.jpg',
-      'https://img.cofynd.com/images/original/83fdd16c008a520c82723ad290e25631b81c686f.jpg'
+      '/images/pune/c071418fe3e015.webp',
+      '/images/pune/0e2f95ff39380b.webp',
+      '/images/pune/fce35e1ed47c95.webp',
+      '/images/pune/0d24ee3be80167.webp',
+      '/images/pune/78da760568da97.webp'
     ]
   },
   // 5. TODO COWORKING - Wakad, Pune
@@ -1233,8 +1233,8 @@ export const pageTwoFeaturedPuneOfficeCards = [
     priceFormatted: '₹7,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/7990934854cccc27121ee476a22f714e26d131d3.webp',
-      'https://img.cofynd.com/images/latest_images_2024/75c99a42549db958c07069acd879e75aa5f112ed.webp'
+      '/images/pune/68ded2f330f169.webp',
+      '/images/pune/9e4c1af2dfe45b.webp'
     ]
   },
   // 6. Anchor Coworking - Shivneri Colony, Pune
@@ -1250,11 +1250,11 @@ export const pageTwoFeaturedPuneOfficeCards = [
     priceFormatted: '₹5,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/14dc3097883d00ded75870b6f23b60d047248ea3.jpg',
-      'https://img.cofynd.com/images/original/7d991afab856ff7600aec026003965109021e1b8.jpg',
-      'https://img.cofynd.com/images/original/640b02753a521ca316019b6fb8bf473565b0edd0.jpg',
-      'https://img.cofynd.com/images/original/67761bee47530b701654a4abe1c58a451a279c4c.jpg',
-      'https://img.cofynd.com/images/original/856d9d73fc023c1c3eeab089f859b4ff0e56bc1e.jpg'
+      '/images/pune/a52046f0aa8b48.webp',
+      '/images/pune/6bc3b1b1a1035c.webp',
+      '/images/pune/95930b0fd44bbe.webp',
+      '/images/pune/8d3016093269ec.webp',
+      '/images/pune/06c4ce93365057.webp'
     ]
   },
   // 7. TRIOS - Finswell - Viman nagar - Viman Nagar, Pune
@@ -1270,8 +1270,8 @@ export const pageTwoFeaturedPuneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/d1115009669a61c861c0397a5c542d1561574e8f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/bb629c8a53d66f187aeb5bf553ad5e279af05a5c.webp'
+      '/images/pune/a3dbb4f77451f5.webp',
+      '/images/pune/d98e0c4658d93f.webp'
     ]
   },
   // 8. Awfis ABIL Imperial - Baner, Pune
@@ -1287,11 +1287,11 @@ export const pageTwoFeaturedPuneOfficeCards = [
     priceFormatted: '₹8,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/00b2b04e8ff2868c8390acab8b997db064b8720d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d05ac68e752d48d18a9548d8cb836b81fd95c18a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ba1da479c668bcde77de2e6da807cc5bfc0c6fdf.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5176199e84c881a6da33330f0648e84ee0c8263b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/42e061a664661b8837b419f2e31407d72d806e20.webp'
+      '/images/pune/691b182bd26e27.webp',
+      '/images/pune/45b2a839e4ae51.webp',
+      '/images/pune/8d1dcfef72305a.webp',
+      '/images/pune/edd2ddb15600bd.webp',
+      '/images/pune/acf80a4f08ee87.webp'
     ]
   }
 ];
@@ -1335,11 +1335,11 @@ export const pageThreePuneOfficeCards = [
     ctaText: 'Get Quote',
     // Authentic interior and exterior workspace images from internet
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/6c7056031566a6effa75bbece0375c731fa08c71.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0113c9b620d1a9867330c81e78c157a0dced4bec.webp',
-      'https://img.cofynd.com/images/latest_images_2024/9036735cb17381aa7fc53ded3316d8a93f867b49.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d4038a751c40e65aea7d598d4cf69a333c72ca1e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d8dbca95fc6c51fcde7bc07a3eaf7ea01896c1b4.webp'
+      '/images/pune/20da2e32674b7c.webp',
+      '/images/pune/e34930acb23ffa.webp',
+      '/images/pune/98bacb3f20fb95.webp',
+      '/images/pune/12da62466073a0.webp',
+      '/images/pune/84cc92ae1a6252.webp'
     ]
   },
   // 2. Incube Coworking - Baner, Pune
@@ -1355,11 +1355,11 @@ export const pageThreePuneOfficeCards = [
     priceFormatted: '₹4,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/3c0e0a90da6cd12e574c30830f447192a158438c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/41252cae060fc85b7b6b0adfe2a4fd7409f83671.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f66350205eab3d3cf4aecd0513d81aa6da2dc422.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fd0c1e36d2a648b44cf30eeeb11590e88f6868fe.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f8d9606998e1218be2aa1030247812464c493f97.webp'
+      '/images/pune/0d13e3069effed.webp',
+      '/images/pune/2456af76a75d56.webp',
+      '/images/pune/d7d395866b9efb.webp',
+      '/images/pune/8d20bf7d2c7b21.webp',
+      '/images/pune/171f43bf6eab1a.webp'
     ]
   },
   // 3. Share A Space - Aundh, Pune
@@ -1375,11 +1375,11 @@ export const pageThreePuneOfficeCards = [
     priceFormatted: '₹9,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/2851d6fa3bd6909bca06fc26da49b5cf1cede2ad.jpg',
-      'https://img.cofynd.com/images/original/834fc89f0327b7d9559b17cea07807f9af45fe0e.jpg',
-      'https://img.cofynd.com/images/original/a4eadf8723bbf934307a585ce3a10b87ba80d475.jpg',
-      'https://img.cofynd.com/images/original/cba23fbff5fb9fc8ddd441d8a25f68e8efa1c76b.jpg',
-      'https://img.cofynd.com/images/original/63e2171239c540d2745f634c1f73a3198526040a.jpg'
+      '/images/pune/154111115dc178.webp',
+      '/images/pune/aab5de10b69266.webp',
+      '/images/pune/410ed11b919ca0.webp',
+      '/images/pune/e680846d346e66.webp',
+      '/images/pune/48935891aaeddb.webp'
     ]
   },
   // 4. Collab Workspaces - Kharadi, Pune
@@ -1395,11 +1395,11 @@ export const pageThreePuneOfficeCards = [
     priceFormatted: '₹7,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/35a452410dbdb38b098f51e1feab1ac37610660e.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/590357500eab598657f087eef4dec54b672eb91a.webp',
-      'https://img.cofynd.com/images/original/1b34ea2a5d01a9c268cb660dcf83e0b392cf4f3e.jpg',
-      'https://img.cofynd.com/images/original/a1c0106b57c1301b84810b39d1a67aa99c205ec5.jpg',
-      'https://img.cofynd.com/images/original/a3086bd7c780ef6a8e8bf884e4305aebfd493bef.jpg'
+      '/images/pune/e6dd8c95cfdfbd.webp',
+      '/images/pune/dfb0cd334c0a7b.webp',
+      '/images/pune/37615af199ce20.webp',
+      '/images/pune/476612fdce97c9.webp',
+      '/images/pune/12c8ff913d6e49.webp'
     ]
   },
   // 5. Starthub - Koregaon Park, Pune
@@ -1415,11 +1415,11 @@ export const pageThreePuneOfficeCards = [
     priceFormatted: '₹7,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/15e7d560c947c6bc900d3fb1003bfe9c77e398d2.jpg',
-      'https://img.cofynd.com/images/original/26959197d965a409b93036e1f4aab351a977fa27.jpg',
-      'https://img.cofynd.com/images/original/3a10fd7f1bedb1d5ecd272f0bf0d16aa347576e7.jpg',
-      'https://img.cofynd.com/images/original/e1e23064d108590bcb3319e45573bc49a2ceb395.jpg',
-      'https://img.cofynd.com/images/original/c1ca5ce9ec9caf7c6c1d9af4e976032b9e3021e1.jpg'
+      '/images/pune/8542b6b5b2ddfa.webp',
+      '/images/pune/bb6f11deb68dc2.webp',
+      '/images/pune/39d116bea43a23.webp',
+      '/images/pune/69fabc432680f1.webp',
+      '/images/pune/0ee2e104195697.webp'
     ]
   },
   // 6. Excella Coworking Space - DS Ikon - Baner, Pune
@@ -1435,11 +1435,11 @@ export const pageThreePuneOfficeCards = [
     priceFormatted: '₹8,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/65f1543b7fb401b76756dfbe5269035c952a8dc0.jpg',
-      'https://img.cofynd.com/images/original/3776ddb85db9ac28c248b10c2e2237310889a9b0.jpg',
-      'https://img.cofynd.com/images/original/f65a5b41aa00174147fd42068bfb500eca17bba7.jpg',
-      'https://img.cofynd.com/images/original/f3bce1f518470efc471ddf30b4e8342c03601b4b.jpg',
-      'https://img.cofynd.com/images/original/0a48c90eb5599f802649137a5dad227be87a27ca.jpg'
+      '/images/pune/4b7751c4646cf5.webp',
+      '/images/pune/d95ea43ea6c60f.webp',
+      '/images/pune/da368c09f0662a.webp',
+      '/images/pune/5db993743b82d7.webp',
+      '/images/pune/8f114bdd503ca2.webp'
     ]
   },
   // 7. Ideas to Impacts Hub Wakad - Wakad, Pune
@@ -1455,10 +1455,10 @@ export const pageThreePuneOfficeCards = [
     priceFormatted: '₹8,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/d26ee13c1e786dfe45bc1dae11d76ba82477721e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/15c32e8ebd07fcd00a84e8012d05ec57383de042.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fe808308012ed34e26268efec85259f3b62b092f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0d0fbf69f720692aaf10184ff0b947bc8caec729.webp'
+      '/images/pune/d3721f5c5543ca.webp',
+      '/images/pune/ffbdd97bd6a1cd.webp',
+      '/images/pune/8585ab2672d9a8.webp',
+      '/images/pune/fb62343856d411.webp'
     ]
   },
   // 8. Ideas to Impacts Hub Viman Nagar - Viman Nagar, Pune
@@ -1474,10 +1474,10 @@ export const pageThreePuneOfficeCards = [
     priceFormatted: '₹8,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/2c211a7acced772fe46d723e771d68c2d3cea6fd.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7428c8d0f119ddab9ff4ab9eb8e0c74de5e6021a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/9dc5d741c498203f7560e04bd0ed278b38544631.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a2d5a44ab6b933bc773cb84ac006aa252f914a5b.webp'
+      '/images/pune/3b0b3f2a549ebf.webp',
+      '/images/pune/8137837264461c.webp',
+      '/images/pune/e2bb065de2f406.webp',
+      '/images/pune/e61f9556217184.webp'
     ]
   }
 ];
@@ -1504,11 +1504,11 @@ export const pageThreeMorePuneOfficeCards = [
     priceFormatted: '₹8,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/35ba5f2e7fb3ecea59578755dfb90e57bfa9f84e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f2d5634d7c765d4d1cb6a234a0425d0a8eac3121.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b2509f917049d71b201f04f0aeb01f13356df2d2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b886d41fdbad671c310e7b7fc4c6d69f48c018c0.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5e21f76c961fce9729833e73394892bd65e97464.webp'
+      '/images/pune/952df31c4667b6.webp',
+      '/images/pune/6ea40716795b4e.webp',
+      '/images/pune/076fd68d2db843.webp',
+      '/images/pune/928fb04f3aa26d.webp',
+      '/images/pune/1fcf55f124501a.webp'
     ]
   },
   // 2. FMTOS - Pimpri-Chinchwad, Pune
@@ -1524,11 +1524,11 @@ export const pageThreeMorePuneOfficeCards = [
     priceFormatted: '₹8,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/50ffa88db04bd7bb35b184d61839be6b54b2d459.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c2e746539de0b5efcf0599f153b8680c8ad5ffe3.webp',
-      'https://img.cofynd.com/images/latest_images_2024/04985d4ed401b1ecfd9f4b2f3ccd7e310afe7def.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fb62c69f8d4ec70ea2c01cf3cd04997db605bb2d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/851974e26cd07c777d2290f7bd4ca3647868d0c4.webp'
+      '/images/pune/a785c393acf3d1.webp',
+      '/images/pune/b72f946b34e004.webp',
+      '/images/pune/b26bbcd4351033.webp',
+      '/images/pune/7f0eeb1bbe1e9a.webp',
+      '/images/pune/93259e6db3b6ae.webp'
     ]
   },
   // 3. Synergy - Viman Nagar, Pune
@@ -1544,11 +1544,11 @@ export const pageThreeMorePuneOfficeCards = [
     priceFormatted: '₹7,500 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/d558ecaab78df13a1cbd058f1d63fff078c1e0c4.jpg',
-      'https://img.cofynd.com/images/original/115e0f16773a44862496a139117d820d2f21cc4b.jpg',
-      'https://img.cofynd.com/images/original/a16076bde799ff70cfb9ed44994bdb31626f1850.jpg',
-      'https://img.cofynd.com/images/original/2d4abb4e94c65c4e157d5aa6bb6daa90026ea21c.jpg',
-      'https://img.cofynd.com/images/original/f3d377dd0ca6e06dbaaa305f055f543ac8e15bf5.jpg'
+      '/images/pune/614d35cc9c6e0c.webp',
+      '/images/pune/621d33311172b4.webp',
+      '/images/pune/44d233cd290dcb.webp',
+      '/images/pune/a25959f21c195e.webp',
+      '/images/pune/333e98ca360e25.webp'
     ]
   },
   // 4. tstart Coworking – VCC Vantage 9 - Baner, Pune
@@ -1564,11 +1564,11 @@ export const pageThreeMorePuneOfficeCards = [
     priceFormatted: '₹8,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/dd4bdde3ebc28ab3f5905b5b13070c336e9c1dd8.jpg',
-      'https://img.cofynd.com/images/original/4190c14d6af9851f7f075e8c1b0471b19944fdbf.jpg',
-      'https://img.cofynd.com/images/original/5dea17870f98868bd17efb71775486f400b0c615.jpg',
-      'https://img.cofynd.com/images/original/76201988713064871eb760f94795215843ea33d9.jpg',
-      'https://img.cofynd.com/images/original/a3a34bbdddeba830b2202bbc3dec4de594c6e68f.jpg'
+      '/images/pune/b0c32ce2c1f66e.webp',
+      '/images/pune/3b7a7cabf8d917.webp',
+      '/images/pune/625b6654d1f3ab.webp',
+      '/images/pune/6ac19e1473f397.webp',
+      '/images/pune/99bceaac7a8dc9.webp'
     ]
   },
   // 5. WeHub - Baner, Pune
@@ -1584,11 +1584,11 @@ export const pageThreeMorePuneOfficeCards = [
     priceFormatted: '₹7,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/57aa8458c5e3bf8b54bbe655d079a49f4601e78b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/22f0d572a88da02e78514aec50f94c95d3c909ec.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b12e9bf89fa0315c77438345f2d48364bce50345.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c3ee5a6d81c5537aadc6e7f6028cabd66d26ac9a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5df64a1cbf82c9530cf7fe8a9742d28ffb5d5e08.webp'
+      '/images/pune/b2938b4737d996.webp',
+      '/images/pune/b3b9590323360c.webp',
+      '/images/pune/776d5b5aa1d8e9.webp',
+      '/images/pune/493dba5763681f.webp',
+      '/images/pune/ab2a885cbbc8c3.webp'
     ]
   },
   // 6. Bootstart Coworking – Arcadian Koregaon Park - Koregaon Park, Pune
@@ -1604,11 +1604,11 @@ export const pageThreeMorePuneOfficeCards = [
     priceFormatted: '₹7,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/2f0f1c4e9925f904ea67539c7445b6ea00b901a5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5db3a9a333c060b19ecd3b2ceba811bb7a55c00f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/211b8b898ab041af8f2f5ae2318db7b6a7470949.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e991a43662fa571c2a1977c0975ad0c97461e5a6.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2d9e7739decb78af7960b6956ed5b8e94cbd1e82.webp'
+      '/images/pune/00b890f7407993.webp',
+      '/images/pune/ada585187e53d4.webp',
+      '/images/pune/36e102022b6889.webp',
+      '/images/pune/ad758377f74c7f.webp',
+      '/images/pune/56c6056671ec40.webp'
     ]
   },
   // 7. Inscape Cowork - Koregaon Park, Pune
@@ -1624,11 +1624,11 @@ export const pageThreeMorePuneOfficeCards = [
     priceFormatted: '₹6,500 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/ee864fd84b6a8c54cad355429958fec57cddde5c.jpg',
-      'https://img.cofynd.com/images/original/9302736584f479284cee5697c9df4706bae876ad.jpg',
-      'https://img.cofynd.com/images/original/328a5e5df424fb9ab09bd1bc6aa7a9c8ea5f4c44.jpg',
-      'https://img.cofynd.com/images/original/973f6e93cd6b90aa9527996965ab124ea0bdc454.jpg',
-      'https://img.cofynd.com/images/original/a332625bd31a0c9ac4c72040dfd7455743784a66.jpg'
+      '/images/pune/78ba7e8f53782c.webp',
+      '/images/pune/f9979f37c4e97c.webp',
+      '/images/pune/32946334d8d6fa.webp',
+      '/images/pune/55109a94e69b27.webp',
+      '/images/pune/063bf0d42718b8.webp'
     ]
   },
   // 8. Quick Office - Hinjewadi-Wakad Road, Pune
@@ -1644,11 +1644,11 @@ export const pageThreeMorePuneOfficeCards = [
     priceFormatted: '₹6,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/d9c9de21fde512d1abf3c2de44a3ca2c56d75712.jpg',
-      'https://img.cofynd.com/images/original/e06e73593b9ee84db11f0ae4f258b0d337c6db01.jpg',
-      'https://img.cofynd.com/images/original/6a2d6ce5db832bf5e10ae7cdb183395e1bf258c9.jpg',
-      'https://img.cofynd.com/images/original/cdc6fcc222be7e4217c0347946389bb7fb09dae3.jpg',
-      'https://img.cofynd.com/images/original/b40580f63ffb1fa709068c7de89842003df58fb6.jpg'
+      '/images/pune/af62e89f000a54.webp',
+      '/images/pune/81d9a1c4ab8e30.webp',
+      '/images/pune/9b3e7db31eeddc.webp',
+      '/images/pune/ca1c9ae39706ee.webp',
+      '/images/pune/3f32a71e8480af.webp'
     ]
   }
 ];
@@ -1675,11 +1675,11 @@ export const pageThreeFinalPuneOfficeCards = [
     priceFormatted: '₹7,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/bb629c8a53d66f187aeb5bf553ad5e279af05a5c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e3eb27b9d83b4a67b815a558faf150ea3f4a8a25.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6a850a02e071c4d4507b9af18a66efba8265f666.webp',
-      'https://img.cofynd.com/images/latest_images_2024/00852e69198f4610f5251085cbe5f6f33d72a488.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fe26d0e20ddaf03e8947342e7765769c3b7b5cd9.webp'
+      '/images/pune/d98e0c4658d93f.webp',
+      '/images/pune/03b712d8c07079.webp',
+      '/images/pune/9a8fa3a481b8fc.webp',
+      '/images/pune/be163326df84fe.webp',
+      '/images/pune/4045c58653b0ff.webp'
     ]
   },
   // 2. Level 212 coworks - Exhibition Rd, Pune Camp, Pune
@@ -1695,11 +1695,11 @@ export const pageThreeFinalPuneOfficeCards = [
     priceFormatted: '₹5,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/b39104c49962b5a5c6c518188fde3de85b38c8aa.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a4687669c0a4674e47f10811d7bb4ed2aefeb342.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4c7a60fb21162e91020a89e34e90ffc3be615b8e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6300c42f03e2256f34941fd4951f36e7ba5a8aad.webp',
-      'https://img.cofynd.com/images/latest_images_2024/eb34ff86c6e8cf061227ed2532c6420e13c11c14.webp'
+      '/images/pune/5f59bd57e9216c.webp',
+      '/images/pune/035c689684e61c.webp',
+      '/images/pune/97d2a21a95e82a.webp',
+      '/images/pune/f90c2c34a1055e.webp',
+      '/images/pune/9407a036a8103a.webp'
     ]
   },
   // 3. Thinkcowork - Aundh, Pune
@@ -1715,11 +1715,11 @@ export const pageThreeFinalPuneOfficeCards = [
     priceFormatted: '₹6,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/0b7358b353d6a791efd3be1458c65b9c123bc641.jpg',
-      'https://img.cofynd.com/images/original/01fc341f79200ba49965dd140205cca5798c1aea.jpg',
-      'https://img.cofynd.com/images/original/ae0ec2ce28d53b932e1675a714f223a5618ce066.jpg',
-      'https://img.cofynd.com/images/original/f3726d882d9ec8e0bb3b4ea968ad922015e9d4dc.jpg',
-      'https://img.cofynd.com/images/original/8aedd18ca1ff6255b53489882f554edc5130222f.jpg'
+      '/images/pune/829a2afe81fb03.webp',
+      '/images/pune/3b33d99c441658.webp',
+      '/images/pune/61fe94f4bb49f4.webp',
+      '/images/pune/44a5b977a84278.webp',
+      '/images/pune/8ca7d401f8deb9.webp'
     ]
   },
   // 4. TBL Spaces - Nanded City, Pune
@@ -1735,11 +1735,11 @@ export const pageThreeFinalPuneOfficeCards = [
     priceFormatted: '₹6,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/7ef6faeab4bf7be24db4493b03a5c6813043a62f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7e54f22dd07e39e40c4dd21bc597e63c91dd04f8.webp',
-      'https://img.cofynd.com/images/latest_images_2024/43308ed85496621e28c75c70f584bca673627b51.webp',
-      'https://img.cofynd.com/images/latest_images_2024/416042ba0670ffdc14a90c1b703e8d74d3a1898f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/604a92f54abd499469b83ec493b75005e4ef2edc.webp'
+      '/images/pune/af31c1da025021.webp',
+      '/images/pune/ca408a429fc641.webp',
+      '/images/pune/e68648fe77d7b6.webp',
+      '/images/pune/0297b99ed39dc7.webp',
+      '/images/pune/7d744df1c0f87a.webp'
     ]
   },
   // 5. Enzigma Coworking - Baner, Pune
@@ -1755,11 +1755,11 @@ export const pageThreeFinalPuneOfficeCards = [
     priceFormatted: '₹9,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/14bab5b79e13634a0877bdc64d5bbf1d3b2be99f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cdf6755fdcb0b9a745c6bb58644a8968399396d9.webp',
-      'https://img.cofynd.com/images/latest_images_2024/11291db26ff85bbaae02e6a32f7b6898c102bf84.webp',
-      'https://img.cofynd.com/images/latest_images_2024/59e74404c38a90705245cae23d7be0e7b7b21e2f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5dd38c3a0736451d80c762031c8e4b097cf7f617.webp'
+      '/images/pune/e8f4ee9be46c8d.webp',
+      '/images/pune/c4cd0c8cd31de4.webp',
+      '/images/pune/0f2a742988e801.webp',
+      '/images/pune/096f4bedda9c13.webp',
+      '/images/pune/c83cfb391be051.webp'
     ]
   },
   // 6. Reality Workspaces - Pimple Saudagar, Pune
@@ -1775,11 +1775,11 @@ export const pageThreeFinalPuneOfficeCards = [
     priceFormatted: '₹9,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/2be07c465566f8b625d1afb456aef5dc689ba19f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fbaa09dd38b921eed7e17380c4863d8f551f99ef.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4be600f6d137a826f4b13fd733c91fce071d127b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/32ef0a19a3c2a59cd0f0a9583f3db8b6f45741f4.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ee1efc46e5c811c5f1c1509db951cf20ff81a37f.webp'
+      '/images/pune/6c48231842162e.webp',
+      '/images/pune/646d68a731f910.webp',
+      '/images/pune/b422e8077cd1fa.webp',
+      '/images/pune/7865a9b1599224.webp',
+      '/images/pune/24245f74d5d0ab.webp'
     ]
   },
   // 7. ANA Workspace - Chinchwad, Pune
@@ -1795,11 +1795,11 @@ export const pageThreeFinalPuneOfficeCards = [
     priceFormatted: '₹5,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/5f7324a00fd749c9b0ad758d47edfd5d580def38.jpg',
-      'https://img.cofynd.com/images/original/adb1c372b80aa8d599d393a466d06e2c45f907c4.jpg',
-      'https://img.cofynd.com/images/original/86890c758fbfc951a1e54e0fe403f14ec6c9e0f4.jpg',
-      'https://img.cofynd.com/images/original/7f5741db7a68d8fdea858bda92cba9cd37b89814.jpg',
-      'https://img.cofynd.com/images/original/83fdd16c008a520c82723ad290e25631b81c686f.jpg'
+      '/images/pune/c071418fe3e015.webp',
+      '/images/pune/0e2f95ff39380b.webp',
+      '/images/pune/fce35e1ed47c95.webp',
+      '/images/pune/0d24ee3be80167.webp',
+      '/images/pune/78da760568da97.webp'
     ]
   },
   // 8. AllDeskSolutions - Hinjewadi, Pune
@@ -1815,11 +1815,11 @@ export const pageThreeFinalPuneOfficeCards = [
     priceFormatted: '₹4,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/db3574f251f49a8ac3859e44f7f99c7ff90cc985.webp',
-      'https://img.cofynd.com/images/latest_images_2024/dfd50858233c615952e06d8f209f2e752bcd39f7.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fa9688429eb6f5c7c8c829d3d6459a77ff85471d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5763ca719ab1320015fecef0932760705e7bfd06.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2f082cc66ba871d4389faaac8b9f74818de97ee4.webp'
+      '/images/pune/f263f8448b3184.webp',
+      '/images/pune/0d4d314eeae3a0.webp',
+      '/images/pune/ce63147010a138.webp',
+      '/images/pune/30d3da0bdc0321.webp',
+      '/images/pune/13db28cd330823.webp'
     ]
   }
 ];
@@ -1846,11 +1846,11 @@ export const pageThreeFeaturedPuneOfficeCards = [
     priceFormatted: '₹7,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/7990934854cccc27121ee476a22f714e26d131d3.webp',
-      'https://img.cofynd.com/images/latest_images_2024/acee142282a5d947508500e47c6d91b945294a73.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8dc6c4866d1bf707e06338abc82b5c2f53223abd.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f014b6b07d1d578c4b30eaa1d87633dfb24fdbfc.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6599a7e747e2b98191bddc176789553fedeb3df7.webp'
+      '/images/pune/68ded2f330f169.webp',
+      '/images/pune/dfadc8e5c13207.webp',
+      '/images/pune/fdff3b4f70a245.webp',
+      '/images/pune/5f2cd3a2bf408a.webp',
+      '/images/pune/2b3632682a2e35.webp'
     ]
   },
   // 2. Galaxy coworking space - Camp, Pune
@@ -1866,11 +1866,11 @@ export const pageThreeFeaturedPuneOfficeCards = [
     priceFormatted: '₹4,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/446209614429d51bbe2cfa369feb4bdf012c50a9.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4490283396d564f681e45972f6ec23f77f741906.webp',
-      'https://img.cofynd.com/images/latest_images_2024/40e8ddf7973d82b1b434a36988da5fb5733578ef.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8e682f41942a667c000799ce5f4da4fae0f8487c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8bb04c2010c6e4ab0d07f2e3d2361d20283f93dd.webp'
+      '/images/pune/fc44fe83aa4966.webp',
+      '/images/pune/4677f0d1db08ed.webp',
+      '/images/pune/b78d91d9919bcb.webp',
+      '/images/pune/7012bb88f13e8c.webp',
+      '/images/pune/edeaced2474b21.webp'
     ]
   },
   // 3. Anchor Coworking - Shivneri Colony, Pune
@@ -1886,11 +1886,11 @@ export const pageThreeFeaturedPuneOfficeCards = [
     priceFormatted: '₹5,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/14dc3097883d00ded75870b6f23b60d047248ea3.jpg',
-      'https://img.cofynd.com/images/original/7d991afab856ff7600aec026003965109021e1b8.jpg',
-      'https://img.cofynd.com/images/original/640b02753a521ca316019b6fb8bf473565b0edd0.jpg',
-      'https://img.cofynd.com/images/original/67761bee47530b701654a4abe1c58a451a279c4c.jpg',
-      'https://img.cofynd.com/images/original/856d9d73fc023c1c3eeab089f859b4ff0e56bc1e.jpg'
+      '/images/pune/a52046f0aa8b48.webp',
+      '/images/pune/6bc3b1b1a1035c.webp',
+      '/images/pune/95930b0fd44bbe.webp',
+      '/images/pune/8d3016093269ec.webp',
+      '/images/pune/06c4ce93365057.webp'
     ]
   },
   // 4. Growth Hub - Baner, Pune
@@ -1906,11 +1906,11 @@ export const pageThreeFeaturedPuneOfficeCards = [
     priceFormatted: '₹5,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/844c255f8c6429752e6772208d8668dfc8e41274.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e698a2b903850d8952b9f34674faf4f1d3f35dcf.webp',
-      'https://img.cofynd.com/images/latest_images_2024/201832e933dceb27eca847ecb0ab985c0a523123.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f958e6462f64871243953ec4188180b7916964e3.webp',
-      'https://img.cofynd.com/images/latest_images_2024/07f5854f28ec6d447a35f49993b316f8cbfb6359.webp'
+      '/images/pune/d783cf4465758b.webp',
+      '/images/pune/2404c29551a21f.webp',
+      '/images/pune/a63d6fb5ed6858.webp',
+      '/images/pune/5e8c3724cef130.webp',
+      '/images/pune/0ded60973a4c23.webp'
     ]
   },
   // 5. TRIOS - Finswell - Viman nagar - Viman Nagar, Pune
@@ -1926,11 +1926,11 @@ export const pageThreeFeaturedPuneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/d1115009669a61c861c0397a5c542d1561574e8f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/75458e6a4ee351c10f8d3b58a21015fbcdeef842.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c56c35fe8b729d207ce6785dc6c66a14290a66aa.webp',
-      'https://img.cofynd.com/images/latest_images_2024/75af3aa267e938d6081088f4dd8a8f82c5d73279.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a4e23f998a00530e1f94d0be23abe8592e97d6d7.webp'
+      '/images/pune/a3dbb4f77451f5.webp',
+      '/images/pune/549d5c9d1b3b44.webp',
+      '/images/pune/a62652c269bd36.webp',
+      '/images/pune/9c853118b43d8a.webp',
+      '/images/pune/15eac98db15c44.webp'
     ]
   },
   // 6. Kowork Coworking Space - Wakad, Pune
@@ -1946,11 +1946,11 @@ export const pageThreeFeaturedPuneOfficeCards = [
     priceFormatted: '₹6,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/55ae3b24dbb0fb8ed75b3fc1fd87d1cbcad8e652.webp',
-      'https://img.cofynd.com/images/latest_images_2024/3252fc95e205d450e549efb62bac725c3c4231e3.webp',
-      'https://img.cofynd.com/images/latest_images_2024/dc18c40cdf4287e2fee751b9d1426edf4e7a545b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a1fdfc5c3abb7419420bbfa233f790ce34a6e873.webp',
-      'https://img.cofynd.com/images/latest_images_2024/30af2c304245fdb437494efa307bb5c2ebff907c.webp'
+      '/images/pune/8065684c1b27e0.webp',
+      '/images/pune/b45f726b5dd279.webp',
+      '/images/pune/a06026098f9dde.webp',
+      '/images/pune/e6bcf009d88344.webp',
+      '/images/pune/30ec83c009bde5.webp'
     ]
   },
   // 7. Bootstart Coworking – VCC Vantage Baner - Baner, Pune
@@ -1966,11 +1966,11 @@ export const pageThreeFeaturedPuneOfficeCards = [
     priceFormatted: '₹8,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/1622dedd6662b77bb61099f9979f10dea0b8818d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5e8f36266fdc3bd8a52267e609998f81bff22f67.webp',
-      'https://img.cofynd.com/images/latest_images_2024/285e3d78f1660df3a52f01fea91563136690abb6.webp',
-      'https://img.cofynd.com/images/latest_images_2024/9b67fa5556adeecca2ed6cd9e95aed7df615d138.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b93374912956cfc66816ff897d77e420fa3bd92f.webp'
+      '/images/pune/4cc0037455a8a5.webp',
+      '/images/pune/90ee6f9b3f7956.webp',
+      '/images/pune/487ffd828852f9.webp',
+      '/images/pune/fbc942298ae92d.webp',
+      '/images/pune/6c384bd8e47826.webp'
     ]
   },
   // 8. CreateX - Ashok Nagar, Kharadi, Pune
@@ -1986,11 +1986,11 @@ export const pageThreeFeaturedPuneOfficeCards = [
     priceFormatted: '₹6,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/ba093deda85778f9f720eac4409625ef1cba8f9f.jpg',
-      'https://img.cofynd.com/images/original/dc2a0811c0026d494ffdad2b4e3025644b692dbe.jpg',
-      'https://img.cofynd.com/images/original/4d6c2833702a2b2bfb21743655d6ac9c2a574573.jpg',
-      'https://img.cofynd.com/images/original/d0f040cece9bdd18febbcfe92fe0408ecf0bf446.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/567de36013fc2931b6f9c5a0148c66fa720e4621.webp'
+      '/images/pune/8361104c8783cc.webp',
+      '/images/pune/185f33a477ca13.webp',
+      '/images/pune/c607aca9cdc27a.webp',
+      '/images/pune/daf6b8ba8c75a7.webp',
+      '/images/pune/75b6ff3a146b67.webp'
     ]
   }
 ];
@@ -2028,11 +2028,11 @@ export const pageFourPuneOfficeCards = [
     ctaText: 'Get Quote',
     // Authentic interior and exterior workspace images from internet
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/6c7056031566a6effa75bbece0375c731fa08c71.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0113c9b620d1a9867330c81e78c157a0dced4bec.webp',
-      'https://img.cofynd.com/images/latest_images_2024/9036735cb17381aa7fc53ded3316d8a93f867b49.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d4038a751c40e65aea7d598d4cf69a333c72ca1e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d8dbca95fc6c51fcde7bc07a3eaf7ea01896c1b4.webp'
+      '/images/pune/20da2e32674b7c.webp',
+      '/images/pune/e34930acb23ffa.webp',
+      '/images/pune/98bacb3f20fb95.webp',
+      '/images/pune/12da62466073a0.webp',
+      '/images/pune/84cc92ae1a6252.webp'
     ]
   },
   // 2. Incube Coworking - Baner, Pune
@@ -2048,11 +2048,11 @@ export const pageFourPuneOfficeCards = [
     priceFormatted: '₹4,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/3c0e0a90da6cd12e574c30830f447192a158438c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/41252cae060fc85b7b6b0adfe2a4fd7409f83671.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f66350205eab3d3cf4aecd0513d81aa6da2dc422.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fd0c1e36d2a648b44cf30eeeb11590e88f6868fe.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f8d9606998e1218be2aa1030247812464c493f97.webp'
+      '/images/pune/0d13e3069effed.webp',
+      '/images/pune/2456af76a75d56.webp',
+      '/images/pune/d7d395866b9efb.webp',
+      '/images/pune/8d20bf7d2c7b21.webp',
+      '/images/pune/171f43bf6eab1a.webp'
     ]
   },
   // 3. Share A Space - Aundh, Pune
@@ -2068,11 +2068,11 @@ export const pageFourPuneOfficeCards = [
     priceFormatted: '₹9,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/2851d6fa3bd6909bca06fc26da49b5cf1cede2ad.jpg',
-      'https://img.cofynd.com/images/original/834fc89f0327b7d9559b17cea07807f9af45fe0e.jpg',
-      'https://img.cofynd.com/images/original/a4eadf8723bbf934307a585ce3a10b87ba80d475.jpg',
-      'https://img.cofynd.com/images/original/cba23fbff5fb9fc8ddd441d8a25f68e8efa1c76b.jpg',
-      'https://img.cofynd.com/images/original/63e2171239c540d2745f634c1f73a3198526040a.jpg'
+      '/images/pune/154111115dc178.webp',
+      '/images/pune/aab5de10b69266.webp',
+      '/images/pune/410ed11b919ca0.webp',
+      '/images/pune/e680846d346e66.webp',
+      '/images/pune/48935891aaeddb.webp'
     ]
   },
   // 4. Collab Workspaces - Kharadi, Pune
@@ -2088,11 +2088,11 @@ export const pageFourPuneOfficeCards = [
     priceFormatted: '₹7,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/35a452410dbdb38b098f51e1feab1ac37610660e.jpg',
-      'https://img.cofynd.com/images/latest_images_2024/590357500eab598657f087eef4dec54b672eb91a.webp',
-      'https://img.cofynd.com/images/original/1b34ea2a5d01a9c268cb660dcf83e0b392cf4f3e.jpg',
-      'https://img.cofynd.com/images/original/a1c0106b57c1301b84810b39d1a67aa99c205ec5.jpg',
-      'https://img.cofynd.com/images/original/a3086bd7c780ef6a8e8bf884e4305aebfd493bef.jpg'
+      '/images/pune/e6dd8c95cfdfbd.webp',
+      '/images/pune/dfb0cd334c0a7b.webp',
+      '/images/pune/37615af199ce20.webp',
+      '/images/pune/476612fdce97c9.webp',
+      '/images/pune/12c8ff913d6e49.webp'
     ]
   },
   // 5. Starthub - Koregaon Park, Pune
@@ -2108,11 +2108,11 @@ export const pageFourPuneOfficeCards = [
     priceFormatted: '₹7,499 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/15e7d560c947c6bc900d3fb1003bfe9c77e398d2.jpg',
-      'https://img.cofynd.com/images/original/26959197d965a409b93036e1f4aab351a977fa27.jpg',
-      'https://img.cofynd.com/images/original/3a10fd7f1bedb1d5ecd272f0bf0d16aa347576e7.jpg',
-      'https://img.cofynd.com/images/original/e1e23064d108590bcb3319e45573bc49a2ceb395.jpg',
-      'https://img.cofynd.com/images/original/c1ca5ce9ec9caf7c6c1d9af4e976032b9e3021e1.jpg'
+      '/images/pune/8542b6b5b2ddfa.webp',
+      '/images/pune/bb6f11deb68dc2.webp',
+      '/images/pune/39d116bea43a23.webp',
+      '/images/pune/69fabc432680f1.webp',
+      '/images/pune/0ee2e104195697.webp'
     ]
   },
   // 6. Excella Coworking Space - DS Ikon - Baner, Pune
@@ -2128,11 +2128,11 @@ export const pageFourPuneOfficeCards = [
     priceFormatted: '₹8,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/original/65f1543b7fb401b76756dfbe5269035c952a8dc0.jpg',
-      'https://img.cofynd.com/images/original/3776ddb85db9ac28c248b10c2e2237310889a9b0.jpg',
-      'https://img.cofynd.com/images/original/f65a5b41aa00174147fd42068bfb500eca17bba7.jpg',
-      'https://img.cofynd.com/images/original/f3bce1f518470efc471ddf30b4e8342c03601b4b.jpg',
-      'https://img.cofynd.com/images/original/0a48c90eb5599f802649137a5dad227be87a27ca.jpg'
+      '/images/pune/4b7751c4646cf5.webp',
+      '/images/pune/d95ea43ea6c60f.webp',
+      '/images/pune/da368c09f0662a.webp',
+      '/images/pune/5db993743b82d7.webp',
+      '/images/pune/8f114bdd503ca2.webp'
     ]
   }
 ];
@@ -2158,11 +2158,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/b6760a4c0e264699a83513b1857d23c8bb786ccb.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6297eae70f6a33a9979f3763f030c34d35c46c1c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/3cd33975d246b6bd02d73f5da56af5ed5f1ae6c5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2a786d0c42639dc40b1e83fd3bcb82556b32d68c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/78405af99fbd9ef42ba49f9e4940abbdef53b275.webp"
+        "/images/pune/c04fd6ec724c52.webp",
+        "/images/pune/68397b5fdff6b7.webp",
+        "/images/pune/84469db9c56a4c.webp",
+        "/images/pune/07a29230e1de4c.webp",
+        "/images/pune/04cca6db878d38.webp"
       ]
     },
     {
@@ -2177,11 +2177,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/58e38018564757ef1e647239a79c576230d405bf.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d3adf265fe0edf92e91df3e7c03f82f5a302a427.webp",
-        "https://img.cofynd.com/images/latest_images_2024/3fadb97d9dada4a2b1a3366d16e59781a246da3c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a7d260dc22a9b5a408205687527cb1a2814cc783.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d64227e9a1882c9baf00c837dae646a58ff8d8cd.webp"
+        "/images/pune/ba7e2a67ac1884.webp",
+        "/images/pune/d5690629d1723c.webp",
+        "/images/pune/30c3cd9dad6cff.webp",
+        "/images/pune/82671ffd862709.webp",
+        "/images/pune/386f99a0b896aa.webp"
       ]
     },
     {
@@ -2196,11 +2196,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/201832e933dceb27eca847ecb0ab985c0a523123.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f958e6462f64871243953ec4188180b7916964e3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/07f5854f28ec6d447a35f49993b316f8cbfb6359.webp",
-        "https://img.cofynd.com/images/latest_images_2024/844c255f8c6429752e6772208d8668dfc8e41274.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e698a2b903850d8952b9f34674faf4f1d3f35dcf.webp"
+        "/images/pune/a63d6fb5ed6858.webp",
+        "/images/pune/5e8c3724cef130.webp",
+        "/images/pune/0ded60973a4c23.webp",
+        "/images/pune/d783cf4465758b.webp",
+        "/images/pune/2404c29551a21f.webp"
       ]
     },
     {
@@ -2215,11 +2215,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/9036735cb17381aa7fc53ded3316d8a93f867b49.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d4038a751c40e65aea7d598d4cf69a333c72ca1e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d8dbca95fc6c51fcde7bc07a3eaf7ea01896c1b4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6c7056031566a6effa75bbece0375c731fa08c71.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0113c9b620d1a9867330c81e78c157a0dced4bec.webp"
+        "/images/pune/98bacb3f20fb95.webp",
+        "/images/pune/12da62466073a0.webp",
+        "/images/pune/84cc92ae1a6252.webp",
+        "/images/pune/20da2e32674b7c.webp",
+        "/images/pune/e34930acb23ffa.webp"
       ]
     },
     {
@@ -2234,11 +2234,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/d6c50606af788441c67607f2cd983cde1d084067.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d7f629a674bed4c42fcb285b41eb202790cf00cb.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9d6d1e28e1ecf3366199a2e9dec47fe64a8ccb22.webp",
-        "https://img.cofynd.com/images/latest_images_2024/51ee565b91eea36c875c7ddf996652b81ba22d8b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e89e966b44b61287d86815d0a73a1f46bbca9641.webp"
+        "/images/pune/43c245647e4ee4.webp",
+        "/images/pune/97dbcd9539861d.webp",
+        "/images/pune/15275659501807.webp",
+        "/images/pune/9bb821d832555d.webp",
+        "/images/pune/1143e07e6c87fe.webp"
       ]
     },
     {
@@ -2253,11 +2253,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/cd0618a718f4279b30b806ea42d0f0538386f193.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ae089b7ca608b713e7164ab8b9aae9a56f314d93.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ab2b84cb2767391d329a1f317c9abe66948a9172.webp",
-        "https://img.cofynd.com/images/latest_images_2024/df3760d2440e4a576e8ef511ea670410b580d52b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/852410bf19a78735900b092fe6e803baf92482cc.webp"
+        "/images/pune/e25b572366b560.webp",
+        "/images/pune/a53773c44c3eef.webp",
+        "/images/pune/68645bbdaf10cf.webp",
+        "/images/pune/2d9ea2f008e857.webp",
+        "/images/pune/a7733a32640689.webp"
       ]
     },
     {
@@ -2272,11 +2272,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/956b4f48c69755a7303803dad89b233595fb7ec5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9be805c73253837d17f48a683d66069a70ed9b93.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2ebb14486e75f9406c545315352fefd4069963c3.webp",
-        "https://img.cofynd.com/images/original/7258eaa0c58d5ce56e019fc1a8bd55794a98bc5b.jpg",
-        "https://img.cofynd.com/images/original/b8b66cdb907fa9ab1469d1b6f6ee28b15bfd42a4.jpg"
+        "/images/pune/93866d260ce16e.webp",
+        "/images/pune/deb0b4f618355e.webp",
+        "/images/pune/70b6171fd89a91.webp",
+        "/images/pune/7744e0c06338ee.webp",
+        "/images/pune/af79591d1347aa.webp"
       ]
     },
     {
@@ -2291,11 +2291,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/8bd974f276aab719d80fb3c5a4b67553ed8b133f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c61a676453c6158e59a18626395e7bd08607ea66.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d4175f1be63c806413e4697b0c74872e65b2842d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2cf771f8505011174fa0516fc427bd4ac49faf58.webp",
-        "https://img.cofynd.com/images/latest_images_2024/80d69788608f47bd4d5fac5ab7423fce4e2b4b1c.webp"
+        "/images/pune/dc03c71d2831b1.webp",
+        "/images/pune/b02701ee841386.webp",
+        "/images/pune/058db30d639f99.webp",
+        "/images/pune/3f60c9ec038921.webp",
+        "/images/pune/34a52c2b059995.webp"
       ]
     },
     {
@@ -2310,11 +2310,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/1a1f839cf4c05033dc74a42ae655c33970fbb963.jpg",
-        "https://img.cofynd.com/images/original/98bb398c0966ce05ca1cc393890b988eab0fc4e2.jpg",
-        "https://img.cofynd.com/images/original/0581d92508cfe08e4654e2c1af8c5ce5dcb8cb6e.jpg",
-        "https://img.cofynd.com/images/original/37b2ec0b474f8068a5a8dd5423d2e93db167eab6.jpg",
-        "https://img.cofynd.com/images/original/506fa44c3407bf5768a9ab7ba1ccb2827786c1b0.jpg"
+        "/images/pune/1f2841204b460f.webp",
+        "/images/pune/113281547ddc56.webp",
+        "/images/pune/c556beec60e215.webp",
+        "/images/pune/29580338463633.webp",
+        "/images/pune/328fc7d9154220.webp"
       ]
     },
     {
@@ -2329,11 +2329,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/856d9d73fc023c1c3eeab089f859b4ff0e56bc1e.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/a4876a8326d117aff05aa3849b95e544f17a312a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a2dfd11c6620ed5091e18e754756f4fddc1253b2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7f2888092f4fd70e50529ebff1525d5de1daa030.webp",
-        "https://img.cofynd.com/images/original/14dc3097883d00ded75870b6f23b60d047248ea3.jpg"
+        "/images/pune/06c4ce93365057.webp",
+        "/images/pune/bdf9d1ff8004ee.webp",
+        "/images/pune/7cd65924031b3d.webp",
+        "/images/pune/8b73b3535b8161.webp",
+        "/images/pune/a52046f0aa8b48.webp"
       ]
     }
   ],
@@ -2350,11 +2350,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/69f54df2d8a5a67da9e5995ca93014114a1a8e46.webp",
-        "https://img.cofynd.com/images/latest_images_2024/38d0d6b62bf72240353ba43218afa50393e65030.webp",
-        "https://img.cofynd.com/images/latest_images_2024/3b005079187c5edfca9148d5472932ee6110ec2e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0704e93344962b59595ddcd3fa1893eeedf85d84.webp",
-        "https://img.cofynd.com/images/latest_images_2024/36b634a822eb32b1e9014a4b2872d139e50a05bf.webp"
+        "/images/pune/152e28b418ce6c.webp",
+        "/images/pune/c0886483260f59.webp",
+        "/images/pune/8d7012065b344b.webp",
+        "/images/pune/7cd8218a1fa5a0.webp",
+        "/images/pune/1363c33d25b6a4.webp"
       ]
     },
     {
@@ -2369,11 +2369,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/a3086bd7c780ef6a8e8bf884e4305aebfd493bef.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/e8f207e85fb9689b176ee6bb49c8f0148d1c3ed8.webp",
-        "https://img.cofynd.com/images/latest_images_2024/34b99b293f410e6f731e1538fced6569cd7cc4d9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c42341a0653ea33f99dbae3beb271829d6208cef.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a277524ab30bfa6021160418daeb5af364417269.webp"
+        "/images/pune/12c8ff913d6e49.webp",
+        "/images/pune/6f64dcd2d9e42e.webp",
+        "/images/pune/65c6ef1ec73737.webp",
+        "/images/pune/b4177cbb32e563.webp",
+        "/images/pune/58a0672f84026d.webp"
       ]
     },
     {
@@ -2388,11 +2388,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/7a3d410415516b1f5c82f9347b1bd0b56304e59e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/dffa9636309a5bd2d9414d44759c37d0a286e88e.webp",
-        "https://img.cofynd.com/images/original/dedd21b7ac35de0f9975a8f9039b13b3f34b4668.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/5d6bdce911d2d6d29a01d2a56ae7551421f5fb25.webp",
-        "https://img.cofynd.com/images/latest_images_2024/424d2d95b9d69f017cfd31a532f01b6b67b376ee.webp"
+        "/images/pune/fc740d69b795a5.webp",
+        "/images/pune/905a6e2f2fa915.webp",
+        "/images/pune/222170091ccdb3.webp",
+        "/images/pune/d0f050049677af.webp",
+        "/images/pune/e7ae6552110399.webp"
       ]
     },
     {
@@ -2407,11 +2407,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/4d6c2833702a2b2bfb21743655d6ac9c2a574573.jpg",
-        "https://img.cofynd.com/images/original/d0f040cece9bdd18febbcfe92fe0408ecf0bf446.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/567de36013fc2931b6f9c5a0148c66fa720e4621.webp",
-        "https://img.cofynd.com/images/original/ba093deda85778f9f720eac4409625ef1cba8f9f.jpg",
-        "https://img.cofynd.com/images/original/dc2a0811c0026d494ffdad2b4e3025644b692dbe.jpg"
+        "/images/pune/c607aca9cdc27a.webp",
+        "/images/pune/daf6b8ba8c75a7.webp",
+        "/images/pune/75b6ff3a146b67.webp",
+        "/images/pune/8361104c8783cc.webp",
+        "/images/pune/185f33a477ca13.webp"
       ]
     },
     {
@@ -2426,11 +2426,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/c2569d14c2a93c2f1091a9c8804195c660e9b99d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5028fb336d915fe82df5c6dc8ee8d9258a80ca2d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9e70fe2f72dbd32076c399259f672b7bc91afb10.webp",
-        "https://img.cofynd.com/images/latest_images_2024/291eff6691ca235d91e86145831c93a2aa6bc1c6.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9d27f1e452d38ab44fce787f5afcd703459ac675.webp"
+        "/images/pune/d0dae6d74d9b40.webp",
+        "/images/pune/885576d66c1fd1.webp",
+        "/images/pune/3436a3ea875b9c.webp",
+        "/images/pune/b4fc301e2f697b.webp",
+        "/images/pune/fb2c7f5ff85ef3.webp"
       ]
     },
     {
@@ -2445,11 +2445,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹14,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/51ddbf29ca91df257b84700fbfb1ddadd063f688.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5ea6b6104e5bda8d22906f482d51de9cf59553ec.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f1923ba667eab67523e9cd7036c356ec2746e01a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d58cab21873d9194c45177652c6eccf69b5d5f73.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f9bf19a4b18858e93d0c80f63930bd6907ef80bc.webp"
+        "/images/pune/7cc30c29edb476.webp",
+        "/images/pune/d0073c2264042d.webp",
+        "/images/pune/16b007c670743a.webp",
+        "/images/pune/0238d4d307f9cc.webp",
+        "/images/pune/904b517eb669d5.webp"
       ]
     },
     {
@@ -2464,11 +2464,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/eb9dfa7f84cac31d7f2b065da8428152dcd79c37.webp",
-        "https://img.cofynd.com/images/latest_images_2024/1fd7fe2d5ba650bc37b59285a27a2a27b355bbda.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4d94ec66857053b877cb4086d84fc6f299566c97.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7f4fb7b109fd1cadff5ca6bdd6c0c46bdda64b2b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d429e811eea41195eddb301fe5587c96c0be3c67.webp"
+        "/images/pune/baf771fd0e6aaf.webp",
+        "/images/pune/0be0909cf44d84.webp",
+        "/images/pune/e1bcf9946567b0.webp",
+        "/images/pune/1b2666f6cc9985.webp",
+        "/images/pune/408026fdabb7f4.webp"
       ]
     },
     {
@@ -2483,11 +2483,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/1952b47f70dfb09a734f9be3b4df383f5457e5af.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8f6f26c54ebe3f202228b1e3a6ff24a7fb30d9c2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4daefaf5892734f302c6ea775be2e7f557c3eb3e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/de45e81c7af7c7382a52a27d9df0ff440a38b8b3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5017b03422bb879b6b1eabeb14305259c4a9b4fe.webp"
+        "/images/pune/9618a9f405de84.webp",
+        "/images/pune/265f3e82249d48.webp",
+        "/images/pune/5ee2c68c4740b3.webp",
+        "/images/pune/99cb0a875da95b.webp",
+        "/images/pune/c07ce75446508a.webp"
       ]
     },
     {
@@ -2502,11 +2502,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/a16076bde799ff70cfb9ed44994bdb31626f1850.jpg",
-        "https://img.cofynd.com/images/original/2d4abb4e94c65c4e157d5aa6bb6daa90026ea21c.jpg",
-        "https://img.cofynd.com/images/original/f3d377dd0ca6e06dbaaa305f055f543ac8e15bf5.jpg",
-        "https://img.cofynd.com/images/original/d558ecaab78df13a1cbd058f1d63fff078c1e0c4.jpg",
-        "https://img.cofynd.com/images/original/115e0f16773a44862496a139117d820d2f21cc4b.jpg"
+        "/images/pune/44d233cd290dcb.webp",
+        "/images/pune/a25959f21c195e.webp",
+        "/images/pune/333e98ca360e25.webp",
+        "/images/pune/614d35cc9c6e0c.webp",
+        "/images/pune/621d33311172b4.webp"
       ]
     },
     {
@@ -2521,11 +2521,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹22,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/800f8563e454a64cd599567bfa7718b836dd7765.webp",
-        "https://img.cofynd.com/images/latest_images_2024/be8dd586067e9fad71f14f885311a3df59edcdd3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/09a36f9075809deb592af037d041f3fbabb5221e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/94520e6c657a26032275bae6ec5ecb28c2ec3645.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8fb511efff6c4ac3e675feb33da2fed7bab8fea8.webp"
+        "/images/pune/6340387406f469.webp",
+        "/images/pune/d7c819ff04a4fd.webp",
+        "/images/pune/dd281350d696a5.webp",
+        "/images/pune/213b91a1772af4.webp",
+        "/images/pune/7b8ccd801477b8.webp"
       ]
     }
   ],
@@ -2542,11 +2542,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/a16076bde799ff70cfb9ed44994bdb31626f1850.jpg",
-        "https://img.cofynd.com/images/original/2d4abb4e94c65c4e157d5aa6bb6daa90026ea21c.jpg",
-        "https://img.cofynd.com/images/original/f3d377dd0ca6e06dbaaa305f055f543ac8e15bf5.jpg",
-        "https://img.cofynd.com/images/original/d558ecaab78df13a1cbd058f1d63fff078c1e0c4.jpg",
-        "https://img.cofynd.com/images/original/115e0f16773a44862496a139117d820d2f21cc4b.jpg"
+        "/images/pune/44d233cd290dcb.webp",
+        "/images/pune/a25959f21c195e.webp",
+        "/images/pune/333e98ca360e25.webp",
+        "/images/pune/614d35cc9c6e0c.webp",
+        "/images/pune/621d33311172b4.webp"
       ]
     },
     {
@@ -2561,11 +2561,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹22,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/800f8563e454a64cd599567bfa7718b836dd7765.webp",
-        "https://img.cofynd.com/images/latest_images_2024/be8dd586067e9fad71f14f885311a3df59edcdd3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/09a36f9075809deb592af037d041f3fbabb5221e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/94520e6c657a26032275bae6ec5ecb28c2ec3645.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8fb511efff6c4ac3e675feb33da2fed7bab8fea8.webp"
+        "/images/pune/6340387406f469.webp",
+        "/images/pune/d7c819ff04a4fd.webp",
+        "/images/pune/dd281350d696a5.webp",
+        "/images/pune/213b91a1772af4.webp",
+        "/images/pune/7b8ccd801477b8.webp"
       ]
     },
     {
@@ -2580,11 +2580,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/5e21f76c961fce9729833e73394892bd65e97464.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e67464da4663c76960572745c45f54e6bbcae8cb.webp",
-        "https://img.cofynd.com/images/original/16fddc211a341b4c7a63b728dce7dfd5badf6b17.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/66ae9a0bfca531a56ea0b95746f0f4e43596de31.webp",
-        "https://img.cofynd.com/images/latest_images_2024/35ba5f2e7fb3ecea59578755dfb90e57bfa9f84e.webp"
+        "/images/pune/1fcf55f124501a.webp",
+        "/images/pune/ed7091cb46f6bf.webp",
+        "/images/pune/5fc6bb5c472e28.webp",
+        "/images/pune/1f58d8c5d1d760.webp",
+        "/images/pune/952df31c4667b6.webp"
       ]
     },
     {
@@ -2599,11 +2599,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a4e23f998a00530e1f94d0be23abe8592e97d6d7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/26daa8a5d70286fae70f9a757b5326a207e3a567.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5133abadba90f1956ef5f4ed7b40c2dcf9cc22ca.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0f9c72d6df7e6f5ba5cc51669fffa39bdae5f735.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d1115009669a61c861c0397a5c542d1561574e8f.webp"
+        "/images/pune/15eac98db15c44.webp",
+        "/images/pune/b770b57f9d29c3.webp",
+        "/images/pune/8ab3d6a179dbea.webp",
+        "/images/pune/b21932f451ed6c.webp",
+        "/images/pune/a3dbb4f77451f5.webp"
       ]
     },
     {
@@ -2618,11 +2618,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/eb9dfa7f84cac31d7f2b065da8428152dcd79c37.webp",
-        "https://img.cofynd.com/images/latest_images_2024/1fd7fe2d5ba650bc37b59285a27a2a27b355bbda.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4d94ec66857053b877cb4086d84fc6f299566c97.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7f4fb7b109fd1cadff5ca6bdd6c0c46bdda64b2b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d429e811eea41195eddb301fe5587c96c0be3c67.webp"
+        "/images/pune/baf771fd0e6aaf.webp",
+        "/images/pune/0be0909cf44d84.webp",
+        "/images/pune/e1bcf9946567b0.webp",
+        "/images/pune/1b2666f6cc9985.webp",
+        "/images/pune/408026fdabb7f4.webp"
       ]
     },
     {
@@ -2637,11 +2637,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/1952b47f70dfb09a734f9be3b4df383f5457e5af.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8f6f26c54ebe3f202228b1e3a6ff24a7fb30d9c2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4daefaf5892734f302c6ea775be2e7f557c3eb3e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/de45e81c7af7c7382a52a27d9df0ff440a38b8b3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5017b03422bb879b6b1eabeb14305259c4a9b4fe.webp"
+        "/images/pune/9618a9f405de84.webp",
+        "/images/pune/265f3e82249d48.webp",
+        "/images/pune/5ee2c68c4740b3.webp",
+        "/images/pune/99cb0a875da95b.webp",
+        "/images/pune/c07ce75446508a.webp"
       ]
     },
     {
@@ -2656,10 +2656,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/9dc5d741c498203f7560e04bd0ed278b38544631.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a2d5a44ab6b933bc773cb84ac006aa252f914a5b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2c211a7acced772fe46d723e771d68c2d3cea6fd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7428c8d0f119ddab9ff4ab9eb8e0c74de5e6021a.webp"
+        "/images/pune/e2bb065de2f406.webp",
+        "/images/pune/e61f9556217184.webp",
+        "/images/pune/3b0b3f2a549ebf.webp",
+        "/images/pune/8137837264461c.webp"
       ]
     },
     {
@@ -2674,11 +2674,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/7f20e3d1895beb93c507137eaa87ad096ffda723.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6ec28106e363e5937e4f28e5a32070d3da62578d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b72a3157f1d5303a9b8a503f846555f82934e68c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/30e65dac1c7d1b6701bd80da78c4045b79e132f5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e32570e33813d3af75bb239659b4c3163a5ff480.webp"
+        "/images/pune/4c4069f99a3d16.webp",
+        "/images/pune/a88c90849f57ee.webp",
+        "/images/pune/d408bf3daa0877.webp",
+        "/images/pune/df17847c0c5fb3.webp",
+        "/images/pune/2e139a7e3b7121.webp"
       ]
     },
     {
@@ -2693,11 +2693,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹14,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/604af5c1c79aeff7195e3eff39d2d6e617bef964.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5c2633bade20602cf3c4deca6424249aa6676c72.webp",
-        "https://img.cofynd.com/images/latest_images_2024/15658f4aeea61820f2ee6c4c146167abfa535a06.webp",
-        "https://img.cofynd.com/images/latest_images_2024/008749cc802d8e807d47aaa94299664018cd5967.webp",
-        "https://img.cofynd.com/images/latest_images_2024/febf0e94c59e35a3a8b45c157dcbc16890b0885a.webp"
+        "/images/pune/8a03e0c71e40b0.webp",
+        "/images/pune/4cfd786a3bda4c.webp",
+        "/images/pune/0869b5bd25bacd.webp",
+        "/images/pune/e0f2885ccf2a44.webp",
+        "/images/pune/187a67634eb977.webp"
       ]
     },
     {
@@ -2712,11 +2712,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/903e73d54ec3295f61d3b28615a89c00e42a867b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/00553ba076592f29fbe3b68f34803fdf13d2b5ba.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c8a3ddfacd50bee2a482424edf02312bfef1e529.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6f1299cf7eb59fe508986820585ddfed8ea23fe6.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5c2dfdc9db5e641bea623efb822a47abda4b0e1a.webp"
+        "/images/pune/ba3e7367d221ff.webp",
+        "/images/pune/f5fa28eac9e788.webp",
+        "/images/pune/a73c5c231308e1.webp",
+        "/images/pune/6afea0bca9a6db.webp",
+        "/images/pune/65d103770da66b.webp"
       ]
     }
   ],
@@ -2733,11 +2733,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/8ce013856b6024104155c57e95f914ecdc6a675d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8e1814b31a5a428c90b1aa16934c00c98e3f03b0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0b499e7234f98da7b9e8768902555ab3bb1510cd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e2efbf47de1a27ce0746ec69efa7b30ca348e744.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7e320d7c711d58e7ee7b5a9831a4cf35f2816a45.webp"
+        "/images/pune/a9755a4dbe9c24.webp",
+        "/images/pune/34cf7457cdfd5d.webp",
+        "/images/pune/f8deb2e7d15a3c.webp",
+        "/images/pune/0f3de98fee34ec.webp",
+        "/images/pune/bd0fe9ffae17c2.webp"
       ]
     },
     {
@@ -2752,11 +2752,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/3a10fd7f1bedb1d5ecd272f0bf0d16aa347576e7.jpg",
-        "https://img.cofynd.com/images/original/e1e23064d108590bcb3319e45573bc49a2ceb395.jpg",
-        "https://img.cofynd.com/images/original/c1ca5ce9ec9caf7c6c1d9af4e976032b9e3021e1.jpg",
-        "https://img.cofynd.com/images/original/15e7d560c947c6bc900d3fb1003bfe9c77e398d2.jpg",
-        "https://img.cofynd.com/images/original/26959197d965a409b93036e1f4aab351a977fa27.jpg"
+        "/images/pune/39d116bea43a23.webp",
+        "/images/pune/69fabc432680f1.webp",
+        "/images/pune/0ee2e104195697.webp",
+        "/images/pune/8542b6b5b2ddfa.webp",
+        "/images/pune/bb6f11deb68dc2.webp"
       ]
     },
     {
@@ -2771,10 +2771,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a56c458480e9e7948160cb4b5a75cc749972128f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/17a121e8dc76faa48ed1587bd39c83bae85918d2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/20da51b29df772b7e8f6739076112d855b0894f7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5ab639e6b372917886889378c99795b4e4b7d357.webp"
+        "/images/pune/c355d7156ef82e.webp",
+        "/images/pune/f6dcf6215d8186.webp",
+        "/images/pune/cb772d549eea7f.webp",
+        "/images/pune/7f2fe97c49435c.webp"
       ]
     },
     {
@@ -2789,11 +2789,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/a332625bd31a0c9ac4c72040dfd7455743784a66.jpg",
-        "https://img.cofynd.com/images/original/5ece3eebf18bbf44b6f74411029c2c68a7cf438c.jpg",
-        "https://img.cofynd.com/images/original/9bfcb198f74566878686aaf8394b275662906a8e.jpg",
-        "https://img.cofynd.com/images/original/1c6ec1528dcbcc8ff0683ba3fced75c8705d25fc.jpg",
-        "https://img.cofynd.com/images/original/ee864fd84b6a8c54cad355429958fec57cddde5c.jpg"
+        "/images/pune/063bf0d42718b8.webp",
+        "/images/pune/f3e53feeedf184.webp",
+        "/images/pune/b9c04e5bd66bd8.webp",
+        "/images/pune/d9f05e804e8dd7.webp",
+        "/images/pune/78ba7e8f53782c.webp"
       ]
     },
     {
@@ -2808,11 +2808,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/ad44e20b271b38c5b29718e8d5a9601b467971f2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/70a2f7192407789f1e28e9964f5091312b87a876.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f5d3bfa4290cd5eed717f79403acd80c06891029.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8240d697c9f9ed56d928c3ee7111627b861afe38.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ce4a50c03e8a15cb2bb635eca13eb364d6e12118.webp"
+        "/images/pune/4e3621d0ea19b7.webp",
+        "/images/pune/7db97a64ec4b79.webp",
+        "/images/pune/2345df9023fa45.webp",
+        "/images/pune/999e8c2ee9e3ef.webp",
+        "/images/pune/8724353c8254a9.webp"
       ]
     },
     {
@@ -2827,11 +2827,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/211b8b898ab041af8f2f5ae2318db7b6a7470949.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e991a43662fa571c2a1977c0975ad0c97461e5a6.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2d9e7739decb78af7960b6956ed5b8e94cbd1e82.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2f0f1c4e9925f904ea67539c7445b6ea00b901a5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5db3a9a333c060b19ecd3b2ceba811bb7a55c00f.webp"
+        "/images/pune/36e102022b6889.webp",
+        "/images/pune/ad758377f74c7f.webp",
+        "/images/pune/56c6056671ec40.webp",
+        "/images/pune/00b890f7407993.webp",
+        "/images/pune/ada585187e53d4.webp"
       ]
     },
     {
@@ -2846,10 +2846,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/195f1c8b89a42bdc3f82176029209e8a013d8dc9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/59e1ac0eedf9008357b2dcf04a27da65757c49f5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/476e76ed574c56acd4de943ed8b672cfd8b38f0d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0edf3dd2e682e9a262183185ec0aa044285896ac.webp"
+        "/images/pune/07314f1ad94c2c.webp",
+        "/images/pune/44ad7ce0c364ae.webp",
+        "/images/pune/e23614d4def5e2.webp",
+        "/images/pune/633c37a3532f79.webp"
       ]
     },
     {
@@ -2864,11 +2864,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/45caa3259ec31d3dbbfb0ad8d4a1353e5873cdb4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/75021eebe2e76b723fc15aba635f308473482561.webp",
-        "https://img.cofynd.com/images/latest_images_2024/32333c3aea45553a0733db1dd2cc6d1723e26d82.webp",
-        "https://img.cofynd.com/images/latest_images_2024/921e08dff107f633d044a4a35a3509472ff951ac.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e4291fad74fa50f8f28e2967ad01a327dca81b43.webp"
+        "/images/pune/adaea18906d31a.webp",
+        "/images/pune/53f283fcc7190f.webp",
+        "/images/pune/d10abb3b794568.webp",
+        "/images/pune/e37d2ccf21e843.webp",
+        "/images/pune/dcedad596ee480.webp"
       ]
     },
     {
@@ -2883,10 +2883,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/f1424db42444f8b6a62f588f594c352e5d0ad72e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cb409206a0b378fd158916c34e85aea5f1dac7ee.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4a80ca81d529f233d965d48c442a59eae81aeb8e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/18d01923b21937c81ece74720c4bb548da9e6923.webp"
+        "/images/pune/fa350baa592d42.webp",
+        "/images/pune/f68f71c04e6fdf.webp",
+        "/images/pune/2e4490878a473c.webp",
+        "/images/pune/812525c840f5b1.webp"
       ]
     },
     {
@@ -2901,11 +2901,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a78d38fbe0ad0cf0cf4fad4f4ba8915ba37bc610.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cadcabb6fdef9874e7ea7563a218a5c9179a0468.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4a20fd79a4048122666b1b6c58e3e85fb5f4cd9e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bd032c1a6dda500c0e1734e4e2d714bc5752de97.webp",
-        "https://img.cofynd.com/images/latest_images_2024/333efe0ea8ee872444970549a907d5b5672a554d.webp"
+        "/images/pune/83b7b44b3fbd96.webp",
+        "/images/pune/cfeecbc728125e.webp",
+        "/images/pune/503afc4eeee2e0.webp",
+        "/images/pune/e1a7f32984ce83.webp",
+        "/images/pune/17011658de9b9c.webp"
       ]
     }
   ],
@@ -2922,11 +2922,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/f014b6b07d1d578c4b30eaa1d87633dfb24fdbfc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6599a7e747e2b98191bddc176789553fedeb3df7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/501b4143c0daade1a2a8504da89efca200a5de1b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7990934854cccc27121ee476a22f714e26d131d3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/acee142282a5d947508500e47c6d91b945294a73.webp"
+        "/images/pune/5f2cd3a2bf408a.webp",
+        "/images/pune/2b3632682a2e35.webp",
+        "/images/pune/0e497d38066dfa.webp",
+        "/images/pune/68ded2f330f169.webp",
+        "/images/pune/dfadc8e5c13207.webp"
       ]
     },
     {
@@ -2941,10 +2941,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/fe808308012ed34e26268efec85259f3b62b092f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0d0fbf69f720692aaf10184ff0b947bc8caec729.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d26ee13c1e786dfe45bc1dae11d76ba82477721e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/15c32e8ebd07fcd00a84e8012d05ec57383de042.webp"
+        "/images/pune/8585ab2672d9a8.webp",
+        "/images/pune/fb62343856d411.webp",
+        "/images/pune/d3721f5c5543ca.webp",
+        "/images/pune/ffbdd97bd6a1cd.webp"
       ]
     },
     {
@@ -2959,11 +2959,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/30af2c304245fdb437494efa307bb5c2ebff907c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ebca264701e10baf6ef637dd9b35a17ea6da1653.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5b00ab8c04dbc49ab5a257d8a34b6a5aa86fd4a2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9d00e4ed1405ad9e6a411953e436d04610b5868d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/55ae3b24dbb0fb8ed75b3fc1fd87d1cbcad8e652.webp"
+        "/images/pune/30ec83c009bde5.webp",
+        "/images/pune/cbc63c702af512.webp",
+        "/images/pune/56f79c830b01ea.webp",
+        "/images/pune/ba9096441ff915.webp",
+        "/images/pune/8065684c1b27e0.webp"
       ]
     },
     {
@@ -2978,11 +2978,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/6a2d6ce5db832bf5e10ae7cdb183395e1bf258c9.jpg",
-        "https://img.cofynd.com/images/original/cdc6fcc222be7e4217c0347946389bb7fb09dae3.jpg",
-        "https://img.cofynd.com/images/original/b40580f63ffb1fa709068c7de89842003df58fb6.jpg",
-        "https://img.cofynd.com/images/original/d9c9de21fde512d1abf3c2de44a3ca2c56d75712.jpg",
-        "https://img.cofynd.com/images/original/e06e73593b9ee84db11f0ae4f258b0d337c6db01.jpg"
+        "/images/pune/9b3e7db31eeddc.webp",
+        "/images/pune/ca1c9ae39706ee.webp",
+        "/images/pune/3f32a71e8480af.webp",
+        "/images/pune/af62e89f000a54.webp",
+        "/images/pune/81d9a1c4ab8e30.webp"
       ]
     },
     {
@@ -2997,11 +2997,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/13b1c546d03b7d6be23f5f02d3eda58af747aa28.webp",
-        "https://img.cofynd.com/images/latest_images_2024/36475bb43d9929c58c9a3e3077ccf478a813e925.webp",
-        "https://img.cofynd.com/images/latest_images_2024/27053bf7e53f0857aa37c42b4630c0943b04bf3a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/01669a959ca243a0ace85d5cb3d35ad7a0fa0069.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c67e73ebcf2879dca288e92ffcf56a0cddcdded2.webp"
+        "/images/pune/a4bda9d31a03d7.webp",
+        "/images/pune/d4b35074bb9db5.webp",
+        "/images/pune/f1012b809caf5a.webp",
+        "/images/pune/b2c79c09b9f34f.webp",
+        "/images/pune/da6a34ce9bd194.webp"
       ]
     },
     {
@@ -3016,11 +3016,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/32ef0a19a3c2a59cd0f0a9583f3db8b6f45741f4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ee1efc46e5c811c5f1c1509db951cf20ff81a37f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/269a4069af0cf5ef562b5247b8c912eb7b808e60.webp",
-        "https://img.cofynd.com/images/latest_images_2024/28fed5ebadb1a29806350bde659eec49dd791322.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2be07c465566f8b625d1afb456aef5dc689ba19f.webp"
+        "/images/pune/7865a9b1599224.webp",
+        "/images/pune/24245f74d5d0ab.webp",
+        "/images/pune/2b41ee237b6336.webp",
+        "/images/pune/e62db4d187af17.webp",
+        "/images/pune/6c48231842162e.webp"
       ]
     },
     {
@@ -3035,10 +3035,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/662e3820f86e1605d69047d231eb572ab644d980.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cc924886e92b26cf7e37f27f3a79ab1428307d09.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ed587bd4db40212c663a74dfab1825a05b5fdd7e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/67731cb00c845fff1f7de37893b4dd456276c020.webp"
+        "/images/pune/5cf8170c87a95f.webp",
+        "/images/pune/85d6e6fabdd7c2.webp",
+        "/images/pune/9c43c3990bf58e.webp",
+        "/images/pune/d2b3b3aad52593.webp"
       ]
     },
     {
@@ -3053,11 +3053,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/7cac68ecacd3f6a32407f74844adc4d5b797d1a1.webp",
-        "https://img.cofynd.com/images/original/4484d5dc0e0cc0ab0f9ba4d507d679e2ac72830a.jpg",
-        "https://img.cofynd.com/images/original/205e990674a7cefe548ea801c4e8654b76ba00a8.jpg",
-        "https://img.cofynd.com/images/original/7a47e648e2f8507f22b0bbe17ffba95c038ccc25.jpg",
-        "https://img.cofynd.com/images/original/1cbff71d3df1dc948c372fb25b209191a08e5b86.jpg"
+        "/images/pune/e78f80d23a3400.webp",
+        "/images/pune/3386220df86608.webp",
+        "/images/pune/660e552eb5cc2a.webp",
+        "/images/pune/2e649981d63b56.webp",
+        "/images/pune/a109116210aa37.webp"
       ]
     },
     {
@@ -3072,11 +3072,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/fa9688429eb6f5c7c8c829d3d6459a77ff85471d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5763ca719ab1320015fecef0932760705e7bfd06.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2f082cc66ba871d4389faaac8b9f74818de97ee4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/db3574f251f49a8ac3859e44f7f99c7ff90cc985.webp",
-        "https://img.cofynd.com/images/latest_images_2024/dfd50858233c615952e06d8f209f2e752bcd39f7.webp"
+        "/images/pune/ce63147010a138.webp",
+        "/images/pune/30d3da0bdc0321.webp",
+        "/images/pune/13db28cd330823.webp",
+        "/images/pune/f263f8448b3184.webp",
+        "/images/pune/0d4d314eeae3a0.webp"
       ]
     },
     {
@@ -3091,11 +3091,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/fbf926341143fd97b0df29962e5a54a47dbcf8f8.jpg",
-        "https://img.cofynd.com/images/original/15db7af84400b986b0cd043befb3d6c79295f50c.jpg",
-        "https://img.cofynd.com/images/original/0bb076ef96db49479c8e9b67897f50922e88c90e.jpg",
-        "https://img.cofynd.com/images/original/3a09b79b0dcbb5f7958d9470187c8a27ffdf17ad.jpg",
-        "https://img.cofynd.com/images/original/3b31cf2e8881b77e0d2ef66283cb0775fa123281.jpg"
+        "/images/pune/55cca80a565e17.webp",
+        "/images/pune/5a0447d35a26fc.webp",
+        "/images/pune/c562528e915511.webp",
+        "/images/pune/ce3c858f0bc56e.webp",
+        "/images/pune/9bde7af25a985f.webp"
       ]
     }
   ],
@@ -3112,11 +3112,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/13b1c546d03b7d6be23f5f02d3eda58af747aa28.webp",
-        "https://img.cofynd.com/images/latest_images_2024/36475bb43d9929c58c9a3e3077ccf478a813e925.webp",
-        "https://img.cofynd.com/images/latest_images_2024/27053bf7e53f0857aa37c42b4630c0943b04bf3a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/01669a959ca243a0ace85d5cb3d35ad7a0fa0069.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c67e73ebcf2879dca288e92ffcf56a0cddcdded2.webp"
+        "/images/pune/a4bda9d31a03d7.webp",
+        "/images/pune/d4b35074bb9db5.webp",
+        "/images/pune/f1012b809caf5a.webp",
+        "/images/pune/b2c79c09b9f34f.webp",
+        "/images/pune/da6a34ce9bd194.webp"
       ]
     },
     {
@@ -3131,10 +3131,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/662e3820f86e1605d69047d231eb572ab644d980.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cc924886e92b26cf7e37f27f3a79ab1428307d09.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ed587bd4db40212c663a74dfab1825a05b5fdd7e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/67731cb00c845fff1f7de37893b4dd456276c020.webp"
+        "/images/pune/5cf8170c87a95f.webp",
+        "/images/pune/85d6e6fabdd7c2.webp",
+        "/images/pune/9c43c3990bf58e.webp",
+        "/images/pune/d2b3b3aad52593.webp"
       ]
     },
     {
@@ -3149,11 +3149,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/57422d801aa66e0200a6fd982c6a1d168b0d6275.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ff7969ee32e450a85e87cf6976c71963b4d3dafd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/68038624a7c5bdc74441035f777d55e9bbc6b2c9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c0df3d03571344f92ee79dabddca13a871d33015.webp",
-        "https://img.cofynd.com/images/latest_images_2024/1725970ae15ae2c573b710b0bdef6ec7fbcde234.webp"
+        "/images/pune/895c1cbfbfd6e5.webp",
+        "/images/pune/390eae90790173.webp",
+        "/images/pune/ea2abf3b1d5c80.webp",
+        "/images/pune/0dac5185d36283.webp",
+        "/images/pune/4262d8a8835c58.webp"
       ]
     },
     {
@@ -3168,11 +3168,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹15,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/25544f614e445f6de20e55eb28644e33a04f7ee4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2a8a4caef5e0eff769885d4a2cca70c9b45815a2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/66ec2ccb1166dabbe192c25b56e31f426c77ade7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/70c576585e2c824605936ad8e7673e9c39184ba2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/48f0d77e79a17aeed1cf6cebcdfea9e2e0164a12.webp"
+        "/images/pune/c19a0d6d54fd2e.webp",
+        "/images/pune/6613f87b6b7cf9.webp",
+        "/images/pune/f3167338a33685.webp",
+        "/images/pune/65941c333e7160.webp",
+        "/images/pune/a4a7d65adaea7b.webp"
       ]
     },
     {
@@ -3187,11 +3187,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/804b32e9ba4e48ddfb0507b860e69ae4b151648b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b411986de68ed9d3ba22829582c9ab7b55ce92a7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7185fa21ac43e34d46d64a8184ea21dbfc011100.webp",
-        "https://img.cofynd.com/images/latest_images_2024/75c99a42549db958c07069acd879e75aa5f112ed.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cab9273bb7bf6a368d71604964dcafd5200ffcbe.webp"
+        "/images/pune/cd71891598dbe0.webp",
+        "/images/pune/3f38af53b9943f.webp",
+        "/images/pune/7687db359a6fa4.webp",
+        "/images/pune/9e4c1af2dfe45b.webp",
+        "/images/pune/9ca48f0a1bd389.webp"
       ]
     },
     {
@@ -3206,11 +3206,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/fbf926341143fd97b0df29962e5a54a47dbcf8f8.jpg",
-        "https://img.cofynd.com/images/original/15db7af84400b986b0cd043befb3d6c79295f50c.jpg",
-        "https://img.cofynd.com/images/original/0bb076ef96db49479c8e9b67897f50922e88c90e.jpg",
-        "https://img.cofynd.com/images/original/3a09b79b0dcbb5f7958d9470187c8a27ffdf17ad.jpg",
-        "https://img.cofynd.com/images/original/3b31cf2e8881b77e0d2ef66283cb0775fa123281.jpg"
+        "/images/pune/55cca80a565e17.webp",
+        "/images/pune/5a0447d35a26fc.webp",
+        "/images/pune/c562528e915511.webp",
+        "/images/pune/ce3c858f0bc56e.webp",
+        "/images/pune/9bde7af25a985f.webp"
       ]
     },
     {
@@ -3225,11 +3225,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/6fc05f434d56e23bf27852c127e187de3ac48ba7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bea6aaff077ee13881bcd89ebddce99f61ff1efd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/88355cfe807eb7b3e3e6142ace23b8bd7ba11364.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d8edb79d55d6008b41c960980f3ade4db2174332.webp",
-        "https://img.cofynd.com/images/latest_images_2024/de0bebd83dd3de5bbd3e66125d3983ca2cdc24d4.webp"
+        "/images/pune/b0035164336f21.webp",
+        "/images/pune/992bd001dc0d26.webp",
+        "/images/pune/ca386798a2190d.webp",
+        "/images/pune/f5559f90e59419.webp",
+        "/images/pune/1c682a4f3a0810.webp"
       ]
     },
     {
@@ -3244,11 +3244,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/6a2d6ce5db832bf5e10ae7cdb183395e1bf258c9.jpg",
-        "https://img.cofynd.com/images/original/cdc6fcc222be7e4217c0347946389bb7fb09dae3.jpg",
-        "https://img.cofynd.com/images/original/b40580f63ffb1fa709068c7de89842003df58fb6.jpg",
-        "https://img.cofynd.com/images/original/d9c9de21fde512d1abf3c2de44a3ca2c56d75712.jpg",
-        "https://img.cofynd.com/images/original/e06e73593b9ee84db11f0ae4f258b0d337c6db01.jpg"
+        "/images/pune/9b3e7db31eeddc.webp",
+        "/images/pune/ca1c9ae39706ee.webp",
+        "/images/pune/3f32a71e8480af.webp",
+        "/images/pune/af62e89f000a54.webp",
+        "/images/pune/81d9a1c4ab8e30.webp"
       ]
     },
     {
@@ -3263,11 +3263,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/0bc7a07885199025cd4df17086f680ba67739391.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b0ec9e3e67efe251c56b89119bdac0210a62c19c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/262dbee0e07613a770d3727288051991dbeb365c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0e27ca81d3a7dd12e02afe21df96be4c10978cea.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9cc70128236dd9f7372d9287e3cead2dab97d5fa.webp"
+        "/images/pune/41e3b5ca101ab6.webp",
+        "/images/pune/d459d65108a5e4.webp",
+        "/images/pune/544fcecbd6d3b6.webp",
+        "/images/pune/f5d7804bed497f.webp",
+        "/images/pune/47dfc9f64cc6d7.webp"
       ]
     },
     {
@@ -3282,11 +3282,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/11291db26ff85bbaae02e6a32f7b6898c102bf84.webp",
-        "https://img.cofynd.com/images/latest_images_2024/59e74404c38a90705245cae23d7be0e7b7b21e2f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5dd38c3a0736451d80c762031c8e4b097cf7f617.webp",
-        "https://img.cofynd.com/images/latest_images_2024/14bab5b79e13634a0877bdc64d5bbf1d3b2be99f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cdf6755fdcb0b9a745c6bb58644a8968399396d9.webp"
+        "/images/pune/0f2a742988e801.webp",
+        "/images/pune/096f4bedda9c13.webp",
+        "/images/pune/c83cfb391be051.webp",
+        "/images/pune/e8f4ee9be46c8d.webp",
+        "/images/pune/c4cd0c8cd31de4.webp"
       ]
     }
   ],
@@ -3303,11 +3303,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/6a2d6ce5db832bf5e10ae7cdb183395e1bf258c9.jpg",
-        "https://img.cofynd.com/images/original/cdc6fcc222be7e4217c0347946389bb7fb09dae3.jpg",
-        "https://img.cofynd.com/images/original/b40580f63ffb1fa709068c7de89842003df58fb6.jpg",
-        "https://img.cofynd.com/images/original/d9c9de21fde512d1abf3c2de44a3ca2c56d75712.jpg",
-        "https://img.cofynd.com/images/original/e06e73593b9ee84db11f0ae4f258b0d337c6db01.jpg"
+        "/images/pune/9b3e7db31eeddc.webp",
+        "/images/pune/ca1c9ae39706ee.webp",
+        "/images/pune/3f32a71e8480af.webp",
+        "/images/pune/af62e89f000a54.webp",
+        "/images/pune/81d9a1c4ab8e30.webp"
       ]
     },
     {
@@ -3322,11 +3322,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/fa9688429eb6f5c7c8c829d3d6459a77ff85471d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5763ca719ab1320015fecef0932760705e7bfd06.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2f082cc66ba871d4389faaac8b9f74818de97ee4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/db3574f251f49a8ac3859e44f7f99c7ff90cc985.webp",
-        "https://img.cofynd.com/images/latest_images_2024/dfd50858233c615952e06d8f209f2e752bcd39f7.webp"
+        "/images/pune/ce63147010a138.webp",
+        "/images/pune/30d3da0bdc0321.webp",
+        "/images/pune/13db28cd330823.webp",
+        "/images/pune/f263f8448b3184.webp",
+        "/images/pune/0d4d314eeae3a0.webp"
       ]
     },
     {
@@ -3341,10 +3341,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/fe808308012ed34e26268efec85259f3b62b092f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0d0fbf69f720692aaf10184ff0b947bc8caec729.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d26ee13c1e786dfe45bc1dae11d76ba82477721e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/15c32e8ebd07fcd00a84e8012d05ec57383de042.webp"
+        "/images/pune/8585ab2672d9a8.webp",
+        "/images/pune/fb62343856d411.webp",
+        "/images/pune/d3721f5c5543ca.webp",
+        "/images/pune/ffbdd97bd6a1cd.webp"
       ]
     },
     {
@@ -3359,11 +3359,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/30af2c304245fdb437494efa307bb5c2ebff907c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ebca264701e10baf6ef637dd9b35a17ea6da1653.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5b00ab8c04dbc49ab5a257d8a34b6a5aa86fd4a2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9d00e4ed1405ad9e6a411953e436d04610b5868d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/55ae3b24dbb0fb8ed75b3fc1fd87d1cbcad8e652.webp"
+        "/images/pune/30ec83c009bde5.webp",
+        "/images/pune/cbc63c702af512.webp",
+        "/images/pune/56f79c830b01ea.webp",
+        "/images/pune/ba9096441ff915.webp",
+        "/images/pune/8065684c1b27e0.webp"
       ]
     },
     {
@@ -3378,11 +3378,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/13b1c546d03b7d6be23f5f02d3eda58af747aa28.webp",
-        "https://img.cofynd.com/images/latest_images_2024/36475bb43d9929c58c9a3e3077ccf478a813e925.webp",
-        "https://img.cofynd.com/images/latest_images_2024/27053bf7e53f0857aa37c42b4630c0943b04bf3a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/01669a959ca243a0ace85d5cb3d35ad7a0fa0069.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c67e73ebcf2879dca288e92ffcf56a0cddcdded2.webp"
+        "/images/pune/a4bda9d31a03d7.webp",
+        "/images/pune/d4b35074bb9db5.webp",
+        "/images/pune/f1012b809caf5a.webp",
+        "/images/pune/b2c79c09b9f34f.webp",
+        "/images/pune/da6a34ce9bd194.webp"
       ]
     },
     {
@@ -3397,11 +3397,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/201832e933dceb27eca847ecb0ab985c0a523123.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f958e6462f64871243953ec4188180b7916964e3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/07f5854f28ec6d447a35f49993b316f8cbfb6359.webp",
-        "https://img.cofynd.com/images/latest_images_2024/844c255f8c6429752e6772208d8668dfc8e41274.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e698a2b903850d8952b9f34674faf4f1d3f35dcf.webp"
+        "/images/pune/a63d6fb5ed6858.webp",
+        "/images/pune/5e8c3724cef130.webp",
+        "/images/pune/0ded60973a4c23.webp",
+        "/images/pune/d783cf4465758b.webp",
+        "/images/pune/2404c29551a21f.webp"
       ]
     },
     {
@@ -3416,10 +3416,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/662e3820f86e1605d69047d231eb572ab644d980.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cc924886e92b26cf7e37f27f3a79ab1428307d09.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ed587bd4db40212c663a74dfab1825a05b5fdd7e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/67731cb00c845fff1f7de37893b4dd456276c020.webp"
+        "/images/pune/5cf8170c87a95f.webp",
+        "/images/pune/85d6e6fabdd7c2.webp",
+        "/images/pune/9c43c3990bf58e.webp",
+        "/images/pune/d2b3b3aad52593.webp"
       ]
     },
     {
@@ -3434,11 +3434,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹15,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/25544f614e445f6de20e55eb28644e33a04f7ee4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2a8a4caef5e0eff769885d4a2cca70c9b45815a2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/66ec2ccb1166dabbe192c25b56e31f426c77ade7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/70c576585e2c824605936ad8e7673e9c39184ba2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/48f0d77e79a17aeed1cf6cebcdfea9e2e0164a12.webp"
+        "/images/pune/c19a0d6d54fd2e.webp",
+        "/images/pune/6613f87b6b7cf9.webp",
+        "/images/pune/f3167338a33685.webp",
+        "/images/pune/65941c333e7160.webp",
+        "/images/pune/a4a7d65adaea7b.webp"
       ]
     },
     {
@@ -3453,11 +3453,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/804b32e9ba4e48ddfb0507b860e69ae4b151648b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b411986de68ed9d3ba22829582c9ab7b55ce92a7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7185fa21ac43e34d46d64a8184ea21dbfc011100.webp",
-        "https://img.cofynd.com/images/latest_images_2024/75c99a42549db958c07069acd879e75aa5f112ed.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cab9273bb7bf6a368d71604964dcafd5200ffcbe.webp"
+        "/images/pune/cd71891598dbe0.webp",
+        "/images/pune/3f38af53b9943f.webp",
+        "/images/pune/7687db359a6fa4.webp",
+        "/images/pune/9e4c1af2dfe45b.webp",
+        "/images/pune/9ca48f0a1bd389.webp"
       ]
     },
     {
@@ -3472,11 +3472,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/57422d801aa66e0200a6fd982c6a1d168b0d6275.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ff7969ee32e450a85e87cf6976c71963b4d3dafd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/68038624a7c5bdc74441035f777d55e9bbc6b2c9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c0df3d03571344f92ee79dabddca13a871d33015.webp",
-        "https://img.cofynd.com/images/latest_images_2024/1725970ae15ae2c573b710b0bdef6ec7fbcde234.webp"
+        "/images/pune/895c1cbfbfd6e5.webp",
+        "/images/pune/390eae90790173.webp",
+        "/images/pune/ea2abf3b1d5c80.webp",
+        "/images/pune/0dac5185d36283.webp",
+        "/images/pune/4262d8a8835c58.webp"
       ]
     }
   ],
@@ -3493,11 +3493,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/95fab10176feeb8c1582592e681b165f45d2078f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/eed15866008aac7b019ca665de5e1288d134a2aa.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e79274eb294face92d52517d40c60bf2ce6aebde.webp",
-        "https://img.cofynd.com/images/latest_images_2024/257e7838d5ecd76899b5aa07882c06d8be9a1aea.webp",
-        "https://img.cofynd.com/images/latest_images_2024/badddc2ec7c34c920dfa563e34dc9b9b7b95dabe.webp"
+        "/images/pune/6877ad46358b78.webp",
+        "/images/pune/8a5ba8e20c3e45.webp",
+        "/images/pune/8c04bba185d3e4.webp",
+        "/images/pune/7d1680bd628a9a.webp",
+        "/images/pune/d18051a8398dd3.webp"
       ]
     },
     {
@@ -3512,11 +3512,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/2bfa1bc3232147a4fd239310f16932190aa00ac1.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8110cd399ca2809d231cfa01d2441cceb9706975.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8dabf8a3d8e1059fecfe892c993b4b8a072ef461.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bce71136270eaeff908bf9d9f11a96efb6ff439e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9ec128c4dc2005bb93d16ff548907d8e1e549be0.webp"
+        "/images/pune/ef0291d06a98ab.webp",
+        "/images/pune/b10629af9bf6bc.webp",
+        "/images/pune/d9fa7dba7523d3.webp",
+        "/images/pune/b5f289c93c9439.webp",
+        "/images/pune/c80c1b4c50d43e.webp"
       ]
     },
     {
@@ -3531,11 +3531,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/8ce013856b6024104155c57e95f914ecdc6a675d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8e1814b31a5a428c90b1aa16934c00c98e3f03b0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0b499e7234f98da7b9e8768902555ab3bb1510cd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e2efbf47de1a27ce0746ec69efa7b30ca348e744.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7e320d7c711d58e7ee7b5a9831a4cf35f2816a45.webp"
+        "/images/pune/a9755a4dbe9c24.webp",
+        "/images/pune/34cf7457cdfd5d.webp",
+        "/images/pune/f8deb2e7d15a3c.webp",
+        "/images/pune/0f3de98fee34ec.webp",
+        "/images/pune/bd0fe9ffae17c2.webp"
       ]
     },
     {
@@ -3550,9 +3550,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/2ea7d07f51cd08cdd53f7e6ec1d8132f6d7755e3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b1057278a2c9eba28af65ed5ef1e357ab32e0c78.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9340221e4348fae5ec705fe960a057ca42d94818.webp"
+        "/images/pune/c8eb4f596292dd.webp",
+        "/images/pune/79c9b63c90101f.webp",
+        "/images/pune/fffbc302d8adf6.webp"
       ]
     },
     {
@@ -3567,10 +3567,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/d05ac68e752d48d18a9548d8cb836b81fd95c18a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/42e061a664661b8837b419f2e31407d72d806e20.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5176199e84c881a6da33330f0648e84ee0c8263b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ba1da479c668bcde77de2e6da807cc5bfc0c6fdf.webp"
+        "/images/pune/45b2a839e4ae51.webp",
+        "/images/pune/acf80a4f08ee87.webp",
+        "/images/pune/edd2ddb15600bd.webp",
+        "/images/pune/8d1dcfef72305a.webp"
       ]
     },
     {
@@ -3585,11 +3585,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/f809998409e326eec1589237d62fec35a0f5bff5.jpg",
-        "https://img.cofynd.com/images/original/f2c386881e1c1ffb15fec004a116835ec12d7e03.jpg",
-        "https://img.cofynd.com/images/original/67db7677286bc5d9920525e826712bc117d9fd36.jpg",
-        "https://img.cofynd.com/images/original/f3301766c8ef599ab9fccf4e79d8ffb05607f8cb.jpg",
-        "https://img.cofynd.com/images/original/bf82d800a2cc9ddc0818624e1675bb69056ff64e.jpg"
+        "/images/pune/3934760e1a5a27.webp",
+        "/images/pune/9f21fd6dd06926.webp",
+        "/images/pune/afbec7ee6c54fb.webp",
+        "/images/pune/4e98b881829cb4.webp",
+        "/images/pune/9f79c6c7142391.webp"
       ]
     },
     {
@@ -3604,11 +3604,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/108e44d3d4995d298f0079d63cb29506636e32cd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5a0c5088f1a3fcd2e21f0b4f8e474bb596ed415b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/643d8a9679b0672534f839ba039c9bf127eb0296.webp",
-        "https://img.cofynd.com/images/latest_images_2024/305b6bd07971b47555e2b79b65cae51810a9bf43.webp",
-        "https://img.cofynd.com/images/latest_images_2024/981f5da85f450667c290067fdb7cc47658012289.webp"
+        "/images/pune/b26d2450ca3dd3.webp",
+        "/images/pune/91e1ba0bcf45bb.webp",
+        "/images/pune/5e827ce2a0a99b.webp",
+        "/images/pune/a6b29e812031c2.webp",
+        "/images/pune/4c680c32fc7cee.webp"
       ]
     },
     {
@@ -3623,11 +3623,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/31fd493b5fab163f9a2d8bddeedf1a1e17a1d885.webp",
-        "https://img.cofynd.com/images/latest_images_2024/448660eb3e7510de6808dfa2128570e3bc29b381.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bbfe22c34e2dfa71e940a05190c8e8ded20db2e6.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f9281528475c492bf1ed563de855b052d4bd7209.webp",
-        "https://img.cofynd.com/images/original/66e97384b3e8fff86453c74021b59ee823bed78a.jpg"
+        "/images/pune/1c65d8d4a086b2.webp",
+        "/images/pune/e95cde28b3447d.webp",
+        "/images/pune/9eb885b2a0ffd7.webp",
+        "/images/pune/2c56b3b782ceff.webp",
+        "/images/pune/819cbce7b3c6fb.webp"
       ]
     },
     {
@@ -3642,11 +3642,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/416042ba0670ffdc14a90c1b703e8d74d3a1898f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/604a92f54abd499469b83ec493b75005e4ef2edc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2793ac69d03daa635d6d65f231f183ab45ece894.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7ef6faeab4bf7be24db4493b03a5c6813043a62f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7e54f22dd07e39e40c4dd21bc597e63c91dd04f8.webp"
+        "/images/pune/0297b99ed39dc7.webp",
+        "/images/pune/7d744df1c0f87a.webp",
+        "/images/pune/ac5c1c39862fac.webp",
+        "/images/pune/af31c1da025021.webp",
+        "/images/pune/ca408a429fc641.webp"
       ]
     },
     {
@@ -3661,11 +3661,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/956b4f48c69755a7303803dad89b233595fb7ec5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9be805c73253837d17f48a683d66069a70ed9b93.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2ebb14486e75f9406c545315352fefd4069963c3.webp",
-        "https://img.cofynd.com/images/original/7258eaa0c58d5ce56e019fc1a8bd55794a98bc5b.jpg",
-        "https://img.cofynd.com/images/original/b8b66cdb907fa9ab1469d1b6f6ee28b15bfd42a4.jpg"
+        "/images/pune/93866d260ce16e.webp",
+        "/images/pune/deb0b4f618355e.webp",
+        "/images/pune/70b6171fd89a91.webp",
+        "/images/pune/7744e0c06338ee.webp",
+        "/images/pune/af79591d1347aa.webp"
       ]
     }
   ],
@@ -3682,11 +3682,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/a4eadf8723bbf934307a585ce3a10b87ba80d475.jpg",
-        "https://img.cofynd.com/images/original/cba23fbff5fb9fc8ddd441d8a25f68e8efa1c76b.jpg",
-        "https://img.cofynd.com/images/original/63e2171239c540d2745f634c1f73a3198526040a.jpg",
-        "https://img.cofynd.com/images/original/2851d6fa3bd6909bca06fc26da49b5cf1cede2ad.jpg",
-        "https://img.cofynd.com/images/original/834fc89f0327b7d9559b17cea07807f9af45fe0e.jpg"
+        "/images/pune/410ed11b919ca0.webp",
+        "/images/pune/e680846d346e66.webp",
+        "/images/pune/48935891aaeddb.webp",
+        "/images/pune/154111115dc178.webp",
+        "/images/pune/aab5de10b69266.webp"
       ]
     },
     {
@@ -3701,11 +3701,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/8aedd18ca1ff6255b53489882f554edc5130222f.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/442086af126bdd0c328cb6245488c764b416206e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0811625ac72ae16b47a808deb4d690e1326be9e5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0122f4bdab658ac641e4f348c84f18f4e2863a0d.webp",
-        "https://img.cofynd.com/images/original/0b7358b353d6a791efd3be1458c65b9c123bc641.jpg"
+        "/images/pune/8ca7d401f8deb9.webp",
+        "/images/pune/b1f5a4e03bdc95.webp",
+        "/images/pune/181c3429188b7d.webp",
+        "/images/pune/f7686755f8cf92.webp",
+        "/images/pune/829a2afe81fb03.webp"
       ]
     },
     {
@@ -3720,11 +3720,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/f8d9606998e1218be2aa1030247812464c493f97.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bcf0e4102586aa23bb44d6af54386db649718b0c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/05b157165e6162161e531bdc80f9d6bee47e9f5d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d14417a9e9e3000ce903455e6ea476a4fd8c0aa0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b0181c4858f43a20fb6ffc5a06bde2d5f18945aa.webp"
+        "/images/pune/171f43bf6eab1a.webp",
+        "/images/pune/95ea63c7439330.webp",
+        "/images/pune/4deacc823fff37.webp",
+        "/images/pune/05fe00382b19ec.webp",
+        "/images/pune/33ce2567d43094.webp"
       ]
     },
     {
@@ -3739,11 +3739,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/453517e0876c65ea4a62c8d1318c1b7dedfc7c53.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6e137c7db89e473b6778f254f745fca51329edfc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/1384430ff2802e34f62b44b76eb77911154c3cf8.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e6c1cc2b4e270d856aff8fe6ffd750c29f0b55a7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/20943c11643c36249ca86ec2927848b5d1c47e99.webp"
+        "/images/pune/1e9ef19364c662.webp",
+        "/images/pune/4d388e663d3abf.webp",
+        "/images/pune/b0968bb614a135.webp",
+        "/images/pune/d25210023f5a2b.webp",
+        "/images/pune/68930cf7aed6e3.webp"
       ]
     },
     {
@@ -3758,11 +3758,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/1a1f839cf4c05033dc74a42ae655c33970fbb963.jpg",
-        "https://img.cofynd.com/images/original/98bb398c0966ce05ca1cc393890b988eab0fc4e2.jpg",
-        "https://img.cofynd.com/images/original/0581d92508cfe08e4654e2c1af8c5ce5dcb8cb6e.jpg",
-        "https://img.cofynd.com/images/original/37b2ec0b474f8068a5a8dd5423d2e93db167eab6.jpg",
-        "https://img.cofynd.com/images/original/506fa44c3407bf5768a9ab7ba1ccb2827786c1b0.jpg"
+        "/images/pune/1f2841204b460f.webp",
+        "/images/pune/113281547ddc56.webp",
+        "/images/pune/c556beec60e215.webp",
+        "/images/pune/29580338463633.webp",
+        "/images/pune/328fc7d9154220.webp"
       ]
     },
     {
@@ -3777,11 +3777,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/1057f599d06bddada36762050ec7d9e4ebaba1af.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5a4c4b22dfd821b9aae2e13d96744778c5e3991b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6f30108074aa2d4bab42872376941e98ecb06321.webp",
-        "https://img.cofynd.com/images/latest_images_2024/dc04579ca0b7cf7ff680c3be44b73a51463c40e9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/1ad83aac01cfd6c70d3e50aa7eddf42c00ce9e8c.webp"
+        "/images/pune/34459653bea80f.webp",
+        "/images/pune/d7a1c3cb598cd8.webp",
+        "/images/pune/dc80c5936551df.webp",
+        "/images/pune/4761af925780f5.webp",
+        "/images/pune/9d73c6dd849873.webp"
       ]
     },
     {
@@ -3796,11 +3796,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/9840e6d189d87b2620436e83dbd6f77e2a9ada35.webp",
-        "https://img.cofynd.com/images/latest_images_2024/13d67c412a67bf7a11287aa0a9fe7edc4997e5b7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/559aff9aa39164c1a30e8c4dc552503dbc4d7be8.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d2a19b698c8a35fcf6c163c2512d95d1ed91a91f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2f61df5375f16ad9b5d27d8a5afc97c5aa8607c6.webp"
+        "/images/pune/08836ee6a07b2d.webp",
+        "/images/pune/36b5f98f850867.webp",
+        "/images/pune/b2bc52fca421a3.webp",
+        "/images/pune/237c5e66cb3227.webp",
+        "/images/pune/664cde15793023.webp"
       ]
     },
     {
@@ -3815,11 +3815,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,200 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/54cb1bf58553dedf6708c2e5e0f917b5d00b1c17.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2e17cf37176194d28f07db5eae5d0c71cb1db5de.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9c30a88110350adef969d872838b15c625b2dc90.webp",
-        "https://img.cofynd.com/images/latest_images_2024/1387d618963b6741df60c64483297d764204863d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b976eea70a1337cf50658510554f881856d8aa63.webp"
+        "/images/pune/a6a27e182a0e0f.webp",
+        "/images/pune/72128d04313e8e.webp",
+        "/images/pune/c611c6a80553a8.webp",
+        "/images/pune/85194b54f94d11.webp",
+        "/images/pune/57a03f7ac54c31.webp"
       ]
     },
     {
@@ -3834,11 +3834,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/cd0618a718f4279b30b806ea42d0f0538386f193.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ae089b7ca608b713e7164ab8b9aae9a56f314d93.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ab2b84cb2767391d329a1f317c9abe66948a9172.webp",
-        "https://img.cofynd.com/images/latest_images_2024/df3760d2440e4a576e8ef511ea670410b580d52b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/852410bf19a78735900b092fe6e803baf92482cc.webp"
+        "/images/pune/e25b572366b560.webp",
+        "/images/pune/a53773c44c3eef.webp",
+        "/images/pune/68645bbdaf10cf.webp",
+        "/images/pune/2d9ea2f008e857.webp",
+        "/images/pune/a7733a32640689.webp"
       ]
     },
     {
@@ -3853,11 +3853,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/d6c50606af788441c67607f2cd983cde1d084067.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d7f629a674bed4c42fcb285b41eb202790cf00cb.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9d6d1e28e1ecf3366199a2e9dec47fe64a8ccb22.webp",
-        "https://img.cofynd.com/images/latest_images_2024/51ee565b91eea36c875c7ddf996652b81ba22d8b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e89e966b44b61287d86815d0a73a1f46bbca9641.webp"
+        "/images/pune/43c245647e4ee4.webp",
+        "/images/pune/97dbcd9539861d.webp",
+        "/images/pune/15275659501807.webp",
+        "/images/pune/9bb821d832555d.webp",
+        "/images/pune/1143e07e6c87fe.webp"
       ]
     }
   ],
@@ -3874,11 +3874,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/7cac68ecacd3f6a32407f74844adc4d5b797d1a1.webp",
-        "https://img.cofynd.com/images/original/4484d5dc0e0cc0ab0f9ba4d507d679e2ac72830a.jpg",
-        "https://img.cofynd.com/images/original/205e990674a7cefe548ea801c4e8654b76ba00a8.jpg",
-        "https://img.cofynd.com/images/original/7a47e648e2f8507f22b0bbe17ffba95c038ccc25.jpg",
-        "https://img.cofynd.com/images/original/1cbff71d3df1dc948c372fb25b209191a08e5b86.jpg"
+        "/images/pune/e78f80d23a3400.webp",
+        "/images/pune/3386220df86608.webp",
+        "/images/pune/660e552eb5cc2a.webp",
+        "/images/pune/2e649981d63b56.webp",
+        "/images/pune/a109116210aa37.webp"
       ]
     },
     {
@@ -3893,11 +3893,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a69450c10e57dd1527932d3a94e44e172236765f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6cebf72f29d7faac65a5204af733d16e3f335e66.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d46fc9d580da0ae277edc9430d9234e395cdb961.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4f906129fc19084e952849d33f5bbd29d844f076.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b436a2d3ce71be6cf994d32e3487c4e02dc0b644.webp"
+        "/images/pune/8c599a5e4ad6bc.webp",
+        "/images/pune/690ae44c98182a.webp",
+        "/images/pune/1ad5cb42cc1ee9.webp",
+        "/images/pune/a6ccbd1f8c8c55.webp",
+        "/images/pune/28a2bc3c93bea1.webp"
       ]
     },
     {
@@ -3912,11 +3912,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/32ef0a19a3c2a59cd0f0a9583f3db8b6f45741f4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ee1efc46e5c811c5f1c1509db951cf20ff81a37f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/269a4069af0cf5ef562b5247b8c912eb7b808e60.webp",
-        "https://img.cofynd.com/images/latest_images_2024/28fed5ebadb1a29806350bde659eec49dd791322.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2be07c465566f8b625d1afb456aef5dc689ba19f.webp"
+        "/images/pune/7865a9b1599224.webp",
+        "/images/pune/24245f74d5d0ab.webp",
+        "/images/pune/2b41ee237b6336.webp",
+        "/images/pune/e62db4d187af17.webp",
+        "/images/pune/6c48231842162e.webp"
       ]
     },
     {
@@ -3931,11 +3931,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/fbf926341143fd97b0df29962e5a54a47dbcf8f8.jpg",
-        "https://img.cofynd.com/images/original/15db7af84400b986b0cd043befb3d6c79295f50c.jpg",
-        "https://img.cofynd.com/images/original/0bb076ef96db49479c8e9b67897f50922e88c90e.jpg",
-        "https://img.cofynd.com/images/original/3a09b79b0dcbb5f7958d9470187c8a27ffdf17ad.jpg",
-        "https://img.cofynd.com/images/original/3b31cf2e8881b77e0d2ef66283cb0775fa123281.jpg"
+        "/images/pune/55cca80a565e17.webp",
+        "/images/pune/5a0447d35a26fc.webp",
+        "/images/pune/c562528e915511.webp",
+        "/images/pune/ce3c858f0bc56e.webp",
+        "/images/pune/9bde7af25a985f.webp"
       ]
     },
     {
@@ -3950,11 +3950,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/30af2c304245fdb437494efa307bb5c2ebff907c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ebca264701e10baf6ef637dd9b35a17ea6da1653.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5b00ab8c04dbc49ab5a257d8a34b6a5aa86fd4a2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9d00e4ed1405ad9e6a411953e436d04610b5868d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/55ae3b24dbb0fb8ed75b3fc1fd87d1cbcad8e652.webp"
+        "/images/pune/30ec83c009bde5.webp",
+        "/images/pune/cbc63c702af512.webp",
+        "/images/pune/56f79c830b01ea.webp",
+        "/images/pune/ba9096441ff915.webp",
+        "/images/pune/8065684c1b27e0.webp"
       ]
     },
     {
@@ -3969,11 +3969,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/7f5741db7a68d8fdea858bda92cba9cd37b89814.jpg",
-        "https://img.cofynd.com/images/original/83fdd16c008a520c82723ad290e25631b81c686f.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/a60ed78ba0410a0f1082bcb572f37dc6386047aa.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b1a41a6860333155139ecc9cbf46b994727720d8.webp",
-        "https://img.cofynd.com/images/original/5f7324a00fd749c9b0ad758d47edfd5d580def38.jpg"
+        "/images/pune/0d24ee3be80167.webp",
+        "/images/pune/78da760568da97.webp",
+        "/images/pune/4508713d11977d.webp",
+        "/images/pune/9de083661ef28c.webp",
+        "/images/pune/c071418fe3e015.webp"
       ]
     },
     {
@@ -3988,11 +3988,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/6de1873136597c9d902303f67f38b8405e96a881.webp",
-        "https://img.cofynd.com/images/latest_images_2024/de0de61c4ea23a79c9cd1bfb4072420ead3911fa.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f98b9d07c518e699117dc085adb6f7482a09ac9d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a05dfdcce253ff13a2cde2ad2476c01a4febae45.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ed5611c4ba185762ae4406e2b95ecefe9ff48a02.webp"
+        "/images/pune/46e217657504a5.webp",
+        "/images/pune/ce6039e0ba2cca.webp",
+        "/images/pune/da9bc5a9e04621.webp",
+        "/images/pune/4a11a703321fb2.webp",
+        "/images/pune/fe55597f214cc8.webp"
       ]
     },
     {
@@ -4007,11 +4007,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/f8d9606998e1218be2aa1030247812464c493f97.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bcf0e4102586aa23bb44d6af54386db649718b0c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/05b157165e6162161e531bdc80f9d6bee47e9f5d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d14417a9e9e3000ce903455e6ea476a4fd8c0aa0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b0181c4858f43a20fb6ffc5a06bde2d5f18945aa.webp"
+        "/images/pune/171f43bf6eab1a.webp",
+        "/images/pune/95ea63c7439330.webp",
+        "/images/pune/4deacc823fff37.webp",
+        "/images/pune/05fe00382b19ec.webp",
+        "/images/pune/33ce2567d43094.webp"
       ]
     },
     {
@@ -4026,11 +4026,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/1a1f839cf4c05033dc74a42ae655c33970fbb963.jpg",
-        "https://img.cofynd.com/images/original/98bb398c0966ce05ca1cc393890b988eab0fc4e2.jpg",
-        "https://img.cofynd.com/images/original/0581d92508cfe08e4654e2c1af8c5ce5dcb8cb6e.jpg",
-        "https://img.cofynd.com/images/original/37b2ec0b474f8068a5a8dd5423d2e93db167eab6.jpg",
-        "https://img.cofynd.com/images/original/506fa44c3407bf5768a9ab7ba1ccb2827786c1b0.jpg"
+        "/images/pune/1f2841204b460f.webp",
+        "/images/pune/113281547ddc56.webp",
+        "/images/pune/c556beec60e215.webp",
+        "/images/pune/29580338463633.webp",
+        "/images/pune/328fc7d9154220.webp"
       ]
     },
     {
@@ -4045,10 +4045,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/662e3820f86e1605d69047d231eb572ab644d980.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cc924886e92b26cf7e37f27f3a79ab1428307d09.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ed587bd4db40212c663a74dfab1825a05b5fdd7e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/67731cb00c845fff1f7de37893b4dd456276c020.webp"
+        "/images/pune/5cf8170c87a95f.webp",
+        "/images/pune/85d6e6fabdd7c2.webp",
+        "/images/pune/9c43c3990bf58e.webp",
+        "/images/pune/d2b3b3aad52593.webp"
       ]
     }
   ],
@@ -4065,10 +4065,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/f1424db42444f8b6a62f588f594c352e5d0ad72e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cb409206a0b378fd158916c34e85aea5f1dac7ee.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4a80ca81d529f233d965d48c442a59eae81aeb8e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/18d01923b21937c81ece74720c4bb548da9e6923.webp"
+        "/images/pune/fa350baa592d42.webp",
+        "/images/pune/f68f71c04e6fdf.webp",
+        "/images/pune/2e4490878a473c.webp",
+        "/images/pune/812525c840f5b1.webp"
       ]
     },
     {
@@ -4083,11 +4083,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/45caa3259ec31d3dbbfb0ad8d4a1353e5873cdb4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/75021eebe2e76b723fc15aba635f308473482561.webp",
-        "https://img.cofynd.com/images/latest_images_2024/32333c3aea45553a0733db1dd2cc6d1723e26d82.webp",
-        "https://img.cofynd.com/images/latest_images_2024/921e08dff107f633d044a4a35a3509472ff951ac.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e4291fad74fa50f8f28e2967ad01a327dca81b43.webp"
+        "/images/pune/adaea18906d31a.webp",
+        "/images/pune/53f283fcc7190f.webp",
+        "/images/pune/d10abb3b794568.webp",
+        "/images/pune/e37d2ccf21e843.webp",
+        "/images/pune/dcedad596ee480.webp"
       ]
     },
     {
@@ -4102,11 +4102,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹11,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/7509321ccf2e376f29fd26e40500c9eba3e388fd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e331596c7ee0850781930b626a620b53781f3c66.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b725d8b0fa21c12100a41a5ae3c49e1cb5ef1c0a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/1e28b172d4d92fcce71a6e48ecc3a0358afca3e0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/66f3f6edafa6b217a8efa022f1889d05e480f562.webp"
+        "/images/pune/fe76f248b110d4.webp",
+        "/images/pune/666b9cfcc9005b.webp",
+        "/images/pune/da8f4c7b6aef46.webp",
+        "/images/pune/16a36d3295937b.webp",
+        "/images/pune/20f8ed874d11d3.webp"
       ]
     },
     {
@@ -4121,11 +4121,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/ad44e20b271b38c5b29718e8d5a9601b467971f2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/70a2f7192407789f1e28e9964f5091312b87a876.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f5d3bfa4290cd5eed717f79403acd80c06891029.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8240d697c9f9ed56d928c3ee7111627b861afe38.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ce4a50c03e8a15cb2bb635eca13eb364d6e12118.webp"
+        "/images/pune/4e3621d0ea19b7.webp",
+        "/images/pune/7db97a64ec4b79.webp",
+        "/images/pune/2345df9023fa45.webp",
+        "/images/pune/999e8c2ee9e3ef.webp",
+        "/images/pune/8724353c8254a9.webp"
       ]
     },
     {
@@ -4140,10 +4140,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/195f1c8b89a42bdc3f82176029209e8a013d8dc9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/59e1ac0eedf9008357b2dcf04a27da65757c49f5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/476e76ed574c56acd4de943ed8b672cfd8b38f0d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0edf3dd2e682e9a262183185ec0aa044285896ac.webp"
+        "/images/pune/07314f1ad94c2c.webp",
+        "/images/pune/44ad7ce0c364ae.webp",
+        "/images/pune/e23614d4def5e2.webp",
+        "/images/pune/633c37a3532f79.webp"
       ]
     },
     {
@@ -4158,11 +4158,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a78d38fbe0ad0cf0cf4fad4f4ba8915ba37bc610.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cadcabb6fdef9874e7ea7563a218a5c9179a0468.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4a20fd79a4048122666b1b6c58e3e85fb5f4cd9e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bd032c1a6dda500c0e1734e4e2d714bc5752de97.webp",
-        "https://img.cofynd.com/images/latest_images_2024/333efe0ea8ee872444970549a907d5b5672a554d.webp"
+        "/images/pune/83b7b44b3fbd96.webp",
+        "/images/pune/cfeecbc728125e.webp",
+        "/images/pune/503afc4eeee2e0.webp",
+        "/images/pune/e1a7f32984ce83.webp",
+        "/images/pune/17011658de9b9c.webp"
       ]
     },
     {
@@ -4177,11 +4177,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a4e23f998a00530e1f94d0be23abe8592e97d6d7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/26daa8a5d70286fae70f9a757b5326a207e3a567.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5133abadba90f1956ef5f4ed7b40c2dcf9cc22ca.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0f9c72d6df7e6f5ba5cc51669fffa39bdae5f735.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d1115009669a61c861c0397a5c542d1561574e8f.webp"
+        "/images/pune/15eac98db15c44.webp",
+        "/images/pune/b770b57f9d29c3.webp",
+        "/images/pune/8ab3d6a179dbea.webp",
+        "/images/pune/b21932f451ed6c.webp",
+        "/images/pune/a3dbb4f77451f5.webp"
       ]
     },
     {
@@ -4196,11 +4196,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/3a10fd7f1bedb1d5ecd272f0bf0d16aa347576e7.jpg",
-        "https://img.cofynd.com/images/original/e1e23064d108590bcb3319e45573bc49a2ceb395.jpg",
-        "https://img.cofynd.com/images/original/c1ca5ce9ec9caf7c6c1d9af4e976032b9e3021e1.jpg",
-        "https://img.cofynd.com/images/original/15e7d560c947c6bc900d3fb1003bfe9c77e398d2.jpg",
-        "https://img.cofynd.com/images/original/26959197d965a409b93036e1f4aab351a977fa27.jpg"
+        "/images/pune/39d116bea43a23.webp",
+        "/images/pune/69fabc432680f1.webp",
+        "/images/pune/0ee2e104195697.webp",
+        "/images/pune/8542b6b5b2ddfa.webp",
+        "/images/pune/bb6f11deb68dc2.webp"
       ]
     },
     {
@@ -4215,11 +4215,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹22,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/800f8563e454a64cd599567bfa7718b836dd7765.webp",
-        "https://img.cofynd.com/images/latest_images_2024/be8dd586067e9fad71f14f885311a3df59edcdd3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/09a36f9075809deb592af037d041f3fbabb5221e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/94520e6c657a26032275bae6ec5ecb28c2ec3645.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8fb511efff6c4ac3e675feb33da2fed7bab8fea8.webp"
+        "/images/pune/6340387406f469.webp",
+        "/images/pune/d7c819ff04a4fd.webp",
+        "/images/pune/dd281350d696a5.webp",
+        "/images/pune/213b91a1772af4.webp",
+        "/images/pune/7b8ccd801477b8.webp"
       ]
     },
     {
@@ -4234,10 +4234,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a56c458480e9e7948160cb4b5a75cc749972128f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/17a121e8dc76faa48ed1587bd39c83bae85918d2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/20da51b29df772b7e8f6739076112d855b0894f7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5ab639e6b372917886889378c99795b4e4b7d357.webp"
+        "/images/pune/c355d7156ef82e.webp",
+        "/images/pune/f6dcf6215d8186.webp",
+        "/images/pune/cb772d549eea7f.webp",
+        "/images/pune/7f2fe97c49435c.webp"
       ]
     }
   ],
@@ -4254,10 +4254,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/d05ac68e752d48d18a9548d8cb836b81fd95c18a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/42e061a664661b8837b419f2e31407d72d806e20.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5176199e84c881a6da33330f0648e84ee0c8263b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ba1da479c668bcde77de2e6da807cc5bfc0c6fdf.webp"
+        "/images/pune/45b2a839e4ae51.webp",
+        "/images/pune/acf80a4f08ee87.webp",
+        "/images/pune/edd2ddb15600bd.webp",
+        "/images/pune/8d1dcfef72305a.webp"
       ]
     },
     {
@@ -4272,11 +4272,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a3d8de20e3d5a8ac9f67701b71424096eb23203f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ea5c05380f640a740667d7919646bc205f502546.webp",
-        "https://img.cofynd.com/images/latest_images_2024/09dadea05a05f4bcbc1c1c18928239f0563d9248.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ff81f6edffddcde8d12faf454912a4a75cd43845.webp",
-        "https://img.cofynd.com/images/latest_images_2024/59f5c78d9d24b537ac0f8fe25acdf81597384804.webp"
+        "/images/pune/62da1da5ab37e2.webp",
+        "/images/pune/283cb05f5c1aff.webp",
+        "/images/pune/c354b37508c716.webp",
+        "/images/pune/c1efcd7c2d0596.webp",
+        "/images/pune/e1c83da9b75dfd.webp"
       ]
     },
     {
@@ -4291,11 +4291,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/d8327b6e6a43aad2f4388c20724a0bfb69dce79f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/aa33fd117b7864a2fd2f155e9ccdc9a5029f74a3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5e8168742f703937f0b4cecd0c93a808d6099637.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a01e1c96a11e8a909a5e6e87ff5fa4a8ad066c3c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/78e107b0ba6b330e9cd903cb6d105b389fa4dd42.webp"
+        "/images/pune/b15c54e37d077f.webp",
+        "/images/pune/5e3d6e6635167a.webp",
+        "/images/pune/03be6f06dab6aa.webp",
+        "/images/pune/86bb6a910232b1.webp",
+        "/images/pune/2cc35d9ea90ee9.webp"
       ]
     },
     {
@@ -4310,11 +4310,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/9068ff4694700880b5a5e839ed721d6add75574e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/3ebbd40dab50f56677fbdc9a8654187a2902e655.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c791f283163121ffb03bee2f4740aaa308336c24.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8e38d64e483da95f8222e8c0f9c3d8bee9b188b4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cd2cc9430e167dc5a8435eedb635da41d7bdbc72.webp"
+        "/images/pune/b87d969a2346ee.webp",
+        "/images/pune/b12c0744d4d600.webp",
+        "/images/pune/4c258b1f090977.webp",
+        "/images/pune/982f2a1add3757.webp",
+        "/images/pune/885dfc57e79bdc.webp"
       ]
     },
     {
@@ -4329,11 +4329,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/95fab10176feeb8c1582592e681b165f45d2078f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/eed15866008aac7b019ca665de5e1288d134a2aa.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e79274eb294face92d52517d40c60bf2ce6aebde.webp",
-        "https://img.cofynd.com/images/latest_images_2024/257e7838d5ecd76899b5aa07882c06d8be9a1aea.webp",
-        "https://img.cofynd.com/images/latest_images_2024/badddc2ec7c34c920dfa563e34dc9b9b7b95dabe.webp"
+        "/images/pune/6877ad46358b78.webp",
+        "/images/pune/8a5ba8e20c3e45.webp",
+        "/images/pune/8c04bba185d3e4.webp",
+        "/images/pune/7d1680bd628a9a.webp",
+        "/images/pune/d18051a8398dd3.webp"
       ]
     },
     {
@@ -4348,11 +4348,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/58e38018564757ef1e647239a79c576230d405bf.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d3adf265fe0edf92e91df3e7c03f82f5a302a427.webp",
-        "https://img.cofynd.com/images/latest_images_2024/3fadb97d9dada4a2b1a3366d16e59781a246da3c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a7d260dc22a9b5a408205687527cb1a2814cc783.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d64227e9a1882c9baf00c837dae646a58ff8d8cd.webp"
+        "/images/pune/ba7e2a67ac1884.webp",
+        "/images/pune/d5690629d1723c.webp",
+        "/images/pune/30c3cd9dad6cff.webp",
+        "/images/pune/82671ffd862709.webp",
+        "/images/pune/386f99a0b896aa.webp"
       ]
     },
     {
@@ -4367,11 +4367,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/5dea17870f98868bd17efb71775486f400b0c615.jpg",
-        "https://img.cofynd.com/images/original/76201988713064871eb760f94795215843ea33d9.jpg",
-        "https://img.cofynd.com/images/original/a3a34bbdddeba830b2202bbc3dec4de594c6e68f.jpg",
-        "https://img.cofynd.com/images/original/dd4bdde3ebc28ab3f5905b5b13070c336e9c1dd8.jpg",
-        "https://img.cofynd.com/images/original/4190c14d6af9851f7f075e8c1b0471b19944fdbf.jpg"
+        "/images/pune/625b6654d1f3ab.webp",
+        "/images/pune/6ac19e1473f397.webp",
+        "/images/pune/99bceaac7a8dc9.webp",
+        "/images/pune/b0c32ce2c1f66e.webp",
+        "/images/pune/3b7a7cabf8d917.webp"
       ]
     },
     {
@@ -4386,11 +4386,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/c3bb6ddc41142c076e66f430a874f3f029fe4fe8.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0932191420a15e518c5d9e00e01419f33b7b8f7f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5c5ce40e13c35145629f76ae852b1539851c8f24.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8e8269f25cc30f4c54d882af49abf67dcddd4f88.webp",
-        "https://img.cofynd.com/images/latest_images_2024/02dd90f185283d96eb3b50632dbc2f9a318dc183.webp"
+        "/images/pune/c54bec56ee54f4.webp",
+        "/images/pune/9c7a9e4b765ac2.webp",
+        "/images/pune/9efdc25a1a06a7.webp",
+        "/images/pune/d9383544d8dffb.webp",
+        "/images/pune/5881e3ec1d98ee.webp"
       ]
     },
     {
@@ -4405,11 +4405,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/956b4f48c69755a7303803dad89b233595fb7ec5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9be805c73253837d17f48a683d66069a70ed9b93.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2ebb14486e75f9406c545315352fefd4069963c3.webp",
-        "https://img.cofynd.com/images/original/7258eaa0c58d5ce56e019fc1a8bd55794a98bc5b.jpg",
-        "https://img.cofynd.com/images/original/b8b66cdb907fa9ab1469d1b6f6ee28b15bfd42a4.jpg"
+        "/images/pune/93866d260ce16e.webp",
+        "/images/pune/deb0b4f618355e.webp",
+        "/images/pune/70b6171fd89a91.webp",
+        "/images/pune/7744e0c06338ee.webp",
+        "/images/pune/af79591d1347aa.webp"
       ]
     },
     {
@@ -4424,11 +4424,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/856d9d73fc023c1c3eeab089f859b4ff0e56bc1e.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/a4876a8326d117aff05aa3849b95e544f17a312a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a2dfd11c6620ed5091e18e754756f4fddc1253b2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7f2888092f4fd70e50529ebff1525d5de1daa030.webp",
-        "https://img.cofynd.com/images/original/14dc3097883d00ded75870b6f23b60d047248ea3.jpg"
+        "/images/pune/06c4ce93365057.webp",
+        "/images/pune/bdf9d1ff8004ee.webp",
+        "/images/pune/7cd65924031b3d.webp",
+        "/images/pune/8b73b3535b8161.webp",
+        "/images/pune/a52046f0aa8b48.webp"
       ]
     }
   ],
@@ -4445,11 +4445,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/236827a029f49356c51def78bed14927b49670cc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ff8aae1c6a11272f670b0b8ee3e6e9942f2c279c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7efef4772e4ef54cf5555525647090a7b525cab9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/62b28553fde2a39b015af363ca0d27bf49983053.webp",
-        "https://img.cofynd.com/images/latest_images_2024/78870d1e1c478b3b413cd5306abaec97999bd816.webp"
+        "/images/pune/a226da4360a4b8.webp",
+        "/images/pune/393770b972103a.webp",
+        "/images/pune/8c46c528b8438a.webp",
+        "/images/pune/de1b2d5af5b5bd.webp",
+        "/images/pune/237f1736e66b92.webp"
       ]
     },
     {
@@ -4464,11 +4464,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/6a6172b992ab54ba17aee6548e56d9b31ccda6b0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e1db668c8c4a3ca5970b4244934c6c3bdb6d2cf5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/544e877cd5dfd68bbdb50ef403bb94544ec0b4eb.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d242439f15634648a3cd72b5728bbbbbd59affcc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7a5ad91589f91323e69786b3bb04dad71a0399f3.webp"
+        "/images/pune/0fd9e85b3a6d13.webp",
+        "/images/pune/8da4d1ff3d380b.webp",
+        "/images/pune/f16ab75d22ca41.webp",
+        "/images/pune/f98237b145fc3d.webp",
+        "/images/pune/f0724362552d59.webp"
       ]
     },
     {
@@ -4483,10 +4483,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a56c458480e9e7948160cb4b5a75cc749972128f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/17a121e8dc76faa48ed1587bd39c83bae85918d2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/20da51b29df772b7e8f6739076112d855b0894f7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5ab639e6b372917886889378c99795b4e4b7d357.webp"
+        "/images/pune/c355d7156ef82e.webp",
+        "/images/pune/f6dcf6215d8186.webp",
+        "/images/pune/cb772d549eea7f.webp",
+        "/images/pune/7f2fe97c49435c.webp"
       ]
     },
     {
@@ -4501,11 +4501,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/0369e7c14ad2fd2d7f03a97d5820c7b26398d970.jpg",
-        "https://img.cofynd.com/images/original/e9935e0cf9b204a06ef09771af8bd321bb12aed3.jpg",
-        "https://img.cofynd.com/images/original/c6bb4fd8ddd8139037be722cf200f2ce4eabb48d.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/b39238ad9ac78360346bef32a5e89034a8ac43bf.webp",
-        "https://img.cofynd.com/images/latest_images_2024/84defb26448d63bd51f9935a13db918b8c83b5d0.webp"
+        "/images/pune/be7783389f9c96.webp",
+        "/images/pune/9219e5ea6843e6.webp",
+        "/images/pune/6113b29b94f717.webp",
+        "/images/pune/3cee7d7aa025a7.webp",
+        "/images/pune/0e3e96be24fbcf.webp"
       ]
     },
     {
@@ -4520,11 +4520,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/7a3d410415516b1f5c82f9347b1bd0b56304e59e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/dffa9636309a5bd2d9414d44759c37d0a286e88e.webp",
-        "https://img.cofynd.com/images/original/dedd21b7ac35de0f9975a8f9039b13b3f34b4668.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/5d6bdce911d2d6d29a01d2a56ae7551421f5fb25.webp",
-        "https://img.cofynd.com/images/latest_images_2024/424d2d95b9d69f017cfd31a532f01b6b67b376ee.webp"
+        "/images/pune/fc740d69b795a5.webp",
+        "/images/pune/905a6e2f2fa915.webp",
+        "/images/pune/222170091ccdb3.webp",
+        "/images/pune/d0f050049677af.webp",
+        "/images/pune/e7ae6552110399.webp"
       ]
     },
     {
@@ -4539,10 +4539,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/f1424db42444f8b6a62f588f594c352e5d0ad72e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cb409206a0b378fd158916c34e85aea5f1dac7ee.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4a80ca81d529f233d965d48c442a59eae81aeb8e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/18d01923b21937c81ece74720c4bb548da9e6923.webp"
+        "/images/pune/fa350baa592d42.webp",
+        "/images/pune/f68f71c04e6fdf.webp",
+        "/images/pune/2e4490878a473c.webp",
+        "/images/pune/812525c840f5b1.webp"
       ]
     },
     {
@@ -4557,11 +4557,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/ad44e20b271b38c5b29718e8d5a9601b467971f2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/70a2f7192407789f1e28e9964f5091312b87a876.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f5d3bfa4290cd5eed717f79403acd80c06891029.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8240d697c9f9ed56d928c3ee7111627b861afe38.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ce4a50c03e8a15cb2bb635eca13eb364d6e12118.webp"
+        "/images/pune/4e3621d0ea19b7.webp",
+        "/images/pune/7db97a64ec4b79.webp",
+        "/images/pune/2345df9023fa45.webp",
+        "/images/pune/999e8c2ee9e3ef.webp",
+        "/images/pune/8724353c8254a9.webp"
       ]
     },
     {
@@ -4576,10 +4576,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/195f1c8b89a42bdc3f82176029209e8a013d8dc9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/59e1ac0eedf9008357b2dcf04a27da65757c49f5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/476e76ed574c56acd4de943ed8b672cfd8b38f0d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0edf3dd2e682e9a262183185ec0aa044285896ac.webp"
+        "/images/pune/07314f1ad94c2c.webp",
+        "/images/pune/44ad7ce0c364ae.webp",
+        "/images/pune/e23614d4def5e2.webp",
+        "/images/pune/633c37a3532f79.webp"
       ]
     },
     {
@@ -4594,11 +4594,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/45caa3259ec31d3dbbfb0ad8d4a1353e5873cdb4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/75021eebe2e76b723fc15aba635f308473482561.webp",
-        "https://img.cofynd.com/images/latest_images_2024/32333c3aea45553a0733db1dd2cc6d1723e26d82.webp",
-        "https://img.cofynd.com/images/latest_images_2024/921e08dff107f633d044a4a35a3509472ff951ac.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e4291fad74fa50f8f28e2967ad01a327dca81b43.webp"
+        "/images/pune/adaea18906d31a.webp",
+        "/images/pune/53f283fcc7190f.webp",
+        "/images/pune/d10abb3b794568.webp",
+        "/images/pune/e37d2ccf21e843.webp",
+        "/images/pune/dcedad596ee480.webp"
       ]
     },
     {
@@ -4613,11 +4613,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/942c600ef2c626e1c17aac5b752bfc450ac4c9c8.jpg",
-        "https://img.cofynd.com/images/original/9b7f24cde4937a98aba76099466eb718d004a15f.jpg",
-        "https://img.cofynd.com/images/original/a1f0861ff263201bb7514438a97b4b2a997355ae.jpg",
-        "https://img.cofynd.com/images/original/78bc4d88354587a176c6a31ab2ddba293b901b19.jpg",
-        "https://img.cofynd.com/images/original/c5a7db9b91dd6bf706976e9b22da4f55f4a0b025.jpg"
+        "/images/pune/6f9935071fd7b6.webp",
+        "/images/pune/cab106b2a64072.webp",
+        "/images/pune/b1651277b1fa01.webp",
+        "/images/pune/5ac5ff067f619c.webp",
+        "/images/pune/c29745427bea79.webp"
       ]
     }
   ],
@@ -4634,11 +4634,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/0369e7c14ad2fd2d7f03a97d5820c7b26398d970.jpg",
-        "https://img.cofynd.com/images/original/e9935e0cf9b204a06ef09771af8bd321bb12aed3.jpg",
-        "https://img.cofynd.com/images/original/c6bb4fd8ddd8139037be722cf200f2ce4eabb48d.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/b39238ad9ac78360346bef32a5e89034a8ac43bf.webp",
-        "https://img.cofynd.com/images/latest_images_2024/84defb26448d63bd51f9935a13db918b8c83b5d0.webp"
+        "/images/pune/be7783389f9c96.webp",
+        "/images/pune/9219e5ea6843e6.webp",
+        "/images/pune/6113b29b94f717.webp",
+        "/images/pune/3cee7d7aa025a7.webp",
+        "/images/pune/0e3e96be24fbcf.webp"
       ]
     },
     {
@@ -4653,11 +4653,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/6a6172b992ab54ba17aee6548e56d9b31ccda6b0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e1db668c8c4a3ca5970b4244934c6c3bdb6d2cf5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/544e877cd5dfd68bbdb50ef403bb94544ec0b4eb.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d242439f15634648a3cd72b5728bbbbbd59affcc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7a5ad91589f91323e69786b3bb04dad71a0399f3.webp"
+        "/images/pune/0fd9e85b3a6d13.webp",
+        "/images/pune/8da4d1ff3d380b.webp",
+        "/images/pune/f16ab75d22ca41.webp",
+        "/images/pune/f98237b145fc3d.webp",
+        "/images/pune/f0724362552d59.webp"
       ]
     },
     {
@@ -4672,11 +4672,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹11,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/0d8285b95fb0fb191d44a41caf849ad98cc8e9aa.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a99392e761ab51247640db4cbd0a0bfb2ffee08b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bec27404ddf6f5031dca9194fc0b87531d1d3d42.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6688d099605b05b478a792cced9526c349812754.webp",
-        "https://img.cofynd.com/images/latest_images_2024/59cc41f33ba07256a111bda3da1b77c9248c1c9b.webp"
+        "/images/pune/3dbf15fca80933.webp",
+        "/images/pune/6c7839b3e988fe.webp",
+        "/images/pune/d9815954403b40.webp",
+        "/images/pune/d1128824db9ee6.webp",
+        "/images/pune/e8166f25104b82.webp"
       ]
     },
     {
@@ -4691,11 +4691,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/236827a029f49356c51def78bed14927b49670cc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ff8aae1c6a11272f670b0b8ee3e6e9942f2c279c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7efef4772e4ef54cf5555525647090a7b525cab9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/62b28553fde2a39b015af363ca0d27bf49983053.webp",
-        "https://img.cofynd.com/images/latest_images_2024/78870d1e1c478b3b413cd5306abaec97999bd816.webp"
+        "/images/pune/a226da4360a4b8.webp",
+        "/images/pune/393770b972103a.webp",
+        "/images/pune/8c46c528b8438a.webp",
+        "/images/pune/de1b2d5af5b5bd.webp",
+        "/images/pune/237f1736e66b92.webp"
       ]
     },
     {
@@ -4710,10 +4710,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a56c458480e9e7948160cb4b5a75cc749972128f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/17a121e8dc76faa48ed1587bd39c83bae85918d2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/20da51b29df772b7e8f6739076112d855b0894f7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5ab639e6b372917886889378c99795b4e4b7d357.webp"
+        "/images/pune/c355d7156ef82e.webp",
+        "/images/pune/f6dcf6215d8186.webp",
+        "/images/pune/cb772d549eea7f.webp",
+        "/images/pune/7f2fe97c49435c.webp"
       ]
     },
     {
@@ -4728,11 +4728,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/7a3d410415516b1f5c82f9347b1bd0b56304e59e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/dffa9636309a5bd2d9414d44759c37d0a286e88e.webp",
-        "https://img.cofynd.com/images/original/dedd21b7ac35de0f9975a8f9039b13b3f34b4668.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/5d6bdce911d2d6d29a01d2a56ae7551421f5fb25.webp",
-        "https://img.cofynd.com/images/latest_images_2024/424d2d95b9d69f017cfd31a532f01b6b67b376ee.webp"
+        "/images/pune/fc740d69b795a5.webp",
+        "/images/pune/905a6e2f2fa915.webp",
+        "/images/pune/222170091ccdb3.webp",
+        "/images/pune/d0f050049677af.webp",
+        "/images/pune/e7ae6552110399.webp"
       ]
     },
     {
@@ -4747,10 +4747,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/f1424db42444f8b6a62f588f594c352e5d0ad72e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cb409206a0b378fd158916c34e85aea5f1dac7ee.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4a80ca81d529f233d965d48c442a59eae81aeb8e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/18d01923b21937c81ece74720c4bb548da9e6923.webp"
+        "/images/pune/fa350baa592d42.webp",
+        "/images/pune/f68f71c04e6fdf.webp",
+        "/images/pune/2e4490878a473c.webp",
+        "/images/pune/812525c840f5b1.webp"
       ]
     },
     {
@@ -4765,11 +4765,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/ad44e20b271b38c5b29718e8d5a9601b467971f2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/70a2f7192407789f1e28e9964f5091312b87a876.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f5d3bfa4290cd5eed717f79403acd80c06891029.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8240d697c9f9ed56d928c3ee7111627b861afe38.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ce4a50c03e8a15cb2bb635eca13eb364d6e12118.webp"
+        "/images/pune/4e3621d0ea19b7.webp",
+        "/images/pune/7db97a64ec4b79.webp",
+        "/images/pune/2345df9023fa45.webp",
+        "/images/pune/999e8c2ee9e3ef.webp",
+        "/images/pune/8724353c8254a9.webp"
       ]
     },
     {
@@ -4784,11 +4784,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/45caa3259ec31d3dbbfb0ad8d4a1353e5873cdb4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/75021eebe2e76b723fc15aba635f308473482561.webp",
-        "https://img.cofynd.com/images/latest_images_2024/32333c3aea45553a0733db1dd2cc6d1723e26d82.webp",
-        "https://img.cofynd.com/images/latest_images_2024/921e08dff107f633d044a4a35a3509472ff951ac.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e4291fad74fa50f8f28e2967ad01a327dca81b43.webp"
+        "/images/pune/adaea18906d31a.webp",
+        "/images/pune/53f283fcc7190f.webp",
+        "/images/pune/d10abb3b794568.webp",
+        "/images/pune/e37d2ccf21e843.webp",
+        "/images/pune/dcedad596ee480.webp"
       ]
     },
     {
@@ -4803,10 +4803,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/195f1c8b89a42bdc3f82176029209e8a013d8dc9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/59e1ac0eedf9008357b2dcf04a27da65757c49f5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/476e76ed574c56acd4de943ed8b672cfd8b38f0d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0edf3dd2e682e9a262183185ec0aa044285896ac.webp"
+        "/images/pune/07314f1ad94c2c.webp",
+        "/images/pune/44ad7ce0c364ae.webp",
+        "/images/pune/e23614d4def5e2.webp",
+        "/images/pune/633c37a3532f79.webp"
       ]
     }
   ],
@@ -4823,11 +4823,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/7f5741db7a68d8fdea858bda92cba9cd37b89814.jpg",
-        "https://img.cofynd.com/images/original/83fdd16c008a520c82723ad290e25631b81c686f.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/a60ed78ba0410a0f1082bcb572f37dc6386047aa.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b1a41a6860333155139ecc9cbf46b994727720d8.webp",
-        "https://img.cofynd.com/images/original/5f7324a00fd749c9b0ad758d47edfd5d580def38.jpg"
+        "/images/pune/0d24ee3be80167.webp",
+        "/images/pune/78da760568da97.webp",
+        "/images/pune/4508713d11977d.webp",
+        "/images/pune/9de083661ef28c.webp",
+        "/images/pune/c071418fe3e015.webp"
       ]
     },
     {
@@ -4842,11 +4842,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/8b66a8f3d954578aec007eac9ce1deb9d775b6fe.webp",
-        "https://img.cofynd.com/images/latest_images_2024/898cf548f50ef672284f501101effbf0869fd9a1.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a9b3859a882d0594c1bee7cb50206d5be5142720.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d61bec0eb50cc1da6c442d4c97de383c393b46cc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ab384323b5bf1547a2c1a169409cfbfc29ac5730.webp"
+        "/images/pune/b0fe2a3fe0b55f.webp",
+        "/images/pune/30f08799c6e5fe.webp",
+        "/images/pune/8ff8fe049c121f.webp",
+        "/images/pune/b99d312171fabc.webp",
+        "/images/pune/025dd8c810b885.webp"
       ]
     },
     {
@@ -4861,11 +4861,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/04985d4ed401b1ecfd9f4b2f3ccd7e310afe7def.webp",
-        "https://img.cofynd.com/images/latest_images_2024/fb62c69f8d4ec70ea2c01cf3cd04997db605bb2d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/851974e26cd07c777d2290f7bd4ca3647868d0c4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/50ffa88db04bd7bb35b184d61839be6b54b2d459.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c2e746539de0b5efcf0599f153b8680c8ad5ffe3.webp"
+        "/images/pune/b26bbcd4351033.webp",
+        "/images/pune/7f0eeb1bbe1e9a.webp",
+        "/images/pune/93259e6db3b6ae.webp",
+        "/images/pune/a785c393acf3d1.webp",
+        "/images/pune/b72f946b34e004.webp"
       ]
     },
     {
@@ -4880,11 +4880,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/cae15ee7b355721ee3e3642babf09bb38b75a87c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/66f7b704a2205e8c0dcb3af42ea0a6c8703902a6.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b77a71b1444b8ed3b0ee55609befb017d228bbf0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/31980bd7b1d96d44e128da62e691f6fa5b06a856.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7fa495e57a8e2ac8cfd092b3ea2b380d58e56ba6.webp"
+        "/images/pune/5e3ede81df86e1.webp",
+        "/images/pune/ca67a640b2c729.webp",
+        "/images/pune/08523d5b2f690c.webp",
+        "/images/pune/c018ef931cc2dd.webp",
+        "/images/pune/a1ce9d78e275a7.webp"
       ]
     },
     {
@@ -4899,11 +4899,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/36722768769abf69b882917f566e7ee6af310358.webp",
-        "https://img.cofynd.com/images/latest_images_2024/87f07e03a11f103ad4b7e442956949cb04831d1a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/97d2a4dc03c6fafd6b11363cf6a6ba663df1f9bf.webp",
-        "https://img.cofynd.com/images/latest_images_2024/864175bf398b3ca16163b2f7506adde7b53d691f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b8baed80229ed31d67c667d6dfed47f3a9d52ec9.webp"
+        "/images/pune/2b221f82fe1648.webp",
+        "/images/pune/ff600934d839ed.webp",
+        "/images/pune/ed83f5868f7859.webp",
+        "/images/pune/73849b1eb6bd93.webp",
+        "/images/pune/a9a6aaad1fc05d.webp"
       ]
     },
     {
@@ -4918,11 +4918,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a69450c10e57dd1527932d3a94e44e172236765f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6cebf72f29d7faac65a5204af733d16e3f335e66.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d46fc9d580da0ae277edc9430d9234e395cdb961.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4f906129fc19084e952849d33f5bbd29d844f076.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b436a2d3ce71be6cf994d32e3487c4e02dc0b644.webp"
+        "/images/pune/8c599a5e4ad6bc.webp",
+        "/images/pune/690ae44c98182a.webp",
+        "/images/pune/1ad5cb42cc1ee9.webp",
+        "/images/pune/a6ccbd1f8c8c55.webp",
+        "/images/pune/28a2bc3c93bea1.webp"
       ]
     },
     {
@@ -4937,11 +4937,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/7cac68ecacd3f6a32407f74844adc4d5b797d1a1.webp",
-        "https://img.cofynd.com/images/original/4484d5dc0e0cc0ab0f9ba4d507d679e2ac72830a.jpg",
-        "https://img.cofynd.com/images/original/205e990674a7cefe548ea801c4e8654b76ba00a8.jpg",
-        "https://img.cofynd.com/images/original/7a47e648e2f8507f22b0bbe17ffba95c038ccc25.jpg",
-        "https://img.cofynd.com/images/original/1cbff71d3df1dc948c372fb25b209191a08e5b86.jpg"
+        "/images/pune/e78f80d23a3400.webp",
+        "/images/pune/3386220df86608.webp",
+        "/images/pune/660e552eb5cc2a.webp",
+        "/images/pune/2e649981d63b56.webp",
+        "/images/pune/a109116210aa37.webp"
       ]
     },
     {
@@ -4956,11 +4956,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/32ef0a19a3c2a59cd0f0a9583f3db8b6f45741f4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ee1efc46e5c811c5f1c1509db951cf20ff81a37f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/269a4069af0cf5ef562b5247b8c912eb7b808e60.webp",
-        "https://img.cofynd.com/images/latest_images_2024/28fed5ebadb1a29806350bde659eec49dd791322.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2be07c465566f8b625d1afb456aef5dc689ba19f.webp"
+        "/images/pune/7865a9b1599224.webp",
+        "/images/pune/24245f74d5d0ab.webp",
+        "/images/pune/2b41ee237b6336.webp",
+        "/images/pune/e62db4d187af17.webp",
+        "/images/pune/6c48231842162e.webp"
       ]
     },
     {
@@ -4975,11 +4975,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/30af2c304245fdb437494efa307bb5c2ebff907c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ebca264701e10baf6ef637dd9b35a17ea6da1653.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5b00ab8c04dbc49ab5a257d8a34b6a5aa86fd4a2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9d00e4ed1405ad9e6a411953e436d04610b5868d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/55ae3b24dbb0fb8ed75b3fc1fd87d1cbcad8e652.webp"
+        "/images/pune/30ec83c009bde5.webp",
+        "/images/pune/cbc63c702af512.webp",
+        "/images/pune/56f79c830b01ea.webp",
+        "/images/pune/ba9096441ff915.webp",
+        "/images/pune/8065684c1b27e0.webp"
       ]
     },
     {
@@ -4994,10 +4994,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/fe808308012ed34e26268efec85259f3b62b092f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0d0fbf69f720692aaf10184ff0b947bc8caec729.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d26ee13c1e786dfe45bc1dae11d76ba82477721e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/15c32e8ebd07fcd00a84e8012d05ec57383de042.webp"
+        "/images/pune/8585ab2672d9a8.webp",
+        "/images/pune/fb62343856d411.webp",
+        "/images/pune/d3721f5c5543ca.webp",
+        "/images/pune/ffbdd97bd6a1cd.webp"
       ]
     }
   ],
@@ -5014,11 +5014,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a78d38fbe0ad0cf0cf4fad4f4ba8915ba37bc610.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cadcabb6fdef9874e7ea7563a218a5c9179a0468.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4a20fd79a4048122666b1b6c58e3e85fb5f4cd9e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bd032c1a6dda500c0e1734e4e2d714bc5752de97.webp",
-        "https://img.cofynd.com/images/latest_images_2024/333efe0ea8ee872444970549a907d5b5672a554d.webp"
+        "/images/pune/83b7b44b3fbd96.webp",
+        "/images/pune/cfeecbc728125e.webp",
+        "/images/pune/503afc4eeee2e0.webp",
+        "/images/pune/e1a7f32984ce83.webp",
+        "/images/pune/17011658de9b9c.webp"
       ]
     },
     {
@@ -5033,11 +5033,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/3a10fd7f1bedb1d5ecd272f0bf0d16aa347576e7.jpg",
-        "https://img.cofynd.com/images/original/e1e23064d108590bcb3319e45573bc49a2ceb395.jpg",
-        "https://img.cofynd.com/images/original/c1ca5ce9ec9caf7c6c1d9af4e976032b9e3021e1.jpg",
-        "https://img.cofynd.com/images/original/15e7d560c947c6bc900d3fb1003bfe9c77e398d2.jpg",
-        "https://img.cofynd.com/images/original/26959197d965a409b93036e1f4aab351a977fa27.jpg"
+        "/images/pune/39d116bea43a23.webp",
+        "/images/pune/69fabc432680f1.webp",
+        "/images/pune/0ee2e104195697.webp",
+        "/images/pune/8542b6b5b2ddfa.webp",
+        "/images/pune/bb6f11deb68dc2.webp"
       ]
     },
     {
@@ -5052,10 +5052,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/195f1c8b89a42bdc3f82176029209e8a013d8dc9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/59e1ac0eedf9008357b2dcf04a27da65757c49f5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/476e76ed574c56acd4de943ed8b672cfd8b38f0d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0edf3dd2e682e9a262183185ec0aa044285896ac.webp"
+        "/images/pune/07314f1ad94c2c.webp",
+        "/images/pune/44ad7ce0c364ae.webp",
+        "/images/pune/e23614d4def5e2.webp",
+        "/images/pune/633c37a3532f79.webp"
       ]
     },
     {
@@ -5070,11 +5070,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/ad44e20b271b38c5b29718e8d5a9601b467971f2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/70a2f7192407789f1e28e9964f5091312b87a876.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f5d3bfa4290cd5eed717f79403acd80c06891029.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8240d697c9f9ed56d928c3ee7111627b861afe38.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ce4a50c03e8a15cb2bb635eca13eb364d6e12118.webp"
+        "/images/pune/4e3621d0ea19b7.webp",
+        "/images/pune/7db97a64ec4b79.webp",
+        "/images/pune/2345df9023fa45.webp",
+        "/images/pune/999e8c2ee9e3ef.webp",
+        "/images/pune/8724353c8254a9.webp"
       ]
     },
     {
@@ -5089,11 +5089,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/45caa3259ec31d3dbbfb0ad8d4a1353e5873cdb4.webp",
-        "https://img.cofynd.com/images/latest_images_2024/75021eebe2e76b723fc15aba635f308473482561.webp",
-        "https://img.cofynd.com/images/latest_images_2024/32333c3aea45553a0733db1dd2cc6d1723e26d82.webp",
-        "https://img.cofynd.com/images/latest_images_2024/921e08dff107f633d044a4a35a3509472ff951ac.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e4291fad74fa50f8f28e2967ad01a327dca81b43.webp"
+        "/images/pune/adaea18906d31a.webp",
+        "/images/pune/53f283fcc7190f.webp",
+        "/images/pune/d10abb3b794568.webp",
+        "/images/pune/e37d2ccf21e843.webp",
+        "/images/pune/dcedad596ee480.webp"
       ]
     },
     {
@@ -5108,10 +5108,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/f1424db42444f8b6a62f588f594c352e5d0ad72e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/cb409206a0b378fd158916c34e85aea5f1dac7ee.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4a80ca81d529f233d965d48c442a59eae81aeb8e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/18d01923b21937c81ece74720c4bb548da9e6923.webp"
+        "/images/pune/fa350baa592d42.webp",
+        "/images/pune/f68f71c04e6fdf.webp",
+        "/images/pune/2e4490878a473c.webp",
+        "/images/pune/812525c840f5b1.webp"
       ]
     },
     {
@@ -5126,11 +5126,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/903e73d54ec3295f61d3b28615a89c00e42a867b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/00553ba076592f29fbe3b68f34803fdf13d2b5ba.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c8a3ddfacd50bee2a482424edf02312bfef1e529.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6f1299cf7eb59fe508986820585ddfed8ea23fe6.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5c2dfdc9db5e641bea623efb822a47abda4b0e1a.webp"
+        "/images/pune/ba3e7367d221ff.webp",
+        "/images/pune/f5fa28eac9e788.webp",
+        "/images/pune/a73c5c231308e1.webp",
+        "/images/pune/6afea0bca9a6db.webp",
+        "/images/pune/65d103770da66b.webp"
       ]
     },
     {
@@ -5145,11 +5145,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a4e23f998a00530e1f94d0be23abe8592e97d6d7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/26daa8a5d70286fae70f9a757b5326a207e3a567.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5133abadba90f1956ef5f4ed7b40c2dcf9cc22ca.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0f9c72d6df7e6f5ba5cc51669fffa39bdae5f735.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d1115009669a61c861c0397a5c542d1561574e8f.webp"
+        "/images/pune/15eac98db15c44.webp",
+        "/images/pune/b770b57f9d29c3.webp",
+        "/images/pune/8ab3d6a179dbea.webp",
+        "/images/pune/b21932f451ed6c.webp",
+        "/images/pune/a3dbb4f77451f5.webp"
       ]
     },
     {
@@ -5164,10 +5164,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a56c458480e9e7948160cb4b5a75cc749972128f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/17a121e8dc76faa48ed1587bd39c83bae85918d2.webp",
-        "https://img.cofynd.com/images/latest_images_2024/20da51b29df772b7e8f6739076112d855b0894f7.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5ab639e6b372917886889378c99795b4e4b7d357.webp"
+        "/images/pune/c355d7156ef82e.webp",
+        "/images/pune/f6dcf6215d8186.webp",
+        "/images/pune/cb772d549eea7f.webp",
+        "/images/pune/7f2fe97c49435c.webp"
       ]
     },
     {
@@ -5182,11 +5182,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹22,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/800f8563e454a64cd599567bfa7718b836dd7765.webp",
-        "https://img.cofynd.com/images/latest_images_2024/be8dd586067e9fad71f14f885311a3df59edcdd3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/09a36f9075809deb592af037d041f3fbabb5221e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/94520e6c657a26032275bae6ec5ecb28c2ec3645.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8fb511efff6c4ac3e675feb33da2fed7bab8fea8.webp"
+        "/images/pune/6340387406f469.webp",
+        "/images/pune/d7c819ff04a4fd.webp",
+        "/images/pune/dd281350d696a5.webp",
+        "/images/pune/213b91a1772af4.webp",
+        "/images/pune/7b8ccd801477b8.webp"
       ]
     }
   ],
@@ -5203,11 +5203,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/2bfa1bc3232147a4fd239310f16932190aa00ac1.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8110cd399ca2809d231cfa01d2441cceb9706975.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8dabf8a3d8e1059fecfe892c993b4b8a072ef461.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bce71136270eaeff908bf9d9f11a96efb6ff439e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9ec128c4dc2005bb93d16ff548907d8e1e549be0.webp"
+        "/images/pune/ef0291d06a98ab.webp",
+        "/images/pune/b10629af9bf6bc.webp",
+        "/images/pune/d9fa7dba7523d3.webp",
+        "/images/pune/b5f289c93c9439.webp",
+        "/images/pune/c80c1b4c50d43e.webp"
       ]
     },
     {
@@ -5222,11 +5222,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/8ce013856b6024104155c57e95f914ecdc6a675d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8e1814b31a5a428c90b1aa16934c00c98e3f03b0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0b499e7234f98da7b9e8768902555ab3bb1510cd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e2efbf47de1a27ce0746ec69efa7b30ca348e744.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7e320d7c711d58e7ee7b5a9831a4cf35f2816a45.webp"
+        "/images/pune/a9755a4dbe9c24.webp",
+        "/images/pune/34cf7457cdfd5d.webp",
+        "/images/pune/f8deb2e7d15a3c.webp",
+        "/images/pune/0f3de98fee34ec.webp",
+        "/images/pune/bd0fe9ffae17c2.webp"
       ]
     },
     {
@@ -5241,11 +5241,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹10,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/95fab10176feeb8c1582592e681b165f45d2078f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/eed15866008aac7b019ca665de5e1288d134a2aa.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e79274eb294face92d52517d40c60bf2ce6aebde.webp",
-        "https://img.cofynd.com/images/latest_images_2024/257e7838d5ecd76899b5aa07882c06d8be9a1aea.webp",
-        "https://img.cofynd.com/images/latest_images_2024/badddc2ec7c34c920dfa563e34dc9b9b7b95dabe.webp"
+        "/images/pune/6877ad46358b78.webp",
+        "/images/pune/8a5ba8e20c3e45.webp",
+        "/images/pune/8c04bba185d3e4.webp",
+        "/images/pune/7d1680bd628a9a.webp",
+        "/images/pune/d18051a8398dd3.webp"
       ]
     },
     {
@@ -5260,9 +5260,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/2ea7d07f51cd08cdd53f7e6ec1d8132f6d7755e3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b1057278a2c9eba28af65ed5ef1e357ab32e0c78.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9340221e4348fae5ec705fe960a057ca42d94818.webp"
+        "/images/pune/c8eb4f596292dd.webp",
+        "/images/pune/79c9b63c90101f.webp",
+        "/images/pune/fffbc302d8adf6.webp"
       ]
     },
     {
@@ -5277,11 +5277,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/f809998409e326eec1589237d62fec35a0f5bff5.jpg",
-        "https://img.cofynd.com/images/original/f2c386881e1c1ffb15fec004a116835ec12d7e03.jpg",
-        "https://img.cofynd.com/images/original/67db7677286bc5d9920525e826712bc117d9fd36.jpg",
-        "https://img.cofynd.com/images/original/f3301766c8ef599ab9fccf4e79d8ffb05607f8cb.jpg",
-        "https://img.cofynd.com/images/original/bf82d800a2cc9ddc0818624e1675bb69056ff64e.jpg"
+        "/images/pune/3934760e1a5a27.webp",
+        "/images/pune/9f21fd6dd06926.webp",
+        "/images/pune/afbec7ee6c54fb.webp",
+        "/images/pune/4e98b881829cb4.webp",
+        "/images/pune/9f79c6c7142391.webp"
       ]
     },
     {
@@ -5296,11 +5296,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/108e44d3d4995d298f0079d63cb29506636e32cd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5a0c5088f1a3fcd2e21f0b4f8e474bb596ed415b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/643d8a9679b0672534f839ba039c9bf127eb0296.webp",
-        "https://img.cofynd.com/images/latest_images_2024/305b6bd07971b47555e2b79b65cae51810a9bf43.webp",
-        "https://img.cofynd.com/images/latest_images_2024/981f5da85f450667c290067fdb7cc47658012289.webp"
+        "/images/pune/b26d2450ca3dd3.webp",
+        "/images/pune/91e1ba0bcf45bb.webp",
+        "/images/pune/5e827ce2a0a99b.webp",
+        "/images/pune/a6b29e812031c2.webp",
+        "/images/pune/4c680c32fc7cee.webp"
       ]
     },
     {
@@ -5315,11 +5315,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/416042ba0670ffdc14a90c1b703e8d74d3a1898f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/604a92f54abd499469b83ec493b75005e4ef2edc.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2793ac69d03daa635d6d65f231f183ab45ece894.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7ef6faeab4bf7be24db4493b03a5c6813043a62f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7e54f22dd07e39e40c4dd21bc597e63c91dd04f8.webp"
+        "/images/pune/0297b99ed39dc7.webp",
+        "/images/pune/7d744df1c0f87a.webp",
+        "/images/pune/ac5c1c39862fac.webp",
+        "/images/pune/af31c1da025021.webp",
+        "/images/pune/ca408a429fc641.webp"
       ]
     },
     {
@@ -5334,10 +5334,10 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/d05ac68e752d48d18a9548d8cb836b81fd95c18a.webp",
-        "https://img.cofynd.com/images/latest_images_2024/42e061a664661b8837b419f2e31407d72d806e20.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5176199e84c881a6da33330f0648e84ee0c8263b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/ba1da479c668bcde77de2e6da807cc5bfc0c6fdf.webp"
+        "/images/pune/45b2a839e4ae51.webp",
+        "/images/pune/acf80a4f08ee87.webp",
+        "/images/pune/edd2ddb15600bd.webp",
+        "/images/pune/8d1dcfef72305a.webp"
       ]
     },
     {
@@ -5352,11 +5352,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/31fd493b5fab163f9a2d8bddeedf1a1e17a1d885.webp",
-        "https://img.cofynd.com/images/latest_images_2024/448660eb3e7510de6808dfa2128570e3bc29b381.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bbfe22c34e2dfa71e940a05190c8e8ded20db2e6.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f9281528475c492bf1ed563de855b052d4bd7209.webp",
-        "https://img.cofynd.com/images/original/66e97384b3e8fff86453c74021b59ee823bed78a.jpg"
+        "/images/pune/1c65d8d4a086b2.webp",
+        "/images/pune/e95cde28b3447d.webp",
+        "/images/pune/9eb885b2a0ffd7.webp",
+        "/images/pune/2c56b3b782ceff.webp",
+        "/images/pune/819cbce7b3c6fb.webp"
       ]
     },
     {
@@ -5371,11 +5371,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/0d6e037dab1d785b8417efaeb88062e5fe401324.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d1f9113ff0884b78a9fa4311f960260898c8fc11.webp",
-        "https://img.cofynd.com/images/latest_images_2024/21378d5ea48d948fc3239f135e0cb9cb822f00e9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/161abf6511e6b987f78cb460b8dc78f9a47cff41.webp",
-        "https://img.cofynd.com/images/latest_images_2024/626d6cfef31179efbb0f8ce55a55969f7a9bc168.webp"
+        "/images/pune/ba9bd0f6fdee45.webp",
+        "/images/pune/3595663f5e77a4.webp",
+        "/images/pune/4e2587a4cdd92d.webp",
+        "/images/pune/64b658a09e225f.webp",
+        "/images/pune/467939cca0ff0e.webp"
       ]
     }
   ],
@@ -5392,11 +5392,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/31fd493b5fab163f9a2d8bddeedf1a1e17a1d885.webp",
-        "https://img.cofynd.com/images/latest_images_2024/448660eb3e7510de6808dfa2128570e3bc29b381.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bbfe22c34e2dfa71e940a05190c8e8ded20db2e6.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f9281528475c492bf1ed563de855b052d4bd7209.webp",
-        "https://img.cofynd.com/images/original/66e97384b3e8fff86453c74021b59ee823bed78a.jpg"
+        "/images/pune/1c65d8d4a086b2.webp",
+        "/images/pune/e95cde28b3447d.webp",
+        "/images/pune/9eb885b2a0ffd7.webp",
+        "/images/pune/2c56b3b782ceff.webp",
+        "/images/pune/819cbce7b3c6fb.webp"
       ]
     },
     {
@@ -5411,11 +5411,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹9,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/108e44d3d4995d298f0079d63cb29506636e32cd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/5a0c5088f1a3fcd2e21f0b4f8e474bb596ed415b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/643d8a9679b0672534f839ba039c9bf127eb0296.webp",
-        "https://img.cofynd.com/images/latest_images_2024/305b6bd07971b47555e2b79b65cae51810a9bf43.webp",
-        "https://img.cofynd.com/images/latest_images_2024/981f5da85f450667c290067fdb7cc47658012289.webp"
+        "/images/pune/b26d2450ca3dd3.webp",
+        "/images/pune/91e1ba0bcf45bb.webp",
+        "/images/pune/5e827ce2a0a99b.webp",
+        "/images/pune/a6b29e812031c2.webp",
+        "/images/pune/4c680c32fc7cee.webp"
       ]
     },
     {
@@ -5430,11 +5430,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,000 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/f809998409e326eec1589237d62fec35a0f5bff5.jpg",
-        "https://img.cofynd.com/images/original/f2c386881e1c1ffb15fec004a116835ec12d7e03.jpg",
-        "https://img.cofynd.com/images/original/67db7677286bc5d9920525e826712bc117d9fd36.jpg",
-        "https://img.cofynd.com/images/original/f3301766c8ef599ab9fccf4e79d8ffb05607f8cb.jpg",
-        "https://img.cofynd.com/images/original/bf82d800a2cc9ddc0818624e1675bb69056ff64e.jpg"
+        "/images/pune/3934760e1a5a27.webp",
+        "/images/pune/9f21fd6dd06926.webp",
+        "/images/pune/afbec7ee6c54fb.webp",
+        "/images/pune/4e98b881829cb4.webp",
+        "/images/pune/9f79c6c7142391.webp"
       ]
     },
     {
@@ -5449,11 +5449,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/0d6e037dab1d785b8417efaeb88062e5fe401324.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d1f9113ff0884b78a9fa4311f960260898c8fc11.webp",
-        "https://img.cofynd.com/images/latest_images_2024/21378d5ea48d948fc3239f135e0cb9cb822f00e9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/161abf6511e6b987f78cb460b8dc78f9a47cff41.webp",
-        "https://img.cofynd.com/images/latest_images_2024/626d6cfef31179efbb0f8ce55a55969f7a9bc168.webp"
+        "/images/pune/ba9bd0f6fdee45.webp",
+        "/images/pune/3595663f5e77a4.webp",
+        "/images/pune/4e2587a4cdd92d.webp",
+        "/images/pune/64b658a09e225f.webp",
+        "/images/pune/467939cca0ff0e.webp"
       ]
     },
     {
@@ -5468,9 +5468,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,500 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/2ea7d07f51cd08cdd53f7e6ec1d8132f6d7755e3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/b1057278a2c9eba28af65ed5ef1e357ab32e0c78.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9340221e4348fae5ec705fe960a057ca42d94818.webp"
+        "/images/pune/c8eb4f596292dd.webp",
+        "/images/pune/79c9b63c90101f.webp",
+        "/images/pune/fffbc302d8adf6.webp"
       ]
     },
     {
@@ -5485,11 +5485,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/8ce013856b6024104155c57e95f914ecdc6a675d.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8e1814b31a5a428c90b1aa16934c00c98e3f03b0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/0b499e7234f98da7b9e8768902555ab3bb1510cd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/e2efbf47de1a27ce0746ec69efa7b30ca348e744.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7e320d7c711d58e7ee7b5a9831a4cf35f2816a45.webp"
+        "/images/pune/a9755a4dbe9c24.webp",
+        "/images/pune/34cf7457cdfd5d.webp",
+        "/images/pune/f8deb2e7d15a3c.webp",
+        "/images/pune/0f3de98fee34ec.webp",
+        "/images/pune/bd0fe9ffae17c2.webp"
       ]
     },
     {
@@ -5504,11 +5504,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/2bfa1bc3232147a4fd239310f16932190aa00ac1.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8110cd399ca2809d231cfa01d2441cceb9706975.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8dabf8a3d8e1059fecfe892c993b4b8a072ef461.webp",
-        "https://img.cofynd.com/images/latest_images_2024/bce71136270eaeff908bf9d9f11a96efb6ff439e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/9ec128c4dc2005bb93d16ff548907d8e1e549be0.webp"
+        "/images/pune/ef0291d06a98ab.webp",
+        "/images/pune/b10629af9bf6bc.webp",
+        "/images/pune/d9fa7dba7523d3.webp",
+        "/images/pune/b5f289c93c9439.webp",
+        "/images/pune/c80c1b4c50d43e.webp"
       ]
     },
     {
@@ -5523,11 +5523,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹4,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/40e8ddf7973d82b1b434a36988da5fb5733578ef.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8e682f41942a667c000799ce5f4da4fae0f8487c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/8bb04c2010c6e4ab0d07f2e3d2361d20283f93dd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/446209614429d51bbe2cfa369feb4bdf012c50a9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4490283396d564f681e45972f6ec23f77f741906.webp"
+        "/images/pune/b78d91d9919bcb.webp",
+        "/images/pune/7012bb88f13e8c.webp",
+        "/images/pune/edeaced2474b21.webp",
+        "/images/pune/fc44fe83aa4966.webp",
+        "/images/pune/4677f0d1db08ed.webp"
       ]
     },
     {
@@ -5542,11 +5542,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/3a10fd7f1bedb1d5ecd272f0bf0d16aa347576e7.jpg",
-        "https://img.cofynd.com/images/original/e1e23064d108590bcb3319e45573bc49a2ceb395.jpg",
-        "https://img.cofynd.com/images/original/c1ca5ce9ec9caf7c6c1d9af4e976032b9e3021e1.jpg",
-        "https://img.cofynd.com/images/original/15e7d560c947c6bc900d3fb1003bfe9c77e398d2.jpg",
-        "https://img.cofynd.com/images/original/26959197d965a409b93036e1f4aab351a977fa27.jpg"
+        "/images/pune/39d116bea43a23.webp",
+        "/images/pune/69fabc432680f1.webp",
+        "/images/pune/0ee2e104195697.webp",
+        "/images/pune/8542b6b5b2ddfa.webp",
+        "/images/pune/bb6f11deb68dc2.webp"
       ]
     },
     {
@@ -5561,11 +5561,11 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/a256cd4951113bf5943fde8a27be959fe2109623.webp",
-        "https://img.cofynd.com/images/latest_images_2024/477bff14a9c20e08b290bc0a9b04ddbbdbc16abe.webp",
-        "https://img.cofynd.com/images/latest_images_2024/786968cb5563c1b0f636d89387708e287b2a85d0.webp",
-        "https://img.cofynd.com/images/latest_images_2024/10648a65ceed0815b4eaa18473a86281f697030b.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d896f530588b4f1743d26fee85b4dc9698aeeb21.webp"
+        "/images/pune/e0c35700ce4207.webp",
+        "/images/pune/d8e3e82f09d1b6.webp",
+        "/images/pune/8cd81f2e6bf5a8.webp",
+        "/images/pune/8d8f4d0e7ae21a.webp",
+        "/images/pune/56b06f7ba58c89.webp"
       ]
     }
   ],
@@ -5582,8 +5582,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/4a80ca81d529f233d965d48c442a59eae81aeb8e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/18d01923b21937c81ece74720c4bb548da9e6923.webp"
+        "/images/pune/2e4490878a473c.webp",
+        "/images/pune/812525c840f5b1.webp"
       ]
     },
     {
@@ -5598,9 +5598,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/b39104c49962b5a5c6c518188fde3de85b38c8aa.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a4687669c0a4674e47f10811d7bb4ed2aefeb342.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4c7a60fb21162e91020a89e34e90ffc3be615b8e.webp"
+        "/images/pune/5f59bd57e9216c.webp",
+        "/images/pune/035c689684e61c.webp",
+        "/images/pune/97d2a21a95e82a.webp"
       ]
     },
     {
@@ -5615,9 +5615,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹11,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/446209614429d51bbe2cfa369feb4bdf012c50a9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4490283396d564f681e45972f6ec23f77f741906.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f1424db42444f8b6a62f588f594c352e5d0ad72e.webp"
+        "/images/pune/fc44fe83aa4966.webp",
+        "/images/pune/4677f0d1db08ed.webp",
+        "/images/pune/fa350baa592d42.webp"
       ]
     },
     {
@@ -5632,9 +5632,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/201832e933dceb27eca847ecb0ab985c0a523123.webp",
-        "https://img.cofynd.com/images/latest_images_2024/f958e6462f64871243953ec4188180b7916964e3.webp",
-        "https://img.cofynd.com/images/latest_images_2024/07f5854f28ec6d447a35f49993b316f8cbfb6359.webp"
+        "/images/pune/a63d6fb5ed6858.webp",
+        "/images/pune/5e8c3724cef130.webp",
+        "/images/pune/0ded60973a4c23.webp"
       ]
     },
     {
@@ -5649,9 +5649,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/58e38018564757ef1e647239a79c576230d405bf.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d3adf265fe0edf92e91df3e7c03f82f5a302a427.webp",
-        "https://img.cofynd.com/images/latest_images_2024/3fadb97d9dada4a2b1a3366d16e59781a246da3c.webp"
+        "/images/pune/ba7e2a67ac1884.webp",
+        "/images/pune/d5690629d1723c.webp",
+        "/images/pune/30c3cd9dad6cff.webp"
       ]
     },
     {
@@ -5666,7 +5666,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/84defb26448d63bd51f9935a13db918b8c83b5d0.webp"
+        "/images/pune/0e3e96be24fbcf.webp"
       ]
     }
   ],
@@ -5683,9 +5683,9 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/original/f3301766c8ef599ab9fccf4e79d8ffb05607f8cb.jpg",
-        "https://img.cofynd.com/images/original/bf82d800a2cc9ddc0818624e1675bb69056ff64e.jpg",
-        "https://img.cofynd.com/images/latest_images_2024/b6760a4c0e264699a83513b1857d23c8bb786ccb.webp"
+        "/images/pune/4e98b881829cb4.webp",
+        "/images/pune/9f79c6c7142391.webp",
+        "/images/pune/c04fd6ec724c52.webp"
       ]
     },
     {
@@ -5700,8 +5700,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/6297eae70f6a33a9979f3763f030c34d35c46c1c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/3cd33975d246b6bd02d73f5da56af5ed5f1ae6c5.webp"
+        "/images/pune/68397b5fdff6b7.webp",
+        "/images/pune/84469db9c56a4c.webp"
       ]
     },
     {
@@ -5716,8 +5716,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/2a786d0c42639dc40b1e83fd3bcb82556b32d68c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/78405af99fbd9ef42ba49f9e4940abbdef53b275.webp"
+        "/images/pune/07a29230e1de4c.webp",
+        "/images/pune/04cca6db878d38.webp"
       ]
     },
     {
@@ -5732,8 +5732,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/58e38018564757ef1e647239a79c576230d405bf.webp",
-        "https://img.cofynd.com/images/latest_images_2024/d3adf265fe0edf92e91df3e7c03f82f5a302a427.webp"
+        "/images/pune/ba7e2a67ac1884.webp",
+        "/images/pune/d5690629d1723c.webp"
       ]
     },
     {
@@ -5748,8 +5748,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,199 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/3fadb97d9dada4a2b1a3366d16e59781a246da3c.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a7d260dc22a9b5a408205687527cb1a2814cc783.webp"
+        "/images/pune/30c3cd9dad6cff.webp",
+        "/images/pune/82671ffd862709.webp"
       ]
     },
     {
@@ -5764,8 +5764,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,899 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/d64227e9a1882c9baf00c837dae646a58ff8d8cd.webp",
-        "https://img.cofynd.com/images/latest_images_2024/201832e933dceb27eca847ecb0ab985c0a523123.webp"
+        "/images/pune/386f99a0b896aa.webp",
+        "/images/pune/a63d6fb5ed6858.webp"
       ]
     }
   ],
@@ -5782,7 +5782,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/bb629c8a53d66f187aeb5bf553ad5e279af05a5c.webp"
+        "/images/pune/d98e0c4658d93f.webp"
       ]
     },
     {
@@ -5797,8 +5797,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/e3eb27b9d83b4a67b815a558faf150ea3f4a8a25.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6a850a02e071c4d4507b9af18a66efba8265f666.webp"
+        "/images/pune/03b712d8c07079.webp",
+        "/images/pune/9a8fa3a481b8fc.webp"
       ]
     },
     {
@@ -5813,8 +5813,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/00852e69198f4610f5251085cbe5f6f33d72a488.webp",
-        "https://img.cofynd.com/images/latest_images_2024/fe26d0e20ddaf03e8947342e7765769c3b7b5cd9.webp"
+        "/images/pune/be163326df84fe.webp",
+        "/images/pune/4045c58653b0ff.webp"
       ]
     },
     {
@@ -5829,8 +5829,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,199 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/50ffa88db04bd7bb35b184d61839be6b54b2d459.webp",
-        "https://img.cofynd.com/images/latest_images_2024/c2e746539de0b5efcf0599f153b8680c8ad5ffe3.webp"
+        "/images/pune/a785c393acf3d1.webp",
+        "/images/pune/b72f946b34e004.webp"
       ]
     },
     {
@@ -5845,8 +5845,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,799 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/b39104c49962b5a5c6c518188fde3de85b38c8aa.webp",
-        "https://img.cofynd.com/images/latest_images_2024/a4687669c0a4674e47f10811d7bb4ed2aefeb342.webp"
+        "/images/pune/5f59bd57e9216c.webp",
+        "/images/pune/035c689684e61c.webp"
       ]
     },
     {
@@ -5861,8 +5861,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,599 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/4c7a60fb21162e91020a89e34e90ffc3be615b8e.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6300c42f03e2256f34941fd4951f36e7ba5a8aad.webp"
+        "/images/pune/97d2a21a95e82a.webp",
+        "/images/pune/f90c2c34a1055e.webp"
       ]
     }
   ],
@@ -5879,7 +5879,7 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/84defb26448d63bd51f9935a13db918b8c83b5d0.webp"
+        "/images/pune/0e3e96be24fbcf.webp"
       ]
     },
     {
@@ -5894,8 +5894,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹8,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/7ef6faeab4bf7be24db4493b03a5c6813043a62f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7e54f22dd07e39e40c4dd21bc597e63c91dd04f8.webp"
+        "/images/pune/af31c1da025021.webp",
+        "/images/pune/ca408a429fc641.webp"
       ]
     },
     {
@@ -5910,8 +5910,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,299 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/446209614429d51bbe2cfa369feb4bdf012c50a9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4490283396d564f681e45972f6ec23f77f741906.webp"
+        "/images/pune/fc44fe83aa4966.webp",
+        "/images/pune/4677f0d1db08ed.webp"
       ]
     },
     {
@@ -5926,8 +5926,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,799 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/b6760a4c0e264699a83513b1857d23c8bb786ccb.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6297eae70f6a33a9979f3763f030c34d35c46c1c.webp"
+        "/images/pune/c04fd6ec724c52.webp",
+        "/images/pune/68397b5fdff6b7.webp"
       ]
     },
     {
@@ -5942,8 +5942,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/3cd33975d246b6bd02d73f5da56af5ed5f1ae6c5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2a786d0c42639dc40b1e83fd3bcb82556b32d68c.webp"
+        "/images/pune/84469db9c56a4c.webp",
+        "/images/pune/07a29230e1de4c.webp"
       ]
     },
     {
@@ -5958,8 +5958,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/78405af99fbd9ef42ba49f9e4940abbdef53b275.webp",
-        "https://img.cofynd.com/images/latest_images_2024/58e38018564757ef1e647239a79c576230d405bf.webp"
+        "/images/pune/04cca6db878d38.webp",
+        "/images/pune/ba7e2a67ac1884.webp"
       ]
     }
   ],
@@ -5976,8 +5976,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/7ef6faeab4bf7be24db4493b03a5c6813043a62f.webp",
-        "https://img.cofynd.com/images/latest_images_2024/7e54f22dd07e39e40c4dd21bc597e63c91dd04f8.webp"
+        "/images/pune/af31c1da025021.webp",
+        "/images/pune/ca408a429fc641.webp"
       ]
     },
     {
@@ -5992,8 +5992,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,999 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/446209614429d51bbe2cfa369feb4bdf012c50a9.webp",
-        "https://img.cofynd.com/images/latest_images_2024/4490283396d564f681e45972f6ec23f77f741906.webp"
+        "/images/pune/fc44fe83aa4966.webp",
+        "/images/pune/4677f0d1db08ed.webp"
       ]
     },
     {
@@ -6008,8 +6008,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,899 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/b6760a4c0e264699a83513b1857d23c8bb786ccb.webp",
-        "https://img.cofynd.com/images/latest_images_2024/6297eae70f6a33a9979f3763f030c34d35c46c1c.webp"
+        "/images/pune/c04fd6ec724c52.webp",
+        "/images/pune/68397b5fdff6b7.webp"
       ]
     },
     {
@@ -6024,8 +6024,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹5,499 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/3cd33975d246b6bd02d73f5da56af5ed5f1ae6c5.webp",
-        "https://img.cofynd.com/images/latest_images_2024/2a786d0c42639dc40b1e83fd3bcb82556b32d68c.webp"
+        "/images/pune/84469db9c56a4c.webp",
+        "/images/pune/07a29230e1de4c.webp"
       ]
     },
     {
@@ -6040,8 +6040,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹6,299 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/78405af99fbd9ef42ba49f9e4940abbdef53b275.webp",
-        "https://img.cofynd.com/images/latest_images_2024/58e38018564757ef1e647239a79c576230d405bf.webp"
+        "/images/pune/04cca6db878d38.webp",
+        "/images/pune/ba7e2a67ac1884.webp"
       ]
     },
     {
@@ -6056,8 +6056,8 @@ export const areaExtraOfficeCards = {
       "priceFormatted": "₹7,199 / Month",
       "ctaText": "Get Quote",
       "images": [
-        "https://img.cofynd.com/images/latest_images_2024/d3adf265fe0edf92e91df3e7c03f82f5a302a427.webp",
-        "https://img.cofynd.com/images/latest_images_2024/3fadb97d9dada4a2b1a3366d16e59781a246da3c.webp"
+        "/images/pune/d5690629d1723c.webp",
+        "/images/pune/30c3cd9dad6cff.webp"
       ]
     }
   ]
@@ -6081,10 +6081,10 @@ export const similarPuneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/4a80ca81d529f233d965d48c442a59eae81aeb8e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/18d01923b21937c81ece74720c4bb548da9e6923.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f1424db42444f8b6a62f588f594c352e5d0ad72e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cb409206a0b378fd158916c34e85aea5f1dac7ee.webp'
+      '/images/pune/2e4490878a473c.webp',
+      '/images/pune/812525c840f5b1.webp',
+      '/images/pune/fa350baa592d42.webp',
+      '/images/pune/f68f71c04e6fdf.webp'
     ]
   },
   {
@@ -6099,10 +6099,10 @@ export const similarPuneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/36b634a822eb32b1e9014a4b2872d139e50a05bf.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d364e998ed08b0dc4305c4e7499603e893b01358.webp',
-      'https://img.cofynd.com/images/latest_images_2024/99e7831a54909d51961ae7ad800e4ed8c9072bb2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4a80ca81d529f233d965d48c442a59eae81aeb8e.webp'
+      '/images/pune/1363c33d25b6a4.webp',
+      '/images/pune/4766fcf06f9ebb.webp',
+      '/images/pune/a77fd41c13d1d1.webp',
+      '/images/pune/2e4490878a473c.webp'
     ]
   },
   {
@@ -6117,10 +6117,10 @@ export const similarPuneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/b51cfb296e1d87a35723c9d4a3b957be96ea73cd.webp',
-      'https://img.cofynd.com/images/latest_images_2024/18d01923b21937c81ece74720c4bb548da9e6923.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f1424db42444f8b6a62f588f594c352e5d0ad72e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cb409206a0b378fd158916c34e85aea5f1dac7ee.webp'
+      '/images/bangalore/2ae1f5dc426921.webp',
+      '/images/pune/812525c840f5b1.webp',
+      '/images/pune/fa350baa592d42.webp',
+      '/images/pune/f68f71c04e6fdf.webp'
     ]
   },
   {
@@ -6135,10 +6135,10 @@ export const similarPuneOfficeCards = [
     priceFormatted: '₹10,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/a36d09bad7175ca9643ad8e88f77462bd8ec36e1.webp',
-      'https://img.cofynd.com/images/latest_images_2024/36b634a822eb32b1e9014a4b2872d139e50a05bf.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d364e998ed08b0dc4305c4e7499603e893b01358.webp',
-      'https://img.cofynd.com/images/latest_images_2024/99e7831a54909d51961ae7ad800e4ed8c9072bb2.webp'
+      '/images/bangalore/0b593da45a0ec7.webp',
+      '/images/pune/1363c33d25b6a4.webp',
+      '/images/pune/4766fcf06f9ebb.webp',
+      '/images/pune/a77fd41c13d1d1.webp'
     ]
   },
   {
@@ -6153,10 +6153,10 @@ export const similarPuneOfficeCards = [
     priceFormatted: '₹9,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/8a42a52f0d08b1fe8fbc67d8a16ee3a22553597b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4a80ca81d529f233d965d48c442a59eae81aeb8e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/18d01923b21937c81ece74720c4bb548da9e6923.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cb409206a0b378fd158916c34e85aea5f1dac7ee.webp'
+      '/images/bangalore/11ac585336c73d.webp',
+      '/images/pune/2e4490878a473c.webp',
+      '/images/pune/812525c840f5b1.webp',
+      '/images/pune/f68f71c04e6fdf.webp'
     ]
   },
   {
@@ -6171,10 +6171,10 @@ export const similarPuneOfficeCards = [
     priceFormatted: '₹11,500 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/99e7831a54909d51961ae7ad800e4ed8c9072bb2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/36b634a822eb32b1e9014a4b2872d139e50a05bf.webp',
-      'https://img.cofynd.com/images/latest_images_2024/d364e998ed08b0dc4305c4e7499603e893b01358.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4a80ca81d529f233d965d48c442a59eae81aeb8e.webp'
+      '/images/pune/a77fd41c13d1d1.webp',
+      '/images/pune/1363c33d25b6a4.webp',
+      '/images/pune/4766fcf06f9ebb.webp',
+      '/images/pune/2e4490878a473c.webp'
     ]
   },
   {
@@ -6189,10 +6189,10 @@ export const similarPuneOfficeCards = [
     priceFormatted: '₹13,000 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/b51cfb296e1d87a35723c9d4a3b957be96ea73cd.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a36d09bad7175ca9643ad8e88f77462bd8ec36e1.webp',
-      'https://img.cofynd.com/images/latest_images_2024/18d01923b21937c81ece74720c4bb548da9e6923.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cb409206a0b378fd158916c34e85aea5f1dac7ee.webp'
+      '/images/bangalore/2ae1f5dc426921.webp',
+      '/images/bangalore/0b593da45a0ec7.webp',
+      '/images/pune/812525c840f5b1.webp',
+      '/images/pune/f68f71c04e6fdf.webp'
     ]
   },
   {
@@ -6207,10 +6207,10 @@ export const similarPuneOfficeCards = [
     priceFormatted: '₹8,500 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/4a80ca81d529f233d965d48c442a59eae81aeb8e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f1424db42444f8b6a62f588f594c352e5d0ad72e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/36b634a822eb32b1e9014a4b2872d139e50a05bf.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cb409206a0b378fd158916c34e85aea5f1dac7ee.webp'
+      '/images/pune/2e4490878a473c.webp',
+      '/images/pune/fa350baa592d42.webp',
+      '/images/pune/1363c33d25b6a4.webp',
+      '/images/pune/f68f71c04e6fdf.webp'
     ]
   },
   {
@@ -6225,10 +6225,10 @@ export const similarPuneOfficeCards = [
     priceFormatted: '₹7,999 / month',
     ctaText: 'Get Quote',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/d364e998ed08b0dc4305c4e7499603e893b01358.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8a42a52f0d08b1fe8fbc67d8a16ee3a22553597b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/18d01923b21937c81ece74720c4bb548da9e6923.webp',
-      'https://img.cofynd.com/images/latest_images_2024/cb409206a0b378fd158916c34e85aea5f1dac7ee.webp'
+      '/images/pune/4766fcf06f9ebb.webp',
+      '/images/bangalore/11ac585336c73d.webp',
+      '/images/pune/812525c840f5b1.webp',
+      '/images/pune/f68f71c04e6fdf.webp'
     ]
   }
 ];
@@ -6273,70 +6273,70 @@ export const topPuneCoworkingLocations = [
     id: 'loc-baner',
     name: 'Baner',
     title: 'Coworking Space in Baner',
-    image: 'https://img.cofynd.com/images/latest_images_2024/b51cfb296e1d87a35723c9d4a3b957be96ea73cd.webp',
+    image: '/images/bangalore/2ae1f5dc426921.webp',
     ctaText: 'Explore Spaces'
   },
   {
     id: 'loc-kharadi',
     name: 'Kharadi',
     title: 'Coworking Space in Kharadi',
-    image: 'https://img.cofynd.com/images/latest_images_2024/a36d09bad7175ca9643ad8e88f77462bd8ec36e1.webp',
+    image: '/images/bangalore/0b593da45a0ec7.webp',
     ctaText: 'Explore Spaces'
   },
   {
     id: 'loc-viman-nagar',
     name: 'Viman Nagar',
     title: 'Coworking Space in Viman Nagar',
-    image: 'https://img.cofynd.com/images/latest_images_2024/8a42a52f0d08b1fe8fbc67d8a16ee3a22553597b.webp',
+    image: '/images/bangalore/11ac585336c73d.webp',
     ctaText: 'Explore Spaces'
   },
   {
     id: 'loc-koregaon-park',
     name: 'Koregaon Park',
     title: 'Coworking Space in Koregaon Park',
-    image: 'https://img.cofynd.com/images/latest_images_2024/323979251e5458d1485f20d1ff9fcc33b230dfb8.webp',
+    image: '/images/bangalore/f94af735ba9cd1.webp',
     ctaText: 'Explore Spaces'
   },
   {
     id: 'loc-wakad',
     name: 'Wakad',
     title: 'Coworking Space in Wakad',
-    image: 'https://img.cofynd.com/images/latest_images_2024/d72385e6df621c44142ed89e03ee20dd32220d9d.webp',
+    image: '/images/bangalore/5c93620676e961.webp',
     ctaText: 'Explore Spaces'
   },
   {
     id: 'loc-balewadi',
     name: 'Balewadi',
     title: 'Coworking Space in Balewadi',
-    image: 'https://img.cofynd.com/images/latest_images_2024/1288e19a7b909ea9ebbe71a2fa95c50736afc7c7.webp',
+    image: '/images/bangalore/a9f636568db97a.webp',
     ctaText: 'Explore Spaces'
   },
   {
     id: 'loc-hinjewadi',
     name: 'Hinjewadi',
     title: 'Coworking Space in Hinjewadi',
-    image: 'https://img.cofynd.com/images/latest_images_2024/ad7fa46d9bdb766ddb3da837e007525c9d1a0a11.webp',
+    image: '/images/bangalore/6d01593a30e2da.webp',
     ctaText: 'Explore Spaces'
   },
   {
     id: 'loc-kothrud',
     name: 'Kothrud',
     title: 'Coworking Space in Kothrud',
-    image: 'https://img.cofynd.com/images/latest_images_2024/d0477af6807946ce717972841b30b7b5613cdfb9.webp',
+    image: '/images/bangalore/873f9ab731b8ab.webp',
     ctaText: 'Explore Spaces'
   },
   {
     id: 'loc-aundh',
     name: 'Aundh',
     title: 'Coworking Space in Aundh',
-    image: 'https://img.cofynd.com/images/latest_images_2024/a65d621179742f9abdf246d47ca5ed37d4afc550.webp',
+    image: '/images/delhi/546c83252e5e1f.webp',
     ctaText: 'Explore Spaces'
   },
   {
     id: 'loc-pimple-saudagar',
     name: 'Pimple Saudagar',
     title: 'Coworking Space in Pimple Saudagar',
-    image: 'https://img.cofynd.com/images/latest_images_2024/a87f477a78e4651b34c63890a6f9a119e33262b4.webp',
+    image: '/images/delhi/eb8f4e414a44eb.webp',
     ctaText: 'Explore Spaces'
   }
 ];

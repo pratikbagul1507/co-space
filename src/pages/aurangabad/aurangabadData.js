@@ -25,10 +25,10 @@ export const aurangabadSpaces = [
     priceNote: 'Per desk, Qdesq listing (myHQ ₹6,000, CoworkingCafe ₹7,500)',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1662546321/pnwlxbo6arii7cvy4zwy.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1662546321/b2tmiklytqguudbnqsqh.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1662546297/swotwohfiw24s7fxvcx2.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1662546304/xpxcbzd2peuuhglfhqkl.jpg'
+      '/images/aurangabad/a96095a204cbd1.webp',
+      '/images/aurangabad/1700344cfb4f91.webp',
+      '/images/aurangabad/02ef09a6cde544.webp',
+      '/images/aurangabad/4f2ad0d8e4747d.webp'
     ]
   },
   {
@@ -50,9 +50,9 @@ export const aurangabadSpaces = [
     priceNote: 'Per desk, Qdesq listing (myHQ ₹6,000, CoworkingCafe ₹7,500)',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/v1675164702/wqrdp8sm2jqmijgak6kr.webp',
-      'https://qdesq.imagekit.io/image/upload/v1675164702/fkhiby1yganxyqcppjbu.webp',
-      'https://cdn.coworkingcafe.com/images/0CBFD0CB-04A5-4BF6-B611-29AA2B7FA6FA/82369.jpg'
+      '/images/aurangabad/b25ffdfc8f52de.webp',
+      '/images/aurangabad/d4d015aeceff7f.webp',
+      '/images/aurangabad/45a3ae1a4cf3a4.webp'
     ]
   },
   {
@@ -74,9 +74,9 @@ export const aurangabadSpaces = [
     priceNote: 'Per desk, Qdesq and myHQ listings',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1669463643/ht0s7p34nd3kspxqdzro.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1669560674/qzqkyr5ywbf4oylqq9i3.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1669464315/vkmafqfdeglb0pq3v6db.jpg'
+      '/images/aurangabad/d62437bede830a.webp',
+      '/images/aurangabad/b37fe42ebd4909.webp',
+      '/images/aurangabad/375d88664a4e85.webp'
     ]
   },
   {
@@ -98,11 +98,11 @@ export const aurangabadSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1718709913/pkvvai4ae72pluydyrtk.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1718709913/fsqkc1oawsgoaktykxsu.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1718709913/sxr8ordmlnze7y5sy7fb.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1718709913/uttgvwakvesjmqrtgl43.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1718709913/ryocfikuzgxrqf5rlh8f.webp'
+      '/images/aurangabad/95910f67e76d22.webp',
+      '/images/aurangabad/ef03eb64adeace.webp',
+      '/images/aurangabad/45ed4a14aa1131.webp',
+      '/images/aurangabad/a3d45d564ba7c0.webp',
+      '/images/aurangabad/cb35b7c9f7d67c.webp'
     ]
   },
   {
@@ -122,10 +122,10 @@ export const aurangabadSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/2023-02-16.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/IMG-20220831-WA0058.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/IMG-20220831-WA0040.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/2022-09-03.jpg'
+      '/images/aurangabad/1e7987fb885ed4.webp',
+      '/images/aurangabad/7d4af0eee46b39.webp',
+      '/images/aurangabad/f47d598a60e63c.webp',
+      '/images/aurangabad/c0a983d106c17e.webp'
     ]
   },
   {
@@ -145,10 +145,10 @@ export const aurangabadSpaces = [
     priceNote: 'Per desk, myHQ quoted price (negotiable)',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/IMG-20221018-WA0002.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/2022-10-21-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/IMG-20221018-WA0004.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/2022-10-21.jpg'
+      '/images/aurangabad/534b525b79dc9f.webp',
+      '/images/aurangabad/8ed0ed3cc6d3ea.webp',
+      '/images/aurangabad/ff1b476d0ebf25.webp',
+      '/images/aurangabad/dbfb61db8ec06e.webp'
     ]
   },
   {
@@ -168,9 +168,9 @@ export const aurangabadSpaces = [
     priceNote: 'Per desk, myHQ quoted price (negotiable)',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/07/WhatsApp-Image-2021-10-25-at-3.43.40-PM-4.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/2022-02-23-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/07/Scale-exterior.jpg'
+      '/images/aurangabad/5128204b486791.webp',
+      '/images/aurangabad/1580961f4722ce.webp',
+      '/images/aurangabad/15aeeb000f3de3.webp'
     ]
   },
   {
@@ -192,8 +192,8 @@ export const aurangabadSpaces = [
     ctaText: 'Get Quote',
     website: 'https://networkcoworking.net/',
     images: [
-      'https://networkcoworking.net/web/image/1287-f2e91bf3/6.webp',
-      'https://networkcoworking.net/web/image/1288-8b3b1de4/4.webp'
+      '/images/aurangabad/bb7bf2d2937ad9.webp',
+      '/images/aurangabad/846380366e9cc4.webp'
     ]
   }
 ];
@@ -219,7 +219,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -231,14 +231,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

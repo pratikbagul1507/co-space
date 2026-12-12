@@ -29,10 +29,10 @@ export const dharamshalaMcleodGanjSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1718867845/jr43mwup6qee3afewn0p.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1718696078/nwh80p3kr2ryfwsmgndu.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1718696078/ovuktjtx99dwv3uv9fdz.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1718696088/rerr6ujiwbthoome5oqf.jpg'
+      '/images/dharamshala-mcleod-ganj/ea245d729372eb.webp',
+      '/images/dharamshala-mcleod-ganj/e9db9cdc03aa03.webp',
+      '/images/dharamshala-mcleod-ganj/c15148e7cc9ae4.webp',
+      '/images/dharamshala-mcleod-ganj/e77ff72da4a224.webp'
     ]
   },
   {
@@ -54,7 +54,7 @@ export const dharamshalaMcleodGanjSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/62a83abe2072668e0a4443d20b65056f_815z__odp.jpg'
+      '/images/dharamshala-mcleod-ganj/9d5e0d44a229ed.webp'
     ]
   },
   {
@@ -76,10 +76,10 @@ export const dharamshalaMcleodGanjSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1693217915/mbdmpfv5m3bgd1a6mwdg.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1693217877/qsa6wqknjc05vt3h3o1x.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1693217877/eu3jvimwohyh88ewd3fo.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1693217878/iu9nbzchnpyii49t9jvo.webp'
+      '/images/dharamshala-mcleod-ganj/60ed46c921cbf1.webp',
+      '/images/dharamshala-mcleod-ganj/a5f6c973aa3a0c.webp',
+      '/images/dharamshala-mcleod-ganj/bd309372c8ecea.webp',
+      '/images/dharamshala-mcleod-ganj/109090a95b1387.webp'
     ]
   },
   {
@@ -101,10 +101,10 @@ export const dharamshalaMcleodGanjSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1610003708/fhehr0p6ry43w9mwryd3.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1610003708/bwwlllyrbxcrtqnnt6ki.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1610003708/zmk2tdzfe3y8yucrccwu.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1610003709/ortfugdekp0skw6lkbb1.jpg'
+      '/images/dharamshala-mcleod-ganj/c1c8d1040567c7.webp',
+      '/images/dharamshala-mcleod-ganj/1f8b9d09e8a870.webp',
+      '/images/dharamshala-mcleod-ganj/0e44831757c132.webp',
+      '/images/dharamshala-mcleod-ganj/8048a4a9bf4e27.webp'
     ]
   }
 ];
@@ -130,7 +130,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -142,14 +142,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

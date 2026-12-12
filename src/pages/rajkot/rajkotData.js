@@ -21,11 +21,11 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('7940061326483726615'),
     images: [
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52958/Serviced-Office-%28Classic%29-Gujarat-Rajkot-305-150-Feet-Ring-Road-Screenshot-2025-07-03-122018.png',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52958/Serviced-Office-%28Classic%29-Gujarat-Rajkot-305-150-Feet-Ring-Road-Screenshot-2025-07-03-121942.png',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52958/Serviced-Office-%28Classic%29-Gujarat-Rajkot-305-150-Feet-Ring-Road-Screenshot-2025-07-03-121923.png',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52958/Serviced-Office-%28Classic%29-Gujarat-Rajkot-305-150-Feet-Ring-Road-Screenshot-2025-07-03-121900.png',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/52958/Serviced-Office-%28Classic%29-Gujarat-Rajkot-305-150-Feet-Ring-Road-IMG3840-1024x683.jpg'
+      '/images/rajkot/0400ebbb647c79.webp',
+      '/images/rajkot/b9f1e8227b206e.webp',
+      '/images/rajkot/d99cfcc559f97a.webp',
+      '/images/rajkot/2e942cccfafc54.webp',
+      '/images/rajkot/cd53a309eaa167.webp'
     ]
   },
   {
@@ -41,7 +41,7 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('15591187710335537643'),
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QXR9MSnqDT4ss6eOW-xOaVr1ZHwWkDQIsjgwOoLbG6n-9k8FwIn3UpMzHZNcr1eAhEL56RCxDPwmw3HCabDsSssZRvpBRpDaJKPOp4g6Db_JuAJjilYoOGoXsNZH7l7B66czwH0w=w1200-h675-k-no'
+      '/images/rajkot/2408846afa61d0.webp'
     ]
   },
   {
@@ -57,7 +57,7 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('443450269484646806'),
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SCyBZnUMnBzW42Wk6T_GQIIDuVIwDJcwju2rFi1Ti1GYEnKPKUPz26USfquaVLEIsI_12fk_0fWZtJcl8VaEF_EOzUmPbOi7sl3ZrGaQurlsahEZuijLoQjthOx8GjSBx-7fXwx-6B6bog=w1200-h675-k-no'
+      '/images/rajkot/7b5726d6bd0bb5.webp'
     ]
   },
   {
@@ -73,7 +73,7 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('13766091493186753744'),
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S-pfKy_MqynXF6xi0OZN7E9JQKaFqAr28WKGlZlBnI7RlSpdHmCbUSnuTkliW7BePDy_yZHlQgUJMSeVd3a4aYOO-_1lPvs3HFo5shjDhN2RjLFaLu0maSIh5RkOQ-5YbByE8=w1200-h675-k-no'
+      '/images/rajkot/19c78f2dccf0bb.webp'
     ]
   },
   {
@@ -89,8 +89,8 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('2280936948836680930'),
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RyRPZJRWvwF2lt7tpE3e-m6Vs6Ifk1LniSwplUG4yMItRCLFaO-G9inVy8QGp4RPS0n6tTw4Fi4CNvCfAPNXxFihsjnP2gFRr2RSkb4w42bsmb8estcdkB6MhtEGpPX1PTrbBG5A=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T9PBqmQAtYFU434Z3RaxcHKh1b9Ev_Oan8fomeX-WA-waG33_1iz6Jewmk2KVeZKhsuAiGWICBqaq7RQWmGVya2oZCsw9pCs92agqc5qmrVdYmz2c38B_xj_r0GRy9ol0tOjvc=w1200-h675-k-no'
+      '/images/rajkot/ff4d4b18eae789.webp',
+      '/images/rajkot/25dfa60b56e667.webp'
     ]
   },
   {
@@ -106,8 +106,8 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('1493404370987661295'),
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TkMHTriopYpF9g32CYTj_qfZbnoqeuAuT9jFM1Szwov6yX1BEeMeV-DG-UGwFEMLlTGapVh9W6qfhW1y1WfY-GE8z42-2V9z9Xm6QvjJ5ISvexuedZtlLPx5Vth5i6Uk_tP3EgtjNRWxsJ=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QoU-lTZsNyXuJj1c9yPOPUnkSUr2yrjU-uUPqZ-OLPGlblok2iExDnaBrCJh1hhhpRHTi_bj9bFTfH2UVkMpziYeqDLQ5c0JWMSGxV1LMcJAzqBEw4unM0512Rf_0HVjYw2NTYeGKYjvoh=w1200-h675-k-no'
+      '/images/rajkot/06e3941aef7171.webp',
+      '/images/rajkot/9e21197dbbe4cf.webp'
     ]
   },
   {
@@ -123,9 +123,9 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('8443635319306607962'),
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SfvLx18DxkXYgdK0dgGE3nDG0YJ37kT4z_DaAdUi5OR8168N43kKDv_Ty2JzZ5zJouxpSKsjHwhWNiJTZdNVy08iYWPJgQqGENO1uBhaEDEQXj4UkCEEiv2YOSINulwque8zGiEnsZpvNy=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SXee187zmTD8V6iSVCaBPGDrS2zY20slLyjClrQqfsT4o-QLsNhdrU0Podjy0K1tVMv6OIGWACAbKG6gASp4Ipt8v6MDYIQXr3vptUH6elbBh9oep8iKcDT3cTtwsJOW4jxdv0IK6G3To=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RBZPzlE_38OemS4tKJb57J677a4EWY6bBo4-_e4jyl42XUNoyNnVQjz1JBVulhD9ufvdlF5pEOzgaBGU-T3Ijoa4skxRLtAyPNHkNl-jVPEihxPW2kp4i1pxBadH-RElvoC6alqvqGcGOG=w1200-h675-k-no'
+      '/images/rajkot/de7c0b02a19e4e.webp',
+      '/images/rajkot/8bf8a8ce807c82.webp',
+      '/images/rajkot/b442127b67f702.webp'
     ]
   },
   {
@@ -141,9 +141,9 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('3663945715296638488'),
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T-B5En4iTFjLklvhSz-TvnBbnvteRs5kLgYNtM6sjpqTLHIVqfGSnsId6VLLhThrQlIPa0_AM6aPHMl1s4BntYLV2IHMhfWBw4qPOWAcfyCHJGVwM0gz450MJTDdSQX7TbFw4A=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RLf322AWKPDY9V7iTumu24dq1iez9DpkoAfdlu8uXFq8Y6Sk2LdM0sRcBHZbq4s86rFXMcFROtzTw-JGRRwNArrC0EdriOUVkbuuAqjz6Aw2UMtiTbm7a2Wknb2MqJ6_K31HgdaA=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SX0NjmQYYmnpwpCH_Y1Z0DuEIoZNkiK3GNcbHHPHFIwpF9hGKX13M8EbauJQ3-M0ShizWt7t8wCnNh2428iHz3-5T7kp-ZczvE7S9HS1shSFo-qbrbXZ47KSRGO6aYAw1Vc_spJg=w1200-h675-k-no'
+      '/images/rajkot/0af887b183780a.webp',
+      '/images/rajkot/44ef6b628a53e4.webp',
+      '/images/rajkot/ff6641cdad5779.webp'
     ]
   },
   {
@@ -159,9 +159,9 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=GloCal+CoWorking+Rajkot',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q9SxWc83vvaWc5aniv2h5cUnPYR4HKEoeunAsXBR4amROW9nZyxADVDWMZ_j4ALa7BY6PAEj4R8EosGkEA2fg3DErOFUg7aJ-U6Zmsf7P17F2QIzbSvK-JlCi3vSRpfoi2DwsY=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R3Kg1NzAkjbK4bf_-jdOqawx-3kbw-F6coXpZP61cBU7-GDDgAa0L-qkWzsk17PC5g0dPqaXP_x9esXq81krkwaczRay5pYlI1STBIKB0SCWU6-xCTkcI02jJuIJpw65H1JRRQ=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qa18WZOUnRIOFOJi_-yg289ZCJkDGneJSGWFoxdQdBfQwne6OtYnDDtZiueD3I1-YQecSw09pcy8_4Q98Ib4WVyRoorAimX4kZum_tCPsFJUEi3bVxgbMv2pXnpVfOCdAo_BaR=w1200-h675-k-no'
+      '/images/rajkot/f52cda70136352.webp',
+      '/images/rajkot/365fac6c0fd604.webp',
+      '/images/rajkot/ec90fc4af4273f.webp'
     ]
   },
   {
@@ -177,9 +177,9 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=The+Space+Coworking+Sardar+Nagar+Rajkot',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q176jCi4BBd-o39hd-WZjT6FmNCLXyPkKKDPwGcNLPIJc4aF4QHUu2XrP49mHyR3nfwU4b0_b1qYpm3p3qbi4nev_3emTAnvrw791rF0XKtud8w1P-2sfjA5EM00NvgbrNaIpV=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SEsUE8HD7UD05CBRD0kbCEKlhrbUzrdmiQ3wQCAHam8B5-4mYdwn2NQRpwdMOL5CMwHTCbFp8Qi0LkBrafsFRKwkBs4-sl2dLaL_LDD3iW6_Nhp43lThZGNlKFi_CESX0Vds2x=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TLW_RGaUzn1h2_bKuMVs2HmX1jrhXxHzm2jCwbMEl_LlAAvRSAHlz5npdS_eX67HFmFEDZpm-CbefRvVZcfd_LRJI8MFNJDkv2F_0tp6jPfxDs2u6fzqdoHwTuMq9RqLUay-5P=w1200-h675-k-no'
+      '/images/rajkot/2b59958ef60fce.webp',
+      '/images/rajkot/d6e3dd4e84b822.webp',
+      '/images/rajkot/6febc378dd177c.webp'
     ]
   },
   {
@@ -195,9 +195,9 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Sarson+Coworking+Rajkot',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T_kLEOrRkR77-xYuKI5rlMxRi9NWZ4yY3gIbM4jdUuEr6qyrQ2A42aA_y13CILZ_K72K8-EbpMTZS4hQTF-MfQIslTUCI3u1f3NeelnlHZxXQLgnrNvwObY1_H5Xb61xooWaKPyQ=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RKY8ATKFVB_OE2WATPslsXjo8rWPTn4oNKAvIbGQ5rAXYbPEDuc5F2bIYODwSr06sN8Sf3VeVZ09m-zvRQJIffOTdZbO9S_Lp0LEXZtqhcfpOPUvC0wq2e59HCTCswbCret_10=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TwD2jgGaJIUFZnbzzUtR166UAqWUTZrBZ-P0i9sJOk2zgEK8mSzb-IgaMuhDZ_32a7OHhxSymKeZwxwWoXwU5rDD1o5m8v_b4cZbuDBEC2vtSOe-vP8MWP3eT8xO2_o1-zjjtr2w=w1200-h675-k-no'
+      '/images/rajkot/1b543240ec29f4.webp',
+      '/images/rajkot/575df12bf23583.webp',
+      '/images/rajkot/6f0c6a5200732f.webp'
     ]
   },
   {
@@ -213,7 +213,7 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=7Circle+CoWorking+Rajkot',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T8Ov3CpOAQ54Bh7HTefT1H9KsjYg3ub1wjueAJQhPGC9UvgBoTmyLAXvkhrdZXjF5EhtVz86wg8GFPzXhYJ8gIDl8dRD8uiKNEtlYAYN9EhEcSGgsyb29Fcpogk-CVtkuiaGwasdf5L60t=w1200-h675-k-no'
+      '/images/rajkot/47bb9236021518.webp'
     ]
   },
   {
@@ -229,9 +229,9 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=YellowPass+Cafe+Cowork+Akshar+Marg+Rajkot',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Trr176V3BA8DGLBhJpcgbLNmwatX-HSBTjhkDfRdBAuTjmTL4QiLTrNt79-FumACOCOlCsj-5GwZOSw275CHo7G-ZdSIPzoTDvtbDmmzUFW_g8_uysnyNNWUTfUJUTmbUwXghQ30JDaOk=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SZDIa3-cebnwFlWbVlDN1iFHNr6sMZ83lApfIF0lmLdr9TtAeiDODlI6Syl4F06RKJZ9va1sa7ZF7vrBuCJ-djPwXBNj-bmslKFYpd8JV4v98_vDXEHYrebQibHdve0aimLse5XuOZtlmw=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TZc0qtPyH3jLPwwF8-FC6TBYeRqHJSG64b3Zjj-a9KVS1Qz6JhzVhmRjd0B9rXTDCDONC66rfpTW_hs6nxswi478nKZS-LGWIUzhgnc3rWlFwnX5VQP_OFIBuKbndyRqKP83HUYKc-ZEJe=w1200-h675-k-no'
+      '/images/rajkot/13583e6900367b.webp',
+      '/images/rajkot/7fc722b80bb243.webp',
+      '/images/rajkot/cc4d42dc37d14e.webp'
     ]
   },
   {
@@ -247,7 +247,7 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Rushabh+Business+Centre+Bhaktinagar+Rajkot',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SlSgJA1obLo00X-B1V3T8GExUeEHwAekCOdv_HFPTtMhZMqL5xjyl9kDp8IaFZQMiVRniGprLP58vKp9Bm_50Jd1VlgsSR8GRSJhor4OYoKIK5ZIuncbmUhRtivAXgfd06KAW0OQ=w1200-h675-k-no'
+      '/images/rajkot/1cfa5643abbebc.webp'
     ]
   },
   {
@@ -263,9 +263,9 @@ export const rajkotCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=IA+Spaces+RK+Iconic+150+Feet+Ring+Road+Rajkot',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TQTemC09WOXM-8QOy9RJRLFhrU3BtSiUmR3khZIHyjKshBteJx78D_xQp5SsfodrfB_ZDuRZpT4d90tdqbZBB_y_uldGUOpMOTlQ885D5mqdbD_WmASV8d5rI0qHLY7ZXOz4dVIHx4Mf40=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RlM3cRRmfPAHABQewzEPaM4jU1OJGzgPqdpVUMktYaK9ffHM7OpAWmqsvnRPV-p8luVOZVw2X9lVraIf6lJ5-jRpTn_i5igV_xN4-x8yb02JSd8X0F45bUuoBJwy-96nRfPEVDeJH52tdL=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qqya2meO7f0b0G2G-MFA2lLr2FJHl6hcrqfjDpOaiCsq-ycg5Gxc8p5jKumIxCFQcF3CjhShS1jTlQspC_kkt2PS2n5tWrvfdXn0iG__S1Ux-znBiP2jzkxD_vYRVIFk5fmg64taI_5T8=w1200-h675-k-no'
+      '/images/rajkot/34c116985d229e.webp',
+      '/images/rajkot/82a93b3f4bdd56.webp',
+      '/images/rajkot/141929067c6c2a.webp'
     ]
   }
 ];
@@ -298,7 +298,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -310,14 +310,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

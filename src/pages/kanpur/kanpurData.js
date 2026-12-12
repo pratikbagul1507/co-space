@@ -25,10 +25,7 @@ export const kanpurSpaces = [
     cabinPrice: null,
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
-    images: [
-      'https://www.mybranch.co.in/office/office_images/1741344840_264_11zon.jpg',
-      'https://www.mybranch.co.in/office/office_images/kanpur-recep.webp'
-    ]
+    images: ['/images/placeholder.svg']
   },
   {
     // Sources: https://www.qdesq.com/brand/cowo24x7/mall-road-kanpur-knp007
@@ -49,9 +46,9 @@ export const kanpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1638511231/gfjvuqgif3eii8s5rjxa.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1638511231/fggyziqolhopvzjkj9td.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1638511231/fdbopvwy493rmkurocjs.jpg'
+      '/images/kanpur/0c9e4efaa6ec89.webp',
+      '/images/kanpur/14cc2bc2bbd77f.webp',
+      '/images/kanpur/be0f2433e1b84e.webp'
     ]
   },
   {
@@ -73,8 +70,8 @@ export const kanpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/9574cd7eb4b01546c6f7c597560e402a_H-kfXErDz.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/542378adb4c8ba4b9b05ea1177991b45_cAfo3ymF1.JPG'
+      '/images/kanpur/4a511851f81b0a.webp',
+      '/images/kanpur/64d96c7abeef2d.webp'
     ]
   },
   {
@@ -95,9 +92,9 @@ export const kanpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1602514274/qg2ncbimafdcdlttlh9b.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1602514320/lrae9rz9in6oxjbenere.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1602514363/athcuyhuybe4ytyzjzsv.jpg'
+      '/images/kanpur/a4a24a3507543a.webp',
+      '/images/kanpur/40b6551b86983d.webp',
+      '/images/kanpur/4aaddec5d746c3.webp'
     ]
   },
   {
@@ -119,9 +116,9 @@ export const kanpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1519112309/ox9ciajb5egejuwhdyjk.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1519113019/phz0o71mjsdywhpaj5lf.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1519113020/tyiymei0nekgusjbtiah.webp'
+      '/images/kanpur/448193322f14ab.webp',
+      '/images/kanpur/69e32dd6db6376.webp',
+      '/images/kanpur/6931bf02bef236.webp'
     ]
   },
   {
@@ -143,7 +140,7 @@ export const kanpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1570428881/bxwokfxpl6tuujqgfwrn.webp'
+      '/images/kanpur/6a516655422ffc.webp'
     ]
   },
   {
@@ -165,9 +162,9 @@ export const kanpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/4710d5b0fbb0cbabc305a91fb30f5dd2_fLljgPJ7G.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/d385ae0569d5cb6c2d0aa30befee8d12_Ne0sE9L-s-.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/b553c774dca7057ea1abd8159c1457b1_kLYFHoZrN.jpeg'
+      '/images/kanpur/9b259dc4286995.webp',
+      '/images/kanpur/6404aeb9a1e5db.webp',
+      '/images/kanpur/c0589476711974.webp'
     ]
   },
   {
@@ -187,9 +184,9 @@ export const kanpurSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_5019.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_5067.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_5109.jpg'
+      '/images/kanpur/721033e8b3b41f.webp',
+      '/images/kanpur/8a9ed282847e9c.webp',
+      '/images/kanpur/79ff66758a877a.webp'
     ]
   },
   {
@@ -209,9 +206,9 @@ export const kanpurSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/header_1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_9350.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_9357.jpg'
+      '/images/kanpur/5d27196ee59e01.webp',
+      '/images/kanpur/2fbb10dcb912fe.webp',
+      '/images/kanpur/98424c764cf5c8.webp'
     ]
   },
   {
@@ -231,9 +228,9 @@ export const kanpurSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_20230419_124253.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_20230419_124448.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_20230419_124501.jpg'
+      '/images/kanpur/2b7f5c6ae695a7.webp',
+      '/images/kanpur/91fa11d255dd74.webp',
+      '/images/kanpur/19eb20a9fb0166.webp'
     ]
   }
 ];
@@ -259,7 +256,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -271,14 +268,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

@@ -28,10 +28,10 @@ export const gangtokSpaces = [
     ctaText: 'Get Quote',
     website: 'https://sanctorum.work/',
     images: [
-      'https://sanctorum.work/img/floor.jpg',
-      'https://sanctorum.work/img/lounge.jpg',
-      'https://sanctorum.work/img/pod.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/1e28fb05d1bbe8a58b4231f80f78b972_NhWphCgq3.JPG'
+      '/images/gangtok/500f4cac4cc2e2.webp',
+      '/images/gangtok/9e8a52c80cda56.webp',
+      '/images/gangtok/59188c10506b95.webp',
+      '/images/gangtok/d5d95c43da939e.webp'
     ]
   },
   {
@@ -52,10 +52,10 @@ export const gangtokSpaces = [
     priceNote: 'Per desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://www.mybranch.co.in/office/office_images/gangtok_cw.webp',
-      'https://www.mybranch.co.in/office/office_images/gangtok_mr.webp',
-      'https://www.mybranch.co.in/office/office_images/gangtok_caf.webp',
-      'https://www.mybranch.co.in/office/office_images/gangtok_rep.webp'
+      '/images/gangtok/65d072b2314da3.webp',
+      '/images/gangtok/634cf953b604c8.webp',
+      '/images/gangtok/d123e7b2411153.webp',
+      '/images/gangtok/c964f817d4e8c4.webp'
     ]
   }
 ];
@@ -81,7 +81,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -93,14 +93,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

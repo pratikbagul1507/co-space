@@ -35,9 +35,9 @@ export const panchkulaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/3161a77623e97b5d5cff348bdcd47d3c_7y7Hu3DPi.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/16add7ecc573e2778f4b7ab6f4c4050f_B5_20ciyq.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/fe36b8eacafabd6bd56ecbc1ad5f4883_Tdj4RExkv2.jpeg'
+      '/images/panchkula/8a935457f22ab0.webp',
+      '/images/panchkula/b5b2a0bf4ac45a.webp',
+      '/images/panchkula/2d16a3131fe114.webp'
     ]
   },
   {
@@ -59,9 +59,9 @@ export const panchkulaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1591082876/hk502kghl0p3wqmfwgnl.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1591083232/ucuf4op2lsmszlheghkz.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1591083233/yrbpamamfashibcgseac.webp'
+      '/images/panchkula/042923ad5c4574.webp',
+      '/images/panchkula/29fc8375442204.webp',
+      '/images/panchkula/e2d76ae727fda3.webp'
     ]
   },
   {
@@ -83,9 +83,9 @@ export const panchkulaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1719484174/ceww9urbtaed7bcne6mf.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1719484084/lq2ccwephoxi5vvvmexk.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1719484084/zlzapuwauhdsgt3ubj7z.jpg'
+      '/images/panchkula/be932203bfbd08.webp',
+      '/images/panchkula/9d3f2eae6bfe17.webp',
+      '/images/panchkula/8bb14114cf062f.webp'
     ]
   },
   {
@@ -107,9 +107,9 @@ export const panchkulaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1699341673/aomhmktmpvklahwvx2yp.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1699341654/l5ijqmg738uwonhntmxk.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1699341621/q2tfl6uepluqqsbzl1yh.webp'
+      '/images/panchkula/3a5120195911c4.webp',
+      '/images/panchkula/c67a6305221ab2.webp',
+      '/images/panchkula/1f29add4d696e9.webp'
     ]
   },
   {
@@ -130,8 +130,8 @@ export const panchkulaSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/WhatsApp-Image-2022-10-04-at-2.47.55-PM-1-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/WhatsApp-Image-2022-10-04-at-2.47.55-PM-2-min.jpeg'
+      '/images/panchkula/5ee259c20dd42a.webp',
+      '/images/panchkula/eb8c3c342aab58.webp'
     ]
   },
   {
@@ -152,9 +152,9 @@ export const panchkulaSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/Screenshot-2023-08-02-122946-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/Screenshot-2023-08-02-123020-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/Screenshot-2023-08-02-123046-min.jpg'
+      '/images/panchkula/36f9b325d98d43.webp',
+      '/images/panchkula/8cbdbcb3e38d45.webp',
+      '/images/panchkula/80952e7165cd54.webp'
     ]
   }
 ];
@@ -180,7 +180,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -192,14 +192,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

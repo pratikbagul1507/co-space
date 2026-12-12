@@ -28,11 +28,7 @@ export const mangaluruMangaloreSpaces = [
     cabinPrice: null,
     priceNote: 'Per desk, GoFloaters listing',
     ctaText: 'Get Quote',
-    images: [
-      'https://www.mybranch.co.in/office/office_images/1741347715_284_11zon.jpg',
-      'https://www.mybranch.co.in/office/office_images/1741347715_283_11zon.jpg',
-      'https://www.mybranch.co.in/office/office_images/1741347715_282_11zon.jpg'
-    ]
+    images: ['/images/placeholder.svg']
   },
   {
     // Sources: https://www.qdesq.com/brand/wrkwrk-mindspace/yeyyadi-managalore-man010
@@ -53,9 +49,9 @@ export const mangaluruMangaloreSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/a42d6d5b335afcb4a204161877980e59_CC_7vrTsX.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/a4d1d9c8c081cd94110c841b85264965_Ppml3ABvk.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/83e68d209ee1295edb718c808c57b750_uIl8ID7ha.jpg'
+      '/images/mangaluru-mangalore/1ee9728deb3c39.webp',
+      '/images/mangaluru-mangalore/6881bda3cb0412.webp',
+      '/images/mangaluru-mangalore/67c60245a86bac.webp'
     ]
   },
   {
@@ -77,8 +73,8 @@ export const mangaluruMangaloreSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/c34369ba0ac7639a6a6e0f18b03d4a3e_jIFcagCV9H.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/6f1d25faf83f3feb094811fd44010477_j4Q7CxS0B.JPG'
+      '/images/mangaluru-mangalore/cf3bb1de785b08.webp',
+      '/images/mangaluru-mangalore/a061d71fd89571.webp'
     ]
   },
   {
@@ -99,8 +95,8 @@ export const mangaluruMangaloreSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/7b6d3a42000e668facf19ecf5dc6f0df_jAgY6RZ4p.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/4472fd46c8d290c77958258ae9505680_nUBspE3zK.JPG'
+      '/images/mangaluru-mangalore/4d750da21b609e.webp',
+      '/images/mangaluru-mangalore/dd25f2304da0fb.webp'
     ]
   },
   {
@@ -122,9 +118,9 @@ export const mangaluruMangaloreSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1675501956/txssoaxujt53rzttg0tr.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1675501886/gt3bs7xdxxyrxnqnfqwj.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1675501886/b53ygie1rddk53zjykhj.webp'
+      '/images/mangaluru-mangalore/f25130f15c89bd.webp',
+      '/images/mangaluru-mangalore/945ec99919cf96.webp',
+      '/images/mangaluru-mangalore/bcc696f9018164.webp'
     ]
   },
   {
@@ -146,9 +142,9 @@ export const mangaluruMangaloreSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/93f4e5afecd9158b7336cb95bdaecb6a_95IcoyY3r.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/a01efeb8d58d96a5ec01fbe76a89784b_lBoMui1oX.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/f7c865e97986d2d1c966d734112612fe_Q6srCfFlQ.jpg'
+      '/images/mangaluru-mangalore/0ce68e619ca123.webp',
+      '/images/mangaluru-mangalore/751d47496fdfe1.webp',
+      '/images/mangaluru-mangalore/fc75818e31f8be.webp'
     ]
   },
   {
@@ -169,9 +165,9 @@ export const mangaluruMangaloreSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1502951440/x7vo4hnmiuq1owi7foqn.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1502951513/a5yz60jvbm1lwxpbxz8l.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1502951517/wp25xewok2wetl7v1xk5.webp'
+      '/images/mangaluru-mangalore/4e84c1986ec7dc.webp',
+      '/images/mangaluru-mangalore/2e98ed85baa59f.webp',
+      '/images/mangaluru-mangalore/8290b8ce44d46a.webp'
     ]
   },
   {
@@ -192,8 +188,8 @@ export const mangaluruMangaloreSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks%2520%257C%2520MG%2520Road_1693991105133%3Falt%3Dmedia%26token%3D7df8526d-9590-4513-8ff9-7369bcb27181.webp?alt=media&token=02463b5c-e040-48ef-9a21-8da625e1e32a',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks%2520%257C%2520MG%2520Road_1693991118236%3Falt%3Dmedia%26token%3Def7bbf42-bb38-4e4c-a6d1-a880bb480811.webp?alt=media&token=b04e9102-ee44-4f56-ae1a-5dc6ae65a459'
+      '/images/mangaluru-mangalore/f078207ccf2338.webp',
+      '/images/mangaluru-mangalore/92b9a19b3970df.webp'
     ]
   }
 ];
@@ -219,7 +215,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -231,14 +227,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

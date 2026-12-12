@@ -27,10 +27,10 @@ export const jodhpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1684310369/nah5l9gfm6wprugfzv5f.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1684310369/ybnnkdllg7bngvqai1gl.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1684235373/vxi15u5xwd3rtz2or7vz.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1684235617/wz8xcmhph8n7m7gcuc4b.webp'
+      '/images/jodhpur/c2910c471e9bc8.webp',
+      '/images/jodhpur/02261c9446451e.webp',
+      '/images/jodhpur/0c64f2b4a4da55.webp',
+      '/images/jodhpur/fd4af9d45df385.webp'
     ]
   },
   {
@@ -52,10 +52,10 @@ export const jodhpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1607083154/xsp3gz6epaqqhvwaulvp.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1606979775/xatnwxkj1z6bhwwnwvtk.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1606979740/ibhs17i8xx1umjiqbroq.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1606979740/jc0zlw2djxicctxoglsy.jpg'
+      '/images/jodhpur/e95637d516f12f.webp',
+      '/images/jodhpur/1bfe45677bf462.webp',
+      '/images/jodhpur/8a1b8d90ee3928.webp',
+      '/images/jodhpur/553dd82e6aceae.webp'
     ]
   },
   {
@@ -77,10 +77,10 @@ export const jodhpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1593061087/i1pcoof8vchr1hevfdpt.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1593061179/inmc5keip3n7dghpq0j0.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1593061111/nnt7ikgftksgzc731rru.webp',
-      'https://coworkingers.com/wp-content/uploads/2023/08/20201107_120447.jpg'
+      '/images/jodhpur/8abccdb12d262d.webp',
+      '/images/jodhpur/c204c3f47e0896.webp',
+      '/images/jodhpur/41688210a47156.webp',
+      '/images/jodhpur/712923ecb7e70d.webp'
     ]
   },
   {
@@ -102,10 +102,10 @@ export const jodhpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1683810247/fknfqce66g6riaai9lqn.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1682317150/ctbkaiqtllc7zpzqduij.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1682231033/vnpd2sjowatbyyggqx2r.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1683810216/bnzowt8qkm7qfexubyqo.webp'
+      '/images/jodhpur/6f66a77dca92f7.webp',
+      '/images/jodhpur/41f3e2074ee8a9.webp',
+      '/images/jodhpur/c3eccba5fcd588.webp',
+      '/images/jodhpur/0730b6ea07be84.webp'
     ]
   },
   {
@@ -125,10 +125,10 @@ export const jodhpurSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2022-10-09.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/AnyConv.com__IMG_5344.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/cafetria.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/reception.jpeg'
+      '/images/jodhpur/6a79d4015f0d9f.webp',
+      '/images/jodhpur/7486fcc20a1f70.webp',
+      '/images/jodhpur/ea6dc7b53a323e.webp',
+      '/images/jodhpur/ff5e5217e5f27c.webp'
     ]
   },
   {
@@ -149,10 +149,10 @@ export const jodhpurSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-03-09-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-03-09.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-07-07-1-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-07-07-2.jpg'
+      '/images/jodhpur/27d0cf800de00a.webp',
+      '/images/jodhpur/3ff838a73bf581.webp',
+      '/images/jodhpur/bb6cc99e402f24.webp',
+      '/images/jodhpur/b8fed836ea12f4.webp'
     ]
   },
   {
@@ -172,8 +172,8 @@ export const jodhpurSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2021-08-10.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/120834024_117351086800590_5060870960070246508_n.jpg'
+      '/images/jodhpur/ea4e00e40cab94.webp',
+      '/images/jodhpur/0cd397e803b92c.webp'
     ]
   },
   {
@@ -194,10 +194,10 @@ export const jodhpurSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/3-768x768-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/4-768x768-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/5-768x768-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/6-768x768-1.jpg'
+      '/images/jodhpur/f65dc6a72be4a9.webp',
+      '/images/jodhpur/a74934ffe7e27f.webp',
+      '/images/jodhpur/7535151cfe6415.webp',
+      '/images/jodhpur/fa2641b780e0ff.webp'
     ]
   },
   {
@@ -217,10 +217,10 @@ export const jodhpurSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG-20200831-WA0014.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG-20200831-WA0016.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG-20200831-WA0017.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/krit-coworkiing-cabin3.jpg'
+      '/images/jodhpur/52104dd8727e36.webp',
+      '/images/jodhpur/10587e6e5c2cd1.webp',
+      '/images/jodhpur/75cef8db551cf5.webp',
+      '/images/jodhpur/049b09365d3e10.webp'
     ]
   },
   {
@@ -241,10 +241,10 @@ export const jodhpurSpaces = [
     priceNote: 'Per desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://www.mybranch.co.in/office/office_images/jodhpur_cw.webp',
-      'https://www.mybranch.co.in/office/office_images/jodhpur_mr.webp',
-      'https://www.mybranch.co.in/office/office_images/jodhpur_caf.webp',
-      'https://www.mybranch.co.in/office/office_images/jodhpur_rep.webp'
+      '/images/jodhpur/b0adeeb3710ee0.webp',
+      '/images/jodhpur/d2b59f1f663108.webp',
+      '/images/jodhpur/c0a9b0c85fb518.webp',
+      '/images/jodhpur/17ebd6f3e390f0.webp'
     ]
   }
 ];
@@ -270,7 +270,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -282,14 +282,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

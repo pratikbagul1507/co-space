@@ -27,11 +27,7 @@ export const nashikSpaces = [
     cabinPrice: null,
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
-    images: [
-      'https://www.mybranch.co.in/office/office_images/1741348766_295_11zon.jpg',
-      'https://www.mybranch.co.in/office/office_images/1741348766_296_11zon.jpg',
-      'https://www.mybranch.co.in/office/office_images/1741348766_294_11zon.jpg'
-    ]
+    images: ['/images/placeholder.svg']
   },
   {
     // Sources: https://www.qdesq.com/brand/bfox/bhabha-nagar-nashik-nsk010
@@ -52,8 +48,8 @@ export const nashikSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1653639905/jzhnmzf9xantdzixipoz.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1653639916/gjyy8he4obtwvodponls.jpg'
+      '/images/nashik/1ea68a1a0eefdb.webp',
+      '/images/nashik/eaa2763cf27b68.webp'
     ]
   },
   {
@@ -75,9 +71,9 @@ export const nashikSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1659598776/rpii8wdh6lgtc7udots8.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1659598774/svh2kgma6xsbds1muflg.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1659598775/ph5bhtnqhn7bu4k26grj.jpg'
+      '/images/nashik/b4485c7d58d36a.webp',
+      '/images/nashik/dbbfaa4aaa512f.webp',
+      '/images/nashik/ec68a928b4125c.webp'
     ]
   },
   {
@@ -99,9 +95,9 @@ export const nashikSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1671446024/sxdxdql1pmdnigvlv5u1.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1671445998/miorojvslgaolxoda0yo.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1671533060/cn8wkfvlym3twthwa9zl.webp'
+      '/images/nashik/a404618e86b0b4.webp',
+      '/images/nashik/e044380dd72866.webp',
+      '/images/nashik/f405e3515375a7.webp'
     ]
   },
   {
@@ -123,9 +119,9 @@ export const nashikSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1655378813/rohinxznc1wefdfr67nk.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1655378813/ow3engom0v0mszt8drby.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1655378813/kywhryguczexkknsxzgk.jpg'
+      '/images/nashik/0940830563aed2.webp',
+      '/images/nashik/377b6f32333c56.webp',
+      '/images/nashik/2713de36875329.webp'
     ]
   },
   {
@@ -146,8 +142,8 @@ export const nashikSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1644494244/jf05q5r6l92pvxcw4he8.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1644403342/sxgphg92tcaevyq1x2mz.jpg'
+      '/images/nashik/8178773db252bd.webp',
+      '/images/nashik/7db52600c34a65.webp'
     ]
   },
   {
@@ -168,9 +164,9 @@ export const nashikSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1596533403/mwnfpq3k2qfabevydvdc.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1596533209/lfdcoetdb2lzx0wfeilh.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1596533235/txsnfkg4hdw3agbuqdnc.webp'
+      '/images/nashik/55d6909daeb722.webp',
+      '/images/nashik/65954f386c6e5c.webp',
+      '/images/nashik/92ce8648d69f02.webp'
     ]
   },
   {
@@ -191,9 +187,9 @@ export const nashikSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks_1721902043649%3Falt%3Dmedia%26token%3Dcab817a8-ccbd-424b-84ca-22cefd179b05.webp?alt=media&token=b49e3f12-7ef9-4a6e-bef4-bccf8789a3c5',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks_1721902050537%3Falt%3Dmedia%26token%3D79ae8f10-2ff5-4860-b46d-205e8e5184b6.webp?alt=media&token=a4fa1dd9-af53-4e41-b183-0089ccbe5325',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks_1721902057018%3Falt%3Dmedia%26token%3Dca14510c-f671-43de-a729-879980900aa2.webp?alt=media&token=e1b122f8-ab89-4583-814b-7b386cad9f06'
+      '/images/nashik/49afc746e49b85.webp',
+      '/images/nashik/fc9d13afde8ed0.webp',
+      '/images/nashik/5d43fa8233ed0f.webp'
     ]
   }
 ];
@@ -219,7 +215,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -231,14 +227,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

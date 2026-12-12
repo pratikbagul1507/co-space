@@ -23,8 +23,8 @@ export const siliguriCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('17844410339343476230'),
     images: [
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/wownooks-donboscocolony/dbb4vw.jpg',
-      'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/wownooks-donboscocolony/fb4n3j.jpg'
+      '/images/siliguri/d5c97163b4287e.webp',
+      '/images/siliguri/d23a37d04089f7.webp'
     ]
   },
   {
@@ -41,11 +41,11 @@ export const siliguriCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('9949722014253690281'),
     images: [
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51358/Serviced-Office-%28Classic%29-West-Bengal-Siliguri-Sevoke-Rd-2025-01-15-1.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51358/Serviced-Office-%28Classic%29-West-Bengal-Siliguri-Sevoke-Rd-2025-01-15.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51358/Serviced-Office-%28Classic%29-West-Bengal-Siliguri-Office-3-Sevoke-Rd-2025-01-15.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51358/Serviced-Office-%28Classic%29-West-Bengal-Siliguri-Office-3-Sevoke-Rd-1735625941101111zon.jpg',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/51358/Serviced-Office-%28Classic%29-West-Bengal-Siliguri-Office-3-Sevoke-Rd-1735625941121311zon.jpg'
+      '/images/siliguri/718b16020ace23.webp',
+      '/images/siliguri/098ff090284ef8.webp',
+      '/images/siliguri/e9a840a0dc7969.webp',
+      '/images/siliguri/f287446c956039.webp',
+      '/images/siliguri/18a09112f23745.webp'
     ]
   },
   {
@@ -62,11 +62,11 @@ export const siliguriCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('5603291975658830726'),
     images: [
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/49152/Serviced-Office-%28Classic%29-West-Bengal-Siliguri-Sevoke-Rd-Ward-42-Don-Bosco-Colony-property-image-1730187482958-428272.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/49152/Serviced-Office-%28Classic%29-West-Bengal-Siliguri-Sevoke-Rd-Ward-42-Don-Bosco-Colony-property-image-1730187493905-291132.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/49152/Serviced-Office-%28Classic%29-West-Bengal-Siliguri-Sevoke-Rd-Ward-42-Don-Bosco-Colony-property-image-1730187482959-591219.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/49152/Serviced-Office-%28Classic%29-West-Bengal-Siliguri-Sevoke-Rd-Ward-42-Don-Bosco-Colony-property-image-1730187482958-445152.webp',
-      'https://ik.imagekit.io/officehub/tr:w-1600,h-720,fo-auto/https://officehub.s3.amazonaws.com/Assets/images/49152/Serviced-Office-%28Classic%29-West-Bengal-Siliguri-Sevoke-Rd-Ward-42-Don-Bosco-Colony-orchid-tower.webp'
+      '/images/siliguri/7ba3f98b30957a.webp',
+      '/images/siliguri/bbbc5485c8ab09.webp',
+      '/images/siliguri/667224a53b0f7e.webp',
+      '/images/siliguri/d7ecdb4b6ec11b.webp',
+      '/images/siliguri/9051bd30c12c75.webp'
     ]
   }
 ];
@@ -99,7 +99,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -111,14 +111,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

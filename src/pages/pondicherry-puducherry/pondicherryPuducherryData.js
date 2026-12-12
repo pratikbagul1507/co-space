@@ -33,9 +33,9 @@ export const pondicherryPuducherrySpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1713352944/kkpao2fef7p3asfnupsq.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1713352930/xfdg7r8fjriu2hg43wo6.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1714649409/fsoq18lriy8gngnagyfs.webp'
+      '/images/pondicherry-puducherry/e3c20b78a8b00d.webp',
+      '/images/pondicherry-puducherry/1b0050b120ea88.webp',
+      '/images/pondicherry-puducherry/59c0c01e3749f7.webp'
     ]
   },
   {
@@ -57,9 +57,9 @@ export const pondicherryPuducherrySpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1674022239/iaaqw7pih8w2kkeqs2ae.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1673680868/zox12twwzsvngzk2iewd.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1673680868/ggg8joqnvm9wv18fdac0.jpg'
+      '/images/pondicherry-puducherry/532e71a4601239.webp',
+      '/images/pondicherry-puducherry/68400d10059ccd.webp',
+      '/images/pondicherry-puducherry/b0dca2d3f21698.webp'
     ]
   },
   {
@@ -80,9 +80,9 @@ export const pondicherryPuducherrySpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1598607452/ehup7cltkmlgcypbgkpq.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1598607317/sy4in9h3oltig8c3amog.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1598607311/qreqbwruq3hj7cxomsur.webp'
+      '/images/pondicherry-puducherry/75d6b7b1001b36.webp',
+      '/images/pondicherry-puducherry/28a9fa8054fbbb.webp',
+      '/images/pondicherry-puducherry/46734d9bd33304.webp'
     ]
   },
   {
@@ -103,9 +103,9 @@ export const pondicherryPuducherrySpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1608797585/e6zzjax3relvi9elv82q.png',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1608797585/wsskr0jmg5lswhwoouct.png',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1608797585/b4a3ybrsgtcoaafqhm52.png'
+      '/images/pondicherry-puducherry/5be11ade29676e.webp',
+      '/images/pondicherry-puducherry/8490f8a6644b61.webp',
+      '/images/pondicherry-puducherry/dcec88f04044eb.webp'
     ]
   },
   {
@@ -126,9 +126,9 @@ export const pondicherryPuducherrySpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1650274840/ub6dzsyyowhnhmu60vk9.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1650348434/t6aubcblhy4mpknjweae.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1650274916/ca8ufsbxmlvtgco5vaqo.jpg'
+      '/images/pondicherry-puducherry/384887ab45e3f7.webp',
+      '/images/pondicherry-puducherry/f685c20225dbfa.webp',
+      '/images/pondicherry-puducherry/b2d2f24e2f027d.webp'
     ]
   },
   {
@@ -149,9 +149,9 @@ export const pondicherryPuducherrySpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2022-04-28-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/o5-Large-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/p7-Large-min.jpeg'
+      '/images/pondicherry-puducherry/a0ecb3502b9851.webp',
+      '/images/pondicherry-puducherry/8a3a2d1edc559f.webp',
+      '/images/pondicherry-puducherry/72a9b4d15144b9.webp'
     ]
   }
 ];
@@ -177,7 +177,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -189,14 +189,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

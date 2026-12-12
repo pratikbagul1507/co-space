@@ -45,13 +45,7 @@ export const ambalaSpaces = [
     priceNote: 'Per seat, derived from Office Hub private-office listings (5 seats ₹35,000; 7 seats ₹49,000), 12-month term',
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=17596021428824585075',
-    images: [
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLfNfrgfkqs4J121AcBrDqykYaJkGiqnMb5l-XTCFmlOuYNyA8C6VGNT6UV7ZFUQ0v7aLaZFaLLreF716j3twmcfv2BpCi2jDV4Qvujq4BzbRqnrEBvH8xuaRzq7YwOrY9Qw7TqUEyzoz0og=s4800-w800-h600',
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLecjBgfhy-F5ppx0gMYmuFe5McQL4gUadweHDvkUCg08NJvnKpSLzDaCzsoDvCYce6lspQyDA-3PBleHrnbdB8lsLLJD5Sqk7EaXlNdFUVsdzgDS2kXdS5ZepazAJt1HfHMoLBL-plM72I=s4800-w800-h600',
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLerP7cLO27F3BGuKjMe6ui0ZDTORBfpM084v9Y6UrD5GpiCmm2KDLjrQ25rXDhTequimw4U9FmI4hOc3lZEZRnuFojypDTlkNPp7Sl3H0HnwMQrDYelawtT2Gq4nq04wjMJOWm3MJLtJeIj=s4800-w800-h600',
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLcyQrhuT1X0hyC7Wo_gWMm8IErPpT4e3VH5SNAauo8f0qIAnwiBej0n70olHz3URLmBMu6qWyuyOFrpTm9h3AGLrcuO5NgJSkO0uMb1-88TgRHRrqfZZm-Rh3lY91L2FFyU6MxD1AhCi_7Z=s4800-w800-h600',
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLdn0Jja8gxYXlOLUEpiXxK7fsoO5vf0vRXTO0xp8uj335IKvX0J4vpdiggVhnFbkkB9lPnYjE9F3h3aEcWLyqXd3B5XVdpf1-oyZL-sP8kSaK99kzP3dejs4PS7yvmzxKhWcMaISAnhssQ=s4800-w800-h600'
-    ]
+    images: ['/images/placeholder.svg']
   },
   {
     id: 3,
@@ -72,9 +66,7 @@ export const ambalaSpaces = [
     ctaText: 'Get Quote',
     website: 'https://www.regus.com/en/in/10191',
     googleMapsUrl: 'https://maps.google.com/?cid=14845845880300261475',
-    images: [
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLf6FkZ_Idq2M2hhkIB8Obr54QNV8VEvcdzzZlhkEvpF3rKfqYvNRPMKLweHKYmBlDn0AsN93IBfL9RR3uRSS4AJ1HKYd30c2heQDmeQugpnVngRsy3S3JVXic2qYaH7pPPEwKvDCGBLwWq-=s4800-w800-h600'
-    ]
+    images: ['/images/placeholder.svg']
   },
   {
     // Data from myHQ listing. Same address as id 1 (MySoho) — India Accelerator acquired MySOHO in Sep 2025.
@@ -104,7 +96,7 @@ export const ambalaSpaces = [
 export const hasListedPrice = (space) => /\d/.test(String(space?.price ?? ''));
 
 // Shown for spaces with no photos yet (same placeholder the Noida / Chennai pages use).
-const FALLBACK_IMAGE = 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80';
+const FALLBACK_IMAGE = '/images/components/99a9b342837750.webp';
 
 export const allAmbalaOfficeCards = ambalaSpaces.map((space) => ({
   ...space,
@@ -129,7 +121,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -141,14 +133,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

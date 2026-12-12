@@ -23,9 +23,9 @@ export const srinagarCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('3402184855727377695'),
     images: [
-      'https://qdesq.imagekit.io/image/upload/v1596087024/czedowsv576kza8uj2e0.webp',
-      'https://qdesq.imagekit.io/image/upload/v1596087318/xwlm1jnctukl8gtk6ihm.webp',
-      'https://qdesq.imagekit.io/image/upload/v1596087326/xrqkhrqefdrbugjfsdhk.webp'
+      '/images/srinagar/465dc3e60ad6a1.webp',
+      '/images/srinagar/3a6a19fffb3e54.webp',
+      '/images/srinagar/71748abfa48cac.webp'
     ]
   }
 ];
@@ -58,7 +58,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -70,14 +70,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

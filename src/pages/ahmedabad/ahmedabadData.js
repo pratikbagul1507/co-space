@@ -37,12 +37,12 @@ export const ahmedabadOfficeCards = [
     "priceFormatted": "₹10,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/7503585345e773254beeaff7382a517e91954c90.webp",
-      "https://img.cofynd.com/images/latest_images_2024/c0ebcdbc552676aa70c10d600bc1d8d3a3d39219.webp",
-      "https://img.cofynd.com/images/latest_images_2024/13a038b062a739f1b0e3c208f82ce9ea1d3bd957.webp",
-      "https://img.cofynd.com/images/latest_images_2024/d404ecfc3ee83d17323278e43780662e19e10fa8.webp",
-      "https://img.cofynd.com/images/latest_images_2024/dd9adb4642a540c58a41b0a16e75de2bdc3ed475.webp",
-      "https://img.cofynd.com/images/latest_images_2024/6a64cefc926a10480489d6166ce547fe83fb3d69.webp"
+      "/images/ahmedabad/7e0343cbd21d6d.webp",
+      "/images/ahmedabad/4ca20e8509039a.webp",
+      "/images/ahmedabad/2ca17e93af4d08.webp",
+      "/images/ahmedabad/03b1a2577da46e.webp",
+      "/images/ahmedabad/298077a1685989.webp",
+      "/images/ahmedabad/6d13cdd0613905.webp"
     ],
     "address": "Sindhu Bhavan Road, Ahmedabad",
     "landmark": "Thaltej Metro Station",
@@ -130,11 +130,11 @@ export const ahmedabadOfficeCards = [
     "priceFormatted": "₹8,999 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/758bbf6c44aa1c96b1808a690d9c5d268a81d37d.webp",
-      "https://img.cofynd.com/images/latest_images_2024/a85378999bc43601dfc03cd33bc3e2566bdeca1e.webp",
-      "https://img.cofynd.com/images/latest_images_2024/9216df59d1d2d56062b7260ed8979bc3ff72711a.webp",
-      "https://img.cofynd.com/images/latest_images_2024/8f8f67747b4ba7bbcff2059370cb4ed319ce7e1c.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b1b8d16142ace00890f57e9ccf4366997ea8fea3.webp"
+      "/images/ahmedabad/e25b9276e24109.webp",
+      "/images/ahmedabad/772dc33d8fb9aa.webp",
+      "/images/ahmedabad/30ef704e36aa4b.webp",
+      "/images/ahmedabad/f4cea78119bcd0.webp",
+      "/images/ahmedabad/f2ca1209b7c282.webp"
     ],
     "address": "SG Highway, Ahmedabad",
     "landmark": null,
@@ -226,11 +226,11 @@ export const ahmedabadOfficeCards = [
     "priceFormatted": "₹9,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/f6817e36e799c995fc8f63700b6f052316d52338.jpg",
-      "https://img.cofynd.com/images/original/8a91ec5cf140cf41bf4e1deb2cedd3fdf86779dc.jpg",
-      "https://img.cofynd.com/images/original/01b124b32e0e6603332a00833d2f20ab8b6370f2.jpg",
-      "https://img.cofynd.com/images/original/a8a5014d74473d97d06c5a9f35a116607c1e061b.jpg",
-      "https://img.cofynd.com/images/original/ae5c30845291c34315f765127986650cfade6bab.jpg"
+      "/images/ahmedabad/c5a123bbf36b5e.webp",
+      "/images/ahmedabad/c2429b42300cca.webp",
+      "/images/ahmedabad/0962792505c433.webp",
+      "/images/ahmedabad/eac0b48da9b80f.webp",
+      "/images/ahmedabad/c83a4daacdb9fd.webp"
     ],
     "address": "Memnagar, Ahmedabad",
     "landmark": null,
@@ -308,11 +308,11 @@ export const ahmedabadOfficeCards = [
     "priceFormatted": "₹7,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/393cfd9c29a2459a275224c1f40acf2274906935.jpg",
-      "https://img.cofynd.com/images/original/20c2a8bee00f1a9a582c9748aa6dab2be6d7bc38.jpg",
-      "https://img.cofynd.com/images/original/03857913397960d1984a89ed7865823ce4ba9571.jpg",
-      "https://img.cofynd.com/images/original/ca5556c04a3338ceae523e0eff42546ab9d0798c.jpg",
-      "https://img.cofynd.com/images/original/e104202b84c2e70d46e52cc1eba72cbf4a06442e.jpg"
+      "/images/ahmedabad/4b6380a27f0d4b.webp",
+      "/images/ahmedabad/8ddd20eea2c39c.webp",
+      "/images/ahmedabad/212ae878903f3d.webp",
+      "/images/ahmedabad/f71fde7f701940.webp",
+      "/images/ahmedabad/875ee53beba95e.webp"
     ],
     "address": "Vijay Cross Road, Ahmedabad",
     "landmark": null,
@@ -394,11 +394,11 @@ export const ahmedabadOfficeCards = [
     "priceFormatted": "₹7,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/79ec40336ea77c14d3a1ed2171dcf51078dad326.jpg",
-      "https://img.cofynd.com/images/original/d04a188f31fd2c607e41199e5a9c6b758266a96f.jpg",
-      "https://img.cofynd.com/images/original/11af4a1f27f1a9c108c15799352812a895e1f668.jpg",
-      "https://img.cofynd.com/images/original/8186706f5ed08369e4742d03f5fa7931617e56b6.jpg",
-      "https://img.cofynd.com/images/original/a5833b89e72281bb6720eaf6187a9ab88e8be4bf.jpg"
+      "/images/ahmedabad/c5d7f2f0d15c4d.webp",
+      "/images/ahmedabad/44616825e2279e.webp",
+      "/images/ahmedabad/1cefc4cafba9e3.webp",
+      "/images/ahmedabad/f51dae5307b8a9.webp",
+      "/images/ahmedabad/79aadcb57fb389.webp"
     ],
     "address": "Vastrapur, Ahmedabad",
     "landmark": null,
@@ -471,11 +471,11 @@ export const ahmedabadOfficeCards = [
     "priceFormatted": "₹9,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/cee1a52b4ab38037a3086599e8d96f87d35272e8.jpg",
-      "https://img.cofynd.com/images/original/ee54e214c7c27280516089abfbc2d4c7ff18c74d.jpg",
-      "https://img.cofynd.com/images/original/3db2ad64a8d627649455c031e4a9f3eee6578408.jpg",
-      "https://img.cofynd.com/images/original/c96eb2f8e349b7afc2f3172e5a74361ca09a0b64.jpg",
-      "https://img.cofynd.com/images/original/0277164b153dc8c1d6a1dee3d99b88c54cf29ee8.jpg"
+      "/images/ahmedabad/7c33298a200d58.webp",
+      "/images/ahmedabad/0b247ea4aaac59.webp",
+      "/images/ahmedabad/747274ca551306.webp",
+      "/images/ahmedabad/712d05166a46e1.webp",
+      "/images/ahmedabad/b8644b0bb785cd.webp"
     ],
     "address": "Vikram Nagar, Ahmedabad",
     "landmark": null,
@@ -553,11 +553,11 @@ export const ahmedabadOfficeCards = [
     "priceFormatted": "₹7,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/d4dbd0d5cde1eec211706ec6965c36e5195c6334.jpg",
-      "https://img.cofynd.com/images/original/968693a41033346b277ff5d64c026a04846a3c37.jpg",
-      "https://img.cofynd.com/images/original/d4e54756ebd3d88828bc5e60a6c731078f034a99.jpg",
-      "https://img.cofynd.com/images/original/8a6774a50a12b00ceaa940dcde435031e51cc6a1.jpg",
-      "https://img.cofynd.com/images/original/fe349a713d59ac27af784d65e772e8989b270d47.jpg"
+      "/images/ahmedabad/ddc74ad45f7b66.webp",
+      "/images/ahmedabad/03607c8c58e28d.webp",
+      "/images/ahmedabad/e8d02ea35d62dc.webp",
+      "/images/ahmedabad/72b0e33427030a.webp",
+      "/images/ahmedabad/46eccb84728229.webp"
     ],
     "address": "Shyamal Cross Road, Ahmedabad",
     "landmark": null,
@@ -630,10 +630,10 @@ export const ahmedabadOfficeCards = [
     "priceFormatted": "₹5,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/15e925460faff5cfc5ad5eb6d59a6ecfc40ee356.jpg",
-      "https://img.cofynd.com/images/original/4a467f2da4ff27f81daa509021ca2e276c059d84.jpg",
-      "https://img.cofynd.com/images/original/cb7149b8e4a86616757b15f59707f3b1f11d936d.jpg",
-      "https://img.cofynd.com/images/original/e7d16cfd14312e7912914845c428568e2887848a.jpg"
+      "/images/ahmedabad/d50a4d4c955d6d.webp",
+      "/images/ahmedabad/03d46c4704899c.webp",
+      "/images/ahmedabad/74282046009f61.webp",
+      "/images/ahmedabad/7b3ed66a7047e4.webp"
     ],
     "address": "Ratnanjali Square, Jodhpur, Satellite, Ahmedabad",
     "landmark": null,
@@ -698,11 +698,11 @@ export const moreAhmedabadOfficeCards = [
     "priceFormatted": "₹5,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/9e21b205d392d6a582de30b8d9fbd14d93fdc8e9.jpg",
-      "https://img.cofynd.com/images/original/0848291f85b3d4e9615a1732904270f934f422f5.jpg",
-      "https://img.cofynd.com/images/original/dc6375331fae44dfac396caef387b241100ba3a9.jpg",
-      "https://img.cofynd.com/images/original/a07aa90dec799942b3be21723a3acdca3e7fc5ea.jpg",
-      "https://img.cofynd.com/images/original/f49fe6d5dc9a60a333ebba1edb3c625a92b7f9b6.jpg"
+      "/images/ahmedabad/99bf471d1452aa.webp",
+      "/images/ahmedabad/c3397c32789242.webp",
+      "/images/ahmedabad/e4afc570bbfffb.webp",
+      "/images/ahmedabad/d6ef27cd640263.webp",
+      "/images/ahmedabad/584eb0962e019f.webp"
     ],
     "address": "Samaan Complex, Ahmedabad",
     "landmark": null,
@@ -759,12 +759,12 @@ export const moreAhmedabadOfficeCards = [
     "priceFormatted": "₹8,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/364783ebcfc48e10bae468efe3de7549db0bc7c5.jpg",
-      "https://img.cofynd.com/images/original/e9e62ddaf02fe5c7275703313a49bb5b4d6aa73a.jpg",
-      "https://img.cofynd.com/images/original/9d63ad078c104b5fd3df2eb4d2fc868b6c45b1e3.jpg",
-      "https://img.cofynd.com/images/original/b0040486c1c4496c986e982ad89c94eb4cfc6815.jpg",
-      "https://img.cofynd.com/images/original/0af2dbebc135d849162c585b0c12c9f6477f8658.jpg",
-      "https://img.cofynd.com/images/original/9c764658ece56c0af4769882a2678297b68c2bde.jpg"
+      "/images/ahmedabad/7bf35aee05a3c9.webp",
+      "/images/ahmedabad/433210d5a2b23a.webp",
+      "/images/ahmedabad/cbbbed16226d73.webp",
+      "/images/ahmedabad/075426864c30cb.webp",
+      "/images/ahmedabad/b2fb36294bce90.webp",
+      "/images/ahmedabad/3051b6110bc7bd.webp"
     ],
     "address": "Vishwabharti society, Ahmedabad",
     "landmark": null,
@@ -837,12 +837,12 @@ export const moreAhmedabadOfficeCards = [
     "priceFormatted": "₹6,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/b6fa1ce57a0a06675e14b1454189b260cbb0d09d.jpg",
-      "https://img.cofynd.com/images/original/eba411ea1fe7237f4f287f2f9a387968caa7f336.jpg",
-      "https://img.cofynd.com/images/original/fe5c3bcba6933267adab615729db007de829e4e7.jpg",
-      "https://img.cofynd.com/images/original/e990ede4468f581e7fb0ef81ce693f5e2f38d095.jpg",
-      "https://img.cofynd.com/images/original/b0863178dd85c72004c96bd43e17f370765cd8cc.jpg",
-      "https://img.cofynd.com/images/original/e427c8cf167e69171c87c142932900549894b981.jpg"
+      "/images/ahmedabad/34018bdbc01845.webp",
+      "/images/ahmedabad/6353f24adcdcbc.webp",
+      "/images/ahmedabad/47aa0e85bd170f.webp",
+      "/images/ahmedabad/4e6a15aba04cff.webp",
+      "/images/ahmedabad/c1567b97a476a2.webp",
+      "/images/ahmedabad/d5d3c56646b3a8.webp"
     ],
     "address": "Nehru Nagar, Ahmedabad",
     "landmark": null,
@@ -910,11 +910,11 @@ export const moreAhmedabadOfficeCards = [
     "priceFormatted": "₹5,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/d088ccbd560018ab4c9c0448aa4eedb67b52a92e.jpg",
-      "https://img.cofynd.com/images/original/99c5a4c143a8f5f16346e32364f71dc66acbd184.jpg",
-      "https://img.cofynd.com/images/original/24e3c7a0e61d8b242507ed0ff5ce3b98ad314833.jpg",
-      "https://img.cofynd.com/images/original/6dd8f257c41ea74d0356871cd2b366f0f783d487.jpg",
-      "https://img.cofynd.com/images/original/28a9d323b985e48b59293cc2caa4eacd56008a06.jpg"
+      "/images/ahmedabad/8f5ca6b0e591b0.webp",
+      "/images/ahmedabad/5127c09fe8466d.webp",
+      "/images/ahmedabad/f37032fd6e7ace.webp",
+      "/images/ahmedabad/86e1c206725827.webp",
+      "/images/ahmedabad/e8ac98ce0d565f.webp"
     ],
     "address": "Makarba, Ahmedabad",
     "landmark": null,
@@ -976,11 +976,11 @@ export const moreAhmedabadOfficeCards = [
     "priceFormatted": "₹5,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/65b64f1e4f34fb8e4f273a5849c649ae4375eb85.jpg",
-      "https://img.cofynd.com/images/original/3f2c4c78b2907b58ab0f7353c999cab9a29916a7.jpg",
-      "https://img.cofynd.com/images/original/69b1340a8f7522ad412c063b866882d54979c520.jpg",
-      "https://img.cofynd.com/images/original/339e5c134c8d3e1a8962914410b711efb8fffb8e.jpg",
-      "https://img.cofynd.com/images/original/c0ca4f5171bf140b767ed0d6cfc817d9a518953e.jpg"
+      "/images/ahmedabad/2fe5a3a3353412.webp",
+      "/images/ahmedabad/71df188c4d7cd0.webp",
+      "/images/ahmedabad/d194cb43c0d2fe.webp",
+      "/images/ahmedabad/b54e3ac6d60c2d.webp",
+      "/images/ahmedabad/8d6ba29d3b56e4.webp"
     ],
     "address": "Bopal, Ahmedabad",
     "landmark": "Thaltej Metro Station",
@@ -1054,10 +1054,10 @@ export const moreAhmedabadOfficeCards = [
     "priceFormatted": "₹3,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/035fbdc6ea553718892659824f1f03c44377ffd8.webp",
-      "https://img.cofynd.com/images/latest_images_2024/d493f5c71649e06953f5cd51349f7f3b6087c79b.webp",
-      "https://img.cofynd.com/images/latest_images_2024/a1f4752e9dfd580afb12fe2b7a07ed38d23de822.webp",
-      "https://img.cofynd.com/images/latest_images_2024/4584546b280ee0ef559f0b1e6171220da097b42f.webp"
+      "/images/ahmedabad/fa20b98c86bc7b.webp",
+      "/images/ahmedabad/e09d338c0664fa.webp",
+      "/images/ahmedabad/923e42e43d9b03.webp",
+      "/images/ahmedabad/bd7150b7819cf2.webp"
     ],
     "address": "South Bopal, Ahmedabad",
     "landmark": "Thaltej",
@@ -1134,11 +1134,11 @@ export const moreAhmedabadOfficeCards = [
     "priceFormatted": "₹10,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/09b1c12e3264e7641b1411bb0c564a689769c065.jpg",
-      "https://img.cofynd.com/images/original/dee160c98f6f05ad899de1ff2a46e3ee39a9a6bb.jpg",
-      "https://img.cofynd.com/images/original/06d4ce8cf1d0363ca946662a09af0945755a9cee.jpg",
-      "https://img.cofynd.com/images/original/5d0c627a5a2ceb9db61ec3b926511062e55e85a5.jpg",
-      "https://img.cofynd.com/images/original/f223923d536c59b629cd7adfce5e48ea1c8c063b.jpg"
+      "/images/ahmedabad/c6c00fa324d72a.webp",
+      "/images/ahmedabad/ce3c5c7e37341e.webp",
+      "/images/ahmedabad/61d4a954e80bcb.webp",
+      "/images/ahmedabad/25eb9042bb3f8f.webp",
+      "/images/ahmedabad/569437e49ee6d5.webp"
     ],
     "address": "Shivarth THE ACE, Ahmedabad",
     "landmark": null,
@@ -1220,12 +1220,12 @@ export const moreAhmedabadOfficeCards = [
     "priceFormatted": "₹15,899 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/3d1ddc816f331edfe3077f6fb20c50874116e49e.jpg",
-      "https://img.cofynd.com/images/original/8f4c1d829b9ecc142583dabc8383a13b218f5ab6.jpg",
-      "https://img.cofynd.com/images/original/530b959430659df310ad79ebe6e437a2e2a35e20.jpg",
-      "https://img.cofynd.com/images/original/c95e2e17548afaa52d4cc82869c754436374e3a0.jpg",
-      "https://img.cofynd.com/images/original/c6f8f7f0e4bc195211e379351adde25822ca9ac4.jpg",
-      "https://img.cofynd.com/images/original/dd2ba71a5380d91dbe679701f323f5c836429f9a.jpg"
+      "/images/ahmedabad/4747fd92f2160e.webp",
+      "/images/ahmedabad/17b16211ae98ff.webp",
+      "/images/ahmedabad/af3f5cf32ee5bf.webp",
+      "/images/ahmedabad/8d579e08888ab4.webp",
+      "/images/ahmedabad/f7454de76bbc47.webp",
+      "/images/ahmedabad/3f9a5266238b75.webp"
     ],
     "address": "S.G. Highway, Ahmedabad",
     "landmark": null,
@@ -1279,7 +1279,7 @@ export const perfectWorkspaceBanner = {
   "title": "Discover your perfect workspace with Mycoworking",
   "subtitle": "Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India",
   "ctaText": "Enquire Now",
-  "bgImage": "https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp"
+  "bgImage": "/images/agartala/cd75d854faa96b.webp"
 };
 
 // ============================================================================
@@ -1298,11 +1298,11 @@ export const finalAhmedabadOfficeCards = [
     "priceFormatted": "₹9,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/02c2e6e719825db8cb398bfb4f769daa562417fa.jpg",
-      "https://img.cofynd.com/images/original/94734d64f8c51dfc6c3397942f4c10947639e463.jpg",
-      "https://img.cofynd.com/images/original/b7af22f1e31b084d750163c7b42ab43e929cfcb8.jpg",
-      "https://img.cofynd.com/images/original/25f909043a03635dfb3de409470bbfc942be9a0f.jpg",
-      "https://img.cofynd.com/images/original/6aa29484454bd0e6565a445a5b7c180581f4545b.jpg"
+      "/images/ahmedabad/c2a33533bc478d.webp",
+      "/images/ahmedabad/e26b260c080871.webp",
+      "/images/ahmedabad/f2f53bd254f020.webp",
+      "/images/ahmedabad/aba6442ff4b099.webp",
+      "/images/ahmedabad/fd86f83bdcccc0.webp"
     ],
     "address": "SG Highway, Ahmedabad",
     "landmark": null,
@@ -1365,11 +1365,11 @@ export const finalAhmedabadOfficeCards = [
     "priceFormatted": "₹6,600 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/3b0236d071b6b5c46d7f882267487068685cf506.jpg",
-      "https://img.cofynd.com/images/original/d37f0e1e7e1d3f1ca5c12077202757f929d79a86.jpg",
-      "https://img.cofynd.com/images/original/d4d26308e7f728baabe723ffc0c69ffb80f0c08e.jpg",
-      "https://img.cofynd.com/images/original/522549f3b84464e170be1937895e6e7d393d10ad.jpg",
-      "https://img.cofynd.com/images/original/c03da30c0821f1361f1ef3382c60e5b69978de59.jpg"
+      "/images/ahmedabad/3839e2ec2f31a8.webp",
+      "/images/ahmedabad/ebd1864910cb61.webp",
+      "/images/ahmedabad/49aa9882556980.webp",
+      "/images/ahmedabad/eff6d943ed7666.webp",
+      "/images/ahmedabad/18ff97f8281dc0.webp"
     ],
     "address": "Vastrapur, Ahmedabad",
     "landmark": null,
@@ -1427,11 +1427,11 @@ export const finalAhmedabadOfficeCards = [
     "priceFormatted": "₹8,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/eff9195c13fc54e20afb314e1b34df52024eda07.jpg",
-      "https://img.cofynd.com/images/original/060a4e581aaf41822fc8edbb1419864f56525777.jpg",
-      "https://img.cofynd.com/images/original/ad1642820dbd0466700b3d31e5affb2b89ab3550.jpg",
-      "https://img.cofynd.com/images/original/6818d45297d83e778613a90e597d45d1b4bf9d38.jpg",
-      "https://img.cofynd.com/images/original/403cf0dfdb37734ae1ba0be334eff465e6a1a8e5.jpg"
+      "/images/ahmedabad/bbbef207496bf9.webp",
+      "/images/ahmedabad/38ad62a689c866.webp",
+      "/images/ahmedabad/d284572e8cc27b.webp",
+      "/images/ahmedabad/5fab8e0bd71c63.webp",
+      "/images/ahmedabad/8a3ce83a973ac7.webp"
     ],
     "address": "Vastrapur, Ahmedabad, Gujarat, 380015, India",
     "landmark": null,
@@ -1528,14 +1528,14 @@ export const finalAhmedabadOfficeCards = [
     "priceFormatted": "₹9,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/28588fe2e27ccc5cf0a605b72b5c9512da66eb80.jpg",
-      "https://img.cofynd.com/images/original/40997b7d948847adb47ecc717fafa0b92d1eb8b3.jpg",
-      "https://img.cofynd.com/images/original/54973e6476118015ce35c7a7f17592cbc55690f9.jpg",
-      "https://img.cofynd.com/images/original/1d4662321269bcde572977fbe39ea74daef221e9.jpg",
-      "https://img.cofynd.com/images/original/02559002d822cd1b166d6a60d737414611b00fab.jpg",
-      "https://img.cofynd.com/images/original/ed9aedb0183a78f143bf8a629403891cb8cdfaa5.jpg",
-      "https://img.cofynd.com/images/original/a86896e46b82e11443dfddf325f34979a8153fb6.jpg",
-      "https://img.cofynd.com/images/original/6ba715fd59fd2e0bcc45db5d5443b0436a7128f4.jpg"
+      "/images/ahmedabad/585a455b65e950.webp",
+      "/images/ahmedabad/2e42997b88fa4b.webp",
+      "/images/ahmedabad/028ff50c425a41.webp",
+      "/images/ahmedabad/d796906dd8aa6c.webp",
+      "/images/ahmedabad/a94c8e236b94c1.webp",
+      "/images/ahmedabad/90c665cb6ed84c.webp",
+      "/images/ahmedabad/ca25ef39396884.webp",
+      "/images/ahmedabad/7b5b998f4737bd.webp"
     ],
     "address": "Netaji Rd, Ahmedabad",
     "landmark": null,
@@ -1603,10 +1603,10 @@ export const finalAhmedabadOfficeCards = [
     "priceFormatted": "₹5,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/b3802575091684c0cea980fcd28c80040c21c543.jpg",
-      "https://img.cofynd.com/images/original/818424055da0faaadc491679994f77bd5db14480.jpg",
-      "https://img.cofynd.com/images/original/89e9ca58a0232fb1dfd308ccb96a09ef667c422d.jpg",
-      "https://img.cofynd.com/images/original/67ed56750c5dbf92b0325b2db3065484d1da96f4.jpg"
+      "/images/ahmedabad/7dfc30cd3b08d1.webp",
+      "/images/ahmedabad/777a4c948c3449.webp",
+      "/images/ahmedabad/d58cc3e798da3e.webp",
+      "/images/ahmedabad/675a4f4c192818.webp"
     ],
     "address": "Science City Rd, Sola, Ahmedabad",
     "landmark": "Thaltej Metro Station",
@@ -1673,10 +1673,10 @@ export const finalAhmedabadOfficeCards = [
     "priceFormatted": "₹8,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/4ec186bec2a687e33b1c3eef26b5713fef24b1a4.jpg",
-      "https://img.cofynd.com/images/original/e29221cd7e8762fd5a9b75b6d70f21fed25592ce.jpg",
-      "https://img.cofynd.com/images/original/e19ad6ce79d256e871b98534af5c4e8fd74f0b0e.jpg",
-      "https://img.cofynd.com/images/original/51d57322af425e23d9fb82c42e22200449fa3076.jpg"
+      "/images/ahmedabad/6afc501bfd2788.webp",
+      "/images/ahmedabad/09595b734dc513.webp",
+      "/images/ahmedabad/b626159c502b28.webp",
+      "/images/ahmedabad/1685006567e74e.webp"
     ],
     "address": "Thaltej, Ahmedabad",
     "landmark": "Thaltej Gam",
@@ -1761,11 +1761,11 @@ export const finalAhmedabadOfficeCards = [
     "priceFormatted": "₹4,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/f443ee7a7533396e921269633c0082fc0a1f04b3.jpg",
-      "https://img.cofynd.com/images/original/bb01e08e8e33ecf34ed7a7574cd8457107c949fa.jpg",
-      "https://img.cofynd.com/images/original/bac67d89fc4aa7f3425530dd7a17555b8a577167.jpg",
-      "https://img.cofynd.com/images/original/043365b9b67c8f45a2e3a7b9eb171afb99e574f8.jpg",
-      "https://img.cofynd.com/images/original/3baec6c9bed6a49dc9e3f8261a325a0136d9f0b0.jpg"
+      "/images/ahmedabad/f8feb47cfa26b2.webp",
+      "/images/ahmedabad/68675d801e8d07.webp",
+      "/images/ahmedabad/dd9514e0631989.webp",
+      "/images/ahmedabad/d5d2c8bae50fc6.webp",
+      "/images/ahmedabad/12816cd68d3bb4.webp"
     ],
     "address": "Thaltej Shilaj Road, Ahmedabad",
     "landmark": null,
@@ -1834,19 +1834,19 @@ export const finalAhmedabadOfficeCards = [
     "priceFormatted": "₹10,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/78203efd73b4a915872df55f804ed6926c1439b9.jpg",
-      "https://img.cofynd.com/images/original/cbf5c37ac411b62448191cfc9701f91df8c82643.jpg",
-      "https://img.cofynd.com/images/original/346391ade63026ba0ecc8957918da69f2c046524.jpg",
-      "https://img.cofynd.com/images/original/891cebe416680e2ac920055a0215eba2f8c65cd0.jpg",
-      "https://img.cofynd.com/images/original/cca5c8c9d2d41012fc7a9406b090f97d9e8b734e.jpg",
-      "https://img.cofynd.com/images/original/28e6d1c3047fa16416c6f92aaeb1dc7e07ef26f6.jpg",
-      "https://img.cofynd.com/images/original/88f077faa23207a23a89d15d3319b7af725972f4.jpg",
-      "https://img.cofynd.com/images/original/ee7ce6ac0cde30304f786edcc24ebdc537552960.jpg",
-      "https://img.cofynd.com/images/original/efe6bdf0b727a1a2eb51b074777e02eecc984f13.jpg",
-      "https://img.cofynd.com/images/original/69fdad2ba55e7e60846c55ef263ee0068c121d2d.jpg",
-      "https://img.cofynd.com/images/original/e7ec23c7db7d583da2f3df0694d9950eea24d536.jpg",
-      "https://img.cofynd.com/images/original/9cdc64cb7f1c595986b29316d8111fa2c66a2e88.jpg",
-      "https://img.cofynd.com/images/original/9b9a3bcd8074dda04edbea93483df9adacaf58fe.jpg"
+      "/images/ahmedabad/a0fdfad660fc37.webp",
+      "/images/ahmedabad/a2a2cd6d15071f.webp",
+      "/images/ahmedabad/5c12223a54f83d.webp",
+      "/images/ahmedabad/72236f17bf3064.webp",
+      "/images/ahmedabad/6f89b833096573.webp",
+      "/images/ahmedabad/f9874596cc098f.webp",
+      "/images/ahmedabad/42debc5d93e734.webp",
+      "/images/ahmedabad/3a4c5770374d89.webp",
+      "/images/ahmedabad/a1fcc35273b6a4.webp",
+      "/images/ahmedabad/10628ca27efaa3.webp",
+      "/images/ahmedabad/49030b87d5dc04.webp",
+      "/images/ahmedabad/a3ae9004383f20.webp",
+      "/images/ahmedabad/904596c40486d8.webp"
     ],
     "address": "Airport - Gandhinagar Road, Ahmedabad",
     "landmark": null,
@@ -1922,11 +1922,11 @@ export const featuredAhmedabadOfficeCards = [
     "priceFormatted": "₹6,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/94dc3afcb722bca4964ceda2e0848cac8ad9244f.jpg",
-      "https://img.cofynd.com/images/original/89b48534c6ff2fdd0f56da0a3b2ce5f935a4dfbb.jpg",
-      "https://img.cofynd.com/images/original/536ff1255da7cc91e97c4ceeccd7730b0b54e068.jpg",
-      "https://img.cofynd.com/images/original/b1c044ecacb9bfcdc98a4ab77bf62ca9cc128949.jpg",
-      "https://img.cofynd.com/images/original/309a9bb6ad60b76634089a6136880889a186f9d9.jpg"
+      "/images/ahmedabad/b149adaa60994c.webp",
+      "/images/ahmedabad/8b885c7d1fc764.webp",
+      "/images/ahmedabad/12872edd0afe33.webp",
+      "/images/ahmedabad/8991d61392b4f2.webp",
+      "/images/ahmedabad/c9fda43d4b7415.webp"
     ],
     "address": "Sola, Ahmedabad",
     "landmark": null,
@@ -2010,12 +2010,12 @@ export const featuredAhmedabadOfficeCards = [
     "priceFormatted": "₹10,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/6abad55a62220e53fa814f990d30c04bf50dcba5.jpg",
-      "https://img.cofynd.com/images/original/e582c120e0604238f0fc2efeb5b7868d80063476.jpg",
-      "https://img.cofynd.com/images/original/f4f1f1c21f96ea071b251c3f49b9381abd511d25.jpg",
-      "https://img.cofynd.com/images/original/d6bb9f75dfb5c81991719080661887d22a38bd06.jpg",
-      "https://img.cofynd.com/images/original/09d322ef95d432bb4344c48b20d70458bd8dbce4.jpg",
-      "https://img.cofynd.com/images/original/8fc1c3cfd01157d04e0b0a24fa843fe9317e06d5.jpg"
+      "/images/ahmedabad/d512e690338a04.webp",
+      "/images/ahmedabad/1475ade50b87ad.webp",
+      "/images/ahmedabad/1d750d53f0f79b.webp",
+      "/images/ahmedabad/a0157d29001365.webp",
+      "/images/ahmedabad/b5e6d9a6271b85.webp",
+      "/images/ahmedabad/94425bf939af54.webp"
     ],
     "address": "Bodakdev, Ahmedabad",
     "landmark": "thaltej",
@@ -2104,16 +2104,16 @@ export const featuredAhmedabadOfficeCards = [
     "priceFormatted": "₹7,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/81e0c219aff6e9ca61295020069d4ea45c76ba63.jpg",
-      "https://img.cofynd.com/images/original/3e48002c511c0d40b332fe269260603116d471b6.jpg",
-      "https://img.cofynd.com/images/original/54dec0b42c24d9cbe623b2c223874b1d9d99f67d.jpg",
-      "https://img.cofynd.com/images/original/17e7f4768e02b4b9bd428f64463a70f0f9c5e1f7.jpg",
-      "https://img.cofynd.com/images/original/3ecc4d3dceb545b343fdf719960624e239861bf7.jpg",
-      "https://img.cofynd.com/images/original/dd25a4b80d412a19f25de08ef8bfdfb4561b4f08.jpg",
-      "https://img.cofynd.com/images/original/fc78c33c11b8da08bbcdcd914bbdb41374b0ed94.jpg",
-      "https://img.cofynd.com/images/original/29ae9059442658dbefc0c9eb3fe85b707b235c0c.jpg",
-      "https://img.cofynd.com/images/original/bf988db74a8f9cd3cfb8b2701199d15209425b68.jpg",
-      "https://img.cofynd.com/images/original/3914da4238f33ceefe0fc78a7fc2e22c592333be.jpg"
+      "/images/ahmedabad/59b3e10ae20ceb.webp",
+      "/images/ahmedabad/4aa79228742909.webp",
+      "/images/ahmedabad/f440d50d71da4c.webp",
+      "/images/ahmedabad/9d51389c6b6a3a.webp",
+      "/images/ahmedabad/1cd3ea303e7f2d.webp",
+      "/images/ahmedabad/8d43bdf6423448.webp",
+      "/images/ahmedabad/5dd8876fbd9535.webp",
+      "/images/ahmedabad/512369ee01553d.webp",
+      "/images/ahmedabad/bd909748f2a09d.webp",
+      "/images/ahmedabad/965f31c6c19f3b.webp"
     ],
     "address": "Shyamal Cross Roads, Ahmedabad",
     "landmark": null,
@@ -2200,10 +2200,10 @@ export const featuredAhmedabadOfficeCards = [
     "priceFormatted": "₹3,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/5b21e5afee506d19458495f72ad26f20f900cfb1.jpg",
-      "https://img.cofynd.com/images/original/bd39cdf0f75a06f99a18c83332603e1526dd44f2.jpg",
-      "https://img.cofynd.com/images/original/2b703410f53cc9e6ccd1f8723f449b8cfd5022cf.jpg",
-      "https://img.cofynd.com/images/latest_images_2024/197fe8c0cd5d7c8a4f808fd701fdf487888f6fa1.webp"
+      "/images/ahmedabad/07f230cbd3ced1.webp",
+      "/images/ahmedabad/1587bcb05c8933.webp",
+      "/images/ahmedabad/49089ec870fdf8.webp",
+      "/images/ahmedabad/a1c44183768898.webp"
     ],
     "address": "SG Highway, Ahmedabad",
     "landmark": "Bodakdev",
@@ -2269,11 +2269,11 @@ export const featuredAhmedabadOfficeCards = [
     "priceFormatted": "₹3,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/741d89d07a1adf5504dfda6106fd58dd14182bdf.webp",
-      "https://img.cofynd.com/images/latest_images_2024/f64772ed22c9214515a44df555f2f5d029218daf.webp",
-      "https://img.cofynd.com/images/latest_images_2024/653e653779c210b1d4a58c5fc36ec60bbca81e3e.webp",
-      "https://img.cofynd.com/images/latest_images_2024/7962260d81b506ab1d37f7d79abc5520f93498b3.webp",
-      "https://img.cofynd.com/images/latest_images_2024/56c2a7b1444af754a147a6224c85a8692db84d98.webp"
+      "/images/ahmedabad/8fe5314c8a2ca5.webp",
+      "/images/ahmedabad/62b0d4f1dc37dd.webp",
+      "/images/ahmedabad/7fe44582542c90.webp",
+      "/images/ahmedabad/fcfe99d8b1b736.webp",
+      "/images/ahmedabad/36136d0d3decc1.webp"
     ],
     "address": "Thaltej, Ahmedabad",
     "landmark": null,
@@ -2343,14 +2343,14 @@ export const featuredAhmedabadOfficeCards = [
     "priceFormatted": "₹5,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/16a49f0a1ad2ecc3cd3deca64845a7bb05e1f5ea.jpg",
-      "https://img.cofynd.com/images/original/a722990cffe9d58765e7a7f0081677bb9b14c36f.jpg",
-      "https://img.cofynd.com/images/original/ac09081f4c0ddd0b32cbd060d1fd5a6fe0b3ed6e.jpg",
-      "https://img.cofynd.com/images/original/d1f304347375a7df86caf08da69d88fe3efad490.jpg",
-      "https://img.cofynd.com/images/original/d6547ba4c1486d830a9ee959d03f82238099fe0d.jpg",
-      "https://img.cofynd.com/images/original/a06442bc87ea4f16286afc5675a2d12049d8c610.jpg",
-      "https://img.cofynd.com/images/original/d51eabadec0e587c510e931affd828201b4344f9.jpg",
-      "https://img.cofynd.com/images/original/3b8c0179a7d738d1f3274618c18dbe01b25214ab.jpg"
+      "/images/ahmedabad/40ccae2d9e97c9.webp",
+      "/images/ahmedabad/ad909006e56344.webp",
+      "/images/ahmedabad/4767d416eb7d29.webp",
+      "/images/ahmedabad/93e7da3c621a6b.webp",
+      "/images/ahmedabad/6e1e2e0e8c6f8b.webp",
+      "/images/ahmedabad/de9eedefde8397.webp",
+      "/images/ahmedabad/ddfa2cb529f9f1.webp",
+      "/images/ahmedabad/a2e6f358a69ea3.webp"
     ],
     "address": "Vastrapur, Ahmedabad",
     "landmark": "Halmet Cricle",
@@ -2447,12 +2447,12 @@ export const featuredAhmedabadOfficeCards = [
     "priceFormatted": "₹5,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/bd509611817d44e4eb75ca03d4342330050076ff.jpg",
-      "https://img.cofynd.com/images/original/029aa41a9ed36408ccfde6eac072a11473e6dbae.jpg",
-      "https://img.cofynd.com/images/original/953965675cf4f766ed675f4ba34439ac99c19ccd.jpg",
-      "https://img.cofynd.com/images/original/a50af88e4737ac401824617c9d3f9aeb8adfc8fb.jpg",
-      "https://img.cofynd.com/images/original/29d0613c9a58af2aedc45b1bc03949b4d94aaa74.jpg",
-      "https://img.cofynd.com/images/original/44538f4690d70998b645c397cea82cf91ed34d58.jpg"
+      "/images/ahmedabad/f452dc93ab8281.webp",
+      "/images/ahmedabad/5410a0842c45e1.webp",
+      "/images/ahmedabad/dfa1665cd6981e.webp",
+      "/images/ahmedabad/4b6c89fed433cd.webp",
+      "/images/ahmedabad/510771afea45ee.webp",
+      "/images/ahmedabad/933db3dd3e4cf2.webp"
     ],
     "address": "SG Highway, Ahmedabad",
     "landmark": null,
@@ -2517,10 +2517,10 @@ export const featuredAhmedabadOfficeCards = [
     "priceFormatted": "₹5,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/f506181bb73f6a88ff89e1e768caea1efa032451.jpg",
-      "https://img.cofynd.com/images/original/59dbe8e3c0b01b91ea52ffa9a77295b8d0934442.jpg",
-      "https://img.cofynd.com/images/original/78a1af2d23427df7d860928c490105b04600176a.jpg",
-      "https://img.cofynd.com/images/original/823364525912b5d2e0b57d6144f7b6bf34c4cfde.jpg"
+      "/images/ahmedabad/4939032660f262.webp",
+      "/images/ahmedabad/859d0c0140c37b.webp",
+      "/images/ahmedabad/fc697f57408422.webp",
+      "/images/ahmedabad/ec5ca6e6663927.webp"
     ],
     "address": "Nikol, Ahmedabad",
     "landmark": "Vastral",
@@ -2600,7 +2600,7 @@ export const customizedOfficeBanner = {
     }
   ],
   "ctaText": "Enquire Now",
-  "bgImage": "https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp"
+  "bgImage": "/images/agartala/184759e85441af.webp"
 };
 
 // Content of the "Still not able to find coworking space?" banner (title, subtitle, button, background photo).
@@ -2608,7 +2608,7 @@ export const stillNotFindingBanner = {
   "title": "Still not able to find coworking space?",
   "subtitle": "Our space experts will help you find the perfect coworking space in prime locations",
   "ctaText": "Enquire Now",
-  "bgImage": "https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp"
+  "bgImage": "/images/agartala/fff0755762f50b.webp"
 };
 
 // Pagination settings: total number of pages and the page that opens first.
@@ -2632,13 +2632,13 @@ export const pageTwoAhmedabadOfficeCards = [
     "priceFormatted": "₹9,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/127be0efbd50ef921cc4966e20dbfc18104c6618.jpg",
-      "https://img.cofynd.com/images/original/588c3f2a921e689b56c364770dd9e2db0566d79b.jpg",
-      "https://img.cofynd.com/images/latest_images_2024/bd5466a24dc6f2b6f6d0ca72b916c1b3313f33eb.webp",
-      "https://img.cofynd.com/images/latest_images_2024/1ed4ce6f1e1494db765e26424f39f44ac4c9e78c.webp",
-      "https://img.cofynd.com/images/latest_images_2024/2ab206de6e94125ce66a6f05495fe361bccd83b4.webp",
-      "https://img.cofynd.com/images/latest_images_2024/29603c121d6397d0f89ffd44688149cfd0106b59.webp",
-      "https://img.cofynd.com/images/latest_images_2024/acc62b4f8bce3daf002439d8fc630fd41a7ca553.webp"
+      "/images/ahmedabad/1a19b75b464a4e.webp",
+      "/images/ahmedabad/e55bb26caf81ce.webp",
+      "/images/ahmedabad/200dbabb46797e.webp",
+      "/images/ahmedabad/b724789e3f5268.webp",
+      "/images/ahmedabad/8ff5da45d23d73.webp",
+      "/images/ahmedabad/724f6c63a6b822.webp",
+      "/images/ahmedabad/49e6fbbc3530fa.webp"
     ],
     "address": "SBR, Ahmedabad",
     "landmark": "Thaltej",
@@ -2729,10 +2729,10 @@ export const pageTwoAhmedabadOfficeCards = [
     "priceFormatted": "₹4,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/original/fc6efcfe32e23f8b6dfe1f6e4bc4efe21dc6ebe8.jpg",
-      "https://img.cofynd.com/images/original/5c40b72f639311468fa6276fc074609ed0508121.jpg",
-      "https://img.cofynd.com/images/original/9f257d62c36cb6236e8f28da277ecfd4e9671cbc.jpg",
-      "https://img.cofynd.com/images/original/ece1815a88e6caf4bcab1773c1f3ddf1239b36bd.jpg"
+      "/images/ahmedabad/cd724e2494f12f.webp",
+      "/images/ahmedabad/3e2044970db2dd.webp",
+      "/images/ahmedabad/5f5a255dfafdc7.webp",
+      "/images/ahmedabad/5a6b24ad040f98.webp"
     ],
     "address": "Ashram Road, Ahmedabad",
     "landmark": "old high court / Usmanpura",
@@ -2800,11 +2800,11 @@ export const pageTwoAhmedabadOfficeCards = [
     "priceFormatted": "₹7,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/134a7312e0c0daa8e4168d7e6118e8852794ba45.webp",
-      "https://img.cofynd.com/images/latest_images_2024/22cfe882cc1a057fd43ebb99940acec2fca218ed.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b75b1ce0ad75ee53edecbc765cfe6d4b72d2f725.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b77c01c22e8ddee884a9ccdc199738a637149133.webp",
-      "https://img.cofynd.com/images/latest_images_2024/cfe60522f15a71f3b777116d3229ae337005fc73.webp"
+      "/images/ahmedabad/73ac1e0e389a00.webp",
+      "/images/ahmedabad/d18a805d699a02.webp",
+      "/images/ahmedabad/ae77c950b2c7ff.webp",
+      "/images/ahmedabad/25832a39d6b359.webp",
+      "/images/ahmedabad/bc1a82c64cb9f8.webp"
     ],
     "address": "GCP Business Center, First Floor B Wing, Opp. Memnagar Fire Station, Navrangpura, Ahmedabad, Gujarat 380014",
     "landmark": null,
@@ -2887,11 +2887,11 @@ export const pageTwoAhmedabadOfficeCards = [
     "priceFormatted": "₹5,400 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/c5f433504e0cc1f8701b97f3341a76880571f020.webp",
-      "https://img.cofynd.com/images/latest_images_2024/c80ae1d94ac64a286abe47066bc37bb3cf47f848.webp",
-      "https://img.cofynd.com/images/latest_images_2024/82548cd2efc8accda8549952d903ac267ee80203.webp",
-      "https://img.cofynd.com/images/latest_images_2024/7824fd83480c48cf91b6d7232b732558dcc594f8.webp",
-      "https://img.cofynd.com/images/latest_images_2024/431798299dcdd28341b48f52f0b3053ab3c8540c.webp"
+      "/images/ahmedabad/31177e3b715ba1.webp",
+      "/images/ahmedabad/ed0ee8e9b068a4.webp",
+      "/images/ahmedabad/447ac203181774.webp",
+      "/images/ahmedabad/12a345f7f85e50.webp",
+      "/images/ahmedabad/a9f82f1222940d.webp"
     ],
     "address": "Gota, Ahemdabad",
     "landmark": "Near By Bus Stop",
@@ -2961,13 +2961,13 @@ export const pageTwoAhmedabadOfficeCards = [
     "priceFormatted": "₹8,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/706fd741cb2038220444e056a64eee06b4bf81c6.webp",
-      "https://img.cofynd.com/images/latest_images_2024/20ef84e3c181ce9ad6028196a589203156031789.webp",
-      "https://img.cofynd.com/images/latest_images_2024/de521a224bfb7a1a51cac100d88dd7980d67d77b.webp",
-      "https://img.cofynd.com/images/latest_images_2024/11d16a76f92d95bf822bed8c0429457247754bc8.webp",
-      "https://img.cofynd.com/images/latest_images_2024/e1c59b442d2fdf80a36decd6c89752ab02c1dfcc.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b64e228202b03e7fbba303433ce3c3d34124635d.webp",
-      "https://img.cofynd.com/images/latest_images_2024/44315a2d7e6b5ed5e3d2c15026117a54ae7ce000.webp"
+      "/images/ahmedabad/188ac5f4d162ee.webp",
+      "/images/ahmedabad/91e3e1fbf331c3.webp",
+      "/images/ahmedabad/8369dc23a7d1e9.webp",
+      "/images/ahmedabad/bb8389e508a252.webp",
+      "/images/ahmedabad/e5e31daf4f3bdf.webp",
+      "/images/ahmedabad/5e09d845964a4f.webp",
+      "/images/ahmedabad/755ed8e7ab363e.webp"
     ],
     "address": "University Area, Ahmedabad",
     "landmark": "NEHRUNAGAR",
@@ -3068,14 +3068,14 @@ export const pageTwoAhmedabadOfficeCards = [
     "priceFormatted": "₹8,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/c07e38e9b6f9789daaf4450fd002a0bf575863e1.webp",
-      "https://img.cofynd.com/images/latest_images_2024/28b31a664d400a626366e1fc1390fe0336f051bd.webp",
-      "https://img.cofynd.com/images/latest_images_2024/81fbe5b0fa7349ca04bf809c66de2b12cd760317.webp",
-      "https://img.cofynd.com/images/latest_images_2024/a40aed03b92ea13d5a1baebde825fe056273fc2b.webp",
-      "https://img.cofynd.com/images/latest_images_2024/8668259ac8c1020239f252142bd963a959d5ae95.webp",
-      "https://img.cofynd.com/images/latest_images_2024/6b5d69c8330f857990cf7618cbd8c2b9fce497c2.webp",
-      "https://img.cofynd.com/images/latest_images_2024/d4a2b84166cdc42d249fd191a84f8d10b6b58c06.webp",
-      "https://img.cofynd.com/images/latest_images_2024/d7af5b6c205fe1fdeb997826942a59852dcec88d.webp"
+      "/images/ahmedabad/149296f48febcb.webp",
+      "/images/ahmedabad/24fef3cd1e6766.webp",
+      "/images/ahmedabad/e9fccd22635f5e.webp",
+      "/images/ahmedabad/a7620e56326f9f.webp",
+      "/images/ahmedabad/2f9b7cde571aa2.webp",
+      "/images/ahmedabad/a21e76606b87d4.webp",
+      "/images/ahmedabad/549be847611f8f.webp",
+      "/images/ahmedabad/b322a97b799efa.webp"
     ],
     "address": "BSquare Co-Works corporate House SURFACES PLUS, Nr Avalon Hotel, Mango Garden city Road Off Sindhu bhavan Road, Thaltej, Ahmedabad-380054",
     "landmark": "Thaltej",
@@ -3180,10 +3180,10 @@ export const pageTwoAhmedabadOfficeCards = [
     "priceFormatted": "₹7,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/5ee6fe69f7dcca98f71d631033956d8e24ac8048.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b71267a1d0e237c06aff435cb3f28967c802ead9.webp",
-      "https://img.cofynd.com/images/latest_images_2024/6ab0cb18993e703ec46b4f70cdf39d483e0081eb.webp",
-      "https://img.cofynd.com/images/latest_images_2024/eaefc3f1916f001146d8e146c8e47d1efcb10437.webp"
+      "/images/ahmedabad/add43e1ad65216.webp",
+      "/images/ahmedabad/de51a5af1ff20e.webp",
+      "/images/ahmedabad/695478f894cef7.webp",
+      "/images/ahmedabad/cbc1bb514a5570.webp"
     ],
     "address": "Science City, Ahmedabad",
     "landmark": null,
@@ -3244,10 +3244,10 @@ export const pageTwoAhmedabadOfficeCards = [
     "priceFormatted": "₹4,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/183182f1b50165068b8302e86a1f22142f2de9ff.webp",
-      "https://img.cofynd.com/images/latest_images_2024/440523fa985b4112224ccc4da4e8526da9a3adcf.webp",
-      "https://img.cofynd.com/images/latest_images_2024/520b39bcb7585d2c993712d7d455e7bd60913304.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b6fc073b3244d36b42d11d0125e3b10454014bf6.webp"
+      "/images/ahmedabad/67a43c4dd3de67.webp",
+      "/images/ahmedabad/b9cbf76b736556.webp",
+      "/images/ahmedabad/34fd89044bc80d.webp",
+      "/images/ahmedabad/018bd298567145.webp"
     ],
     "address": "Jodhpur Village, Ahmedabad",
     "landmark": null,
@@ -3322,13 +3322,13 @@ export const pageTwoMoreAhmedabadOfficeCards = [
     "priceFormatted": "₹8,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/11fc369ea49eb448ca67bf8aa166453bfc0def8c.webp",
-      "https://img.cofynd.com/images/latest_images_2024/aa55f2ca557ecfa45eb9a6cbca3d73c71e352fa2.webp",
-      "https://img.cofynd.com/images/latest_images_2024/3c6de64bebd7f6e6d7015b111cb0a37502faaacb.webp",
-      "https://img.cofynd.com/images/latest_images_2024/cda736f8d96bcc511c7c9d64441613a5d81ad6b1.webp",
-      "https://img.cofynd.com/images/latest_images_2024/88bb63ff5b3990051db44e707adea3ecb9869807.webp",
-      "https://img.cofynd.com/images/latest_images_2024/5af3f4e51ca5bf381b3dfbff62b189d1dae95ca6.webp",
-      "https://img.cofynd.com/images/latest_images_2024/0100eb4925f82714820c0128afc53e81020af418.webp"
+      "/images/ahmedabad/3c0aec9ac72326.webp",
+      "/images/ahmedabad/464499b8ec2a30.webp",
+      "/images/ahmedabad/b9088c169e0449.webp",
+      "/images/ahmedabad/32e5d554bd508b.webp",
+      "/images/ahmedabad/69ebf1efbb3f35.webp",
+      "/images/ahmedabad/5691cec915f171.webp",
+      "/images/ahmedabad/815fd0602374d2.webp"
     ],
     "address": "S.G.Highway, Ahmedabad",
     "landmark": "THALTEJ",
@@ -3432,11 +3432,11 @@ export const pageTwoMoreAhmedabadOfficeCards = [
     "priceFormatted": "₹7,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/9dece6c3f143efadb59179c8eb4491cd5b95a546.webp",
-      "https://img.cofynd.com/images/latest_images_2024/158d324dbab2b87c8001d649e4a494cd112a5111.webp",
-      "https://img.cofynd.com/images/latest_images_2024/68c87a7e87fe12adbcb6bcdfed981581785180d7.webp",
-      "https://img.cofynd.com/images/latest_images_2024/bb0f555688e8a90c5c42274dfeb50935c18386c5.webp",
-      "https://img.cofynd.com/images/latest_images_2024/12a3bd8d9a83385e25c28f00d8fbd3cb3ffdddc5.webp"
+      "/images/ahmedabad/4e7889c912d115.webp",
+      "/images/ahmedabad/6cf3e0def1ede7.webp",
+      "/images/ahmedabad/3ec9c2d32cb91c.webp",
+      "/images/ahmedabad/140b25fde380b4.webp",
+      "/images/ahmedabad/ca59d282edca18.webp"
     ],
     "address": "Vastrapur, Ahmedabad",
     "landmark": null,
@@ -3516,12 +3516,12 @@ export const pageTwoMoreAhmedabadOfficeCards = [
     "priceFormatted": "₹7,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/ef5477476df1962709424f72a09cf02100ba015d.webp",
-      "https://img.cofynd.com/images/latest_images_2024/7a9a377cfefef19801c9652f2cd1a32938a4be1f.webp",
-      "https://img.cofynd.com/images/latest_images_2024/7b68107ffc272248cc06fdc41c598905fcc4a9ea.webp",
-      "https://img.cofynd.com/images/latest_images_2024/998c2d3818a8777072aab204df6972d77a84d275.webp",
-      "https://img.cofynd.com/images/latest_images_2024/c784b9a208de606f2c51bf017a606ae14c947dfc.webp",
-      "https://img.cofynd.com/images/latest_images_2024/c2db429be6b7c374f0f61b32cdf22d79ea6fd1ad.webp"
+      "/images/ahmedabad/a0af26a3fcb746.webp",
+      "/images/ahmedabad/7659c118dc7a27.webp",
+      "/images/ahmedabad/1f2bd33d3e3598.webp",
+      "/images/ahmedabad/fd2a3d439034ad.webp",
+      "/images/ahmedabad/5206c4ae6ea7d9.webp",
+      "/images/ahmedabad/705aeeabf5483e.webp"
     ],
     "address": "SG Highway, Ahmedabad",
     "landmark": "THALTEJ",
@@ -3576,11 +3576,11 @@ export const pageTwoMoreAhmedabadOfficeCards = [
     "priceFormatted": "₹7,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/a4c7e17e3b48079233986ae1b26525e4eb42b8df.webp",
-      "https://img.cofynd.com/images/latest_images_2024/92c001ea1b013ec31b3ffa29ad81dd8ee850e507.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b4093190c8088f2f6b4fe6bf0c11fecc9a7c4ca3.webp",
-      "https://img.cofynd.com/images/latest_images_2024/5a0380a4c717b5e4cc4113fa8400016f044534ef.webp",
-      "https://img.cofynd.com/images/latest_images_2024/a6f78c03496f7c5a58e2e338c2e1cfc8b9d85f81.webp"
+      "/images/ahmedabad/27e3e8a8303e6c.webp",
+      "/images/ahmedabad/7000936cbe1fd2.webp",
+      "/images/ahmedabad/91f615df399276.webp",
+      "/images/ahmedabad/2d1766a3ac9790.webp",
+      "/images/ahmedabad/9f79c41a97a604.webp"
     ],
     "address": "Navrangpura, Ahmedabad",
     "landmark": "NA",
@@ -3664,12 +3664,12 @@ export const pageTwoMoreAhmedabadOfficeCards = [
     "priceFormatted": "₹7,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/dbb4a0bdfcad29edcaa1776e2409f9180b39a352.webp",
-      "https://img.cofynd.com/images/latest_images_2024/71fc23efbd1c9d95ca665b40641456c031506f84.webp",
-      "https://img.cofynd.com/images/latest_images_2024/2e4c0cec935e5847650e34a19489f7639e626314.webp",
-      "https://img.cofynd.com/images/latest_images_2024/bc01a382112452ae9b5b29a6be64329cfddb2866.webp",
-      "https://img.cofynd.com/images/latest_images_2024/dad10c00ef61925811bd6526afdc991a89e5f62a.webp",
-      "https://img.cofynd.com/images/latest_images_2024/8c49c916d463a0b0e99dba9681012d2d3bd11b89.webp"
+      "/images/ahmedabad/8702d7ec23c9b0.webp",
+      "/images/ahmedabad/cc301ad3de15f8.webp",
+      "/images/ahmedabad/fa77e720c9ecc9.webp",
+      "/images/ahmedabad/e1cbc59af6daed.webp",
+      "/images/ahmedabad/c86fd544046516.webp",
+      "/images/ahmedabad/aa7761c2ca9c76.webp"
     ],
     "address": "Shilp Zaveri, Ahmedabad",
     "landmark": "Shyamal Cross",
@@ -3736,12 +3736,12 @@ export const pageTwoMoreAhmedabadOfficeCards = [
     "priceFormatted": "₹7,500 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/4290533c8106ecd5ce77ae223698abf292cd7e8e.webp",
-      "https://img.cofynd.com/images/latest_images_2024/a1e840221b92d3feb31c115fdf1a0bbfc63b05bb.webp",
-      "https://img.cofynd.com/images/latest_images_2024/04348a7fce2753dd20d78f0d8348ea4665e82361.webp",
-      "https://img.cofynd.com/images/latest_images_2024/d520d33cc0bcbe3e042bb82e2b1c8662bfc92014.webp",
-      "https://img.cofynd.com/images/latest_images_2024/23ac29c179ff738a3f0cad764c0a0f6e45c9d200.webp",
-      "https://img.cofynd.com/images/latest_images_2024/6ac0c1ffa30b6e8045341699c0004a1f4f6221dd.webp"
+      "/images/ahmedabad/e16af849390c92.webp",
+      "/images/ahmedabad/eaa8ed0871122f.webp",
+      "/images/ahmedabad/65819525dccb0d.webp",
+      "/images/ahmedabad/819d809272a155.webp",
+      "/images/ahmedabad/f0fb7d31aa2bb5.webp",
+      "/images/ahmedabad/783980fd3dc373.webp"
     ],
     "address": "Sindhu Bhavan Marg, Ahmedabad",
     "landmark": "Sindhu Bhavan",
@@ -3816,13 +3816,13 @@ export const pageTwoMoreAhmedabadOfficeCards = [
     "priceFormatted": "₹3,400 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/ad1ea6eff445699263efbdaff414eebb38183caa.webp",
-      "https://img.cofynd.com/images/latest_images_2024/acb93829984a8ac5ed786149769d9d3c7fc9140b.webp",
-      "https://img.cofynd.com/images/latest_images_2024/eee60e96da06352b605b9fac663b9b448494aca5.webp",
-      "https://img.cofynd.com/images/latest_images_2024/85bf9e2e76782724794d9a31b0aab32e8aa9afc8.webp",
-      "https://img.cofynd.com/images/latest_images_2024/ce8d058652dd35b3251118e0656bf5c765bf3c68.webp",
-      "https://img.cofynd.com/images/latest_images_2024/d7706b4e037904039a6f771756358d3b9765ce69.webp",
-      "https://img.cofynd.com/images/latest_images_2024/7bd398f6c9984566fc526b00719b346e836e57c2.webp"
+      "/images/ahmedabad/9e9e5d70ce3d10.webp",
+      "/images/ahmedabad/ab8d2be6763ae5.webp",
+      "/images/ahmedabad/18858ad93c67ce.webp",
+      "/images/ahmedabad/1bdb48ab7eb9c6.webp",
+      "/images/ahmedabad/d83011e6491376.webp",
+      "/images/ahmedabad/7b5fa3e75a7c9d.webp",
+      "/images/ahmedabad/d2eb3dcd0e42f3.webp"
     ],
     "address": "Naranpura, Ahmedabad",
     "landmark": null,
@@ -3886,14 +3886,14 @@ export const pageTwoMoreAhmedabadOfficeCards = [
     "priceFormatted": "₹6,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/6ae8af8073d2fd07d8b17b3a20c0c0b1949ea3d3.webp",
-      "https://img.cofynd.com/images/latest_images_2024/4121b3052f0fbac3770e0ddd138d2e29e2fded14.webp",
-      "https://img.cofynd.com/images/latest_images_2024/8cfe6412049c1b3f4848310170851b6948ebfb0b.webp",
-      "https://img.cofynd.com/images/latest_images_2024/96430710c17a2dc171398757bc0e117751790fc0.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b3c1aa01a5c765831fd40216cbe7e9905ab621bc.webp",
-      "https://img.cofynd.com/images/latest_images_2024/745e1824337c53a436061ddff6df23f58044f455.webp",
-      "https://img.cofynd.com/images/latest_images_2024/beba0289993266dca6a2e9592d1d2d7baa795ac6.webp",
-      "https://img.cofynd.com/images/latest_images_2024/33bfce8278f04d5b610fef893a4bab753bc36419.webp"
+      "/images/ahmedabad/fd774e0093fc01.webp",
+      "/images/ahmedabad/852142acacf7b2.webp",
+      "/images/ahmedabad/781e46070d67b3.webp",
+      "/images/ahmedabad/3af04d3f8ea057.webp",
+      "/images/ahmedabad/d2230097333bbd.webp",
+      "/images/ahmedabad/b7a046f2ed4271.webp",
+      "/images/ahmedabad/2a77fd98c3230d.webp",
+      "/images/ahmedabad/4c3f547dfca5ee.webp"
     ],
     "address": "SG Highway, Ahmedabad",
     "landmark": "Thaltej Metro station",
@@ -3970,10 +3970,10 @@ export const pageTwoFinalAhmedabadOfficeCards = [
     "priceFormatted": "₹8,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/d9834f257dbd563daff81aa2d9463179907d0f69.webp",
-      "https://img.cofynd.com/images/latest_images_2024/9051dd7858034307ab733d194b142f6b36924c4f.webp",
-      "https://img.cofynd.com/images/latest_images_2024/c2c072b1a8d24cb8be1a7dfca9a541995458c1d8.webp",
-      "https://img.cofynd.com/images/latest_images_2024/7b36ee97a0af6244ae4cd698c81987b0a9db940e.webp"
+      "/images/ahmedabad/cb8ae66c0aec46.webp",
+      "/images/ahmedabad/c46a40dd3d75a6.webp",
+      "/images/ahmedabad/154b6d660aa406.webp",
+      "/images/ahmedabad/d8e2fdd0553de3.webp"
     ],
     "address": "SG Highway, Ahmedabad",
     "landmark": null,
@@ -4059,10 +4059,10 @@ export const pageTwoFinalAhmedabadOfficeCards = [
     "priceFormatted": "₹18,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/10301f5f3a262e39aaf0e13a23ddebe23b636d40.webp",
-      "https://img.cofynd.com/images/latest_images_2024/0427f311aa8dce6bdf8734751e057c1d2bd1efcb.webp",
-      "https://img.cofynd.com/images/latest_images_2024/584e13b4b189b29823f53924781fae1da54c424a.webp",
-      "https://img.cofynd.com/images/latest_images_2024/903c4100e9837043b1a6ee506c6d6784af8c5f85.webp"
+      "/images/ahmedabad/cef782fd897fd3.webp",
+      "/images/ahmedabad/d527dd77634cb5.webp",
+      "/images/ahmedabad/0bd58f2139f921.webp",
+      "/images/ahmedabad/a961335e07c10d.webp"
     ],
     "address": "SG Highway, Ahmedabad",
     "landmark": null,
@@ -4127,18 +4127,18 @@ export const pageTwoFinalAhmedabadOfficeCards = [
     "priceFormatted": "₹8,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/362875e7a31318eb3cd06ee8b72e59da53ba1dc0.webp",
-      "https://img.cofynd.com/images/latest_images_2024/eb0eb1694a49b3bd1da3deee58f64ef4d371b4a1.webp",
-      "https://img.cofynd.com/images/latest_images_2024/366564c7c5c5d9ce1de9d3a338751cc8c25ad77d.webp",
-      "https://img.cofynd.com/images/latest_images_2024/753c46915b6f2405849af9beb72643c979481bd9.webp",
-      "https://img.cofynd.com/images/latest_images_2024/62c0d046d86e639b488a029697e0666f8cb5b336.webp",
-      "https://img.cofynd.com/images/latest_images_2024/334739e875621d6b211a33da61cb7c96f471bd82.webp",
-      "https://img.cofynd.com/images/latest_images_2024/cbbc19f37245b347a237db121b5cb552ff8f92fd.webp",
-      "https://img.cofynd.com/images/latest_images_2024/e501c0072e042d52fd9236b8efa8423ebf18190f.webp",
-      "https://img.cofynd.com/images/latest_images_2024/9ab386924735cd0d03643d25c374caf65b7a0ea7.webp",
-      "https://img.cofynd.com/images/latest_images_2024/e19bac705b47a0250b44120084a1571a58e17a9e.webp",
-      "https://img.cofynd.com/images/latest_images_2024/0a14fb793d06586085bdb063a0ffe9f6d3e5d839.webp",
-      "https://img.cofynd.com/images/latest_images_2024/ab64e794bfb9f733ec7ecb2af2b0fb9249fb6468.webp"
+      "/images/ahmedabad/6697e9bd6c1586.webp",
+      "/images/ahmedabad/99341a7db85229.webp",
+      "/images/ahmedabad/2f459d32193d67.webp",
+      "/images/ahmedabad/176975e42dc156.webp",
+      "/images/ahmedabad/a9be8abd51cb9d.webp",
+      "/images/ahmedabad/3facf50a2c7516.webp",
+      "/images/ahmedabad/00febc64f61f26.webp",
+      "/images/ahmedabad/d001366f7436a1.webp",
+      "/images/ahmedabad/a16f82b4d99c16.webp",
+      "/images/ahmedabad/aefd833f373ff6.webp",
+      "/images/ahmedabad/30f49e2fe676f7.webp",
+      "/images/ahmedabad/4157770890459e.webp"
     ],
     "address": "C.G Road Ahmedabad",
     "landmark": "Gandhigram",
@@ -4243,15 +4243,15 @@ export const pageTwoFinalAhmedabadOfficeCards = [
     "priceFormatted": "₹9,499 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/b1163bad173d50b239d097f61c2eabaf8dce5d06.webp",
-      "https://img.cofynd.com/images/latest_images_2024/79f8ca6264ef5ec0a115e6b910ee7eff236fb4d2.webp",
-      "https://img.cofynd.com/images/latest_images_2024/9989a81801efeaa7b77465d44c336be35bed278a.webp",
-      "https://img.cofynd.com/images/latest_images_2024/2a90144d71627ec632eae3e3aebdd9f469695113.webp",
-      "https://img.cofynd.com/images/latest_images_2024/5d2c7b38f3bc6a80d155de733200de4c88ff737c.webp",
-      "https://img.cofynd.com/images/latest_images_2024/5a5fde5afbd3b21fafee864e901de4beb7411def.webp",
-      "https://img.cofynd.com/images/latest_images_2024/9a7de0feb348424cf1b80bc31a8cc8bc99ba5049.webp",
-      "https://img.cofynd.com/images/latest_images_2024/874a98faf46f8c0414bc7059c2d682f0e053d8e4.webp",
-      "https://img.cofynd.com/images/latest_images_2024/3e926512d336b80bad3e97aeb928e7b5d0ebb55f.webp"
+      "/images/ahmedabad/9ceda88c9be5e0.webp",
+      "/images/ahmedabad/e2e9a8b01e6718.webp",
+      "/images/ahmedabad/aeb222cfdc4aa3.webp",
+      "/images/ahmedabad/6f9f25bd182b6e.webp",
+      "/images/ahmedabad/f29e66813fcc33.webp",
+      "/images/ahmedabad/08246b252404db.webp",
+      "/images/ahmedabad/8bc380e78e6a32.webp",
+      "/images/ahmedabad/20d65b4ed494ed.webp",
+      "/images/ahmedabad/112c7d84089012.webp"
     ],
     "address": "SG Highway, Ahmedabad",
     "landmark": "Thaltej Metro Station",
@@ -4355,15 +4355,15 @@ export const pageTwoFinalAhmedabadOfficeCards = [
     "priceFormatted": "₹7,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/619ed19ead31136d18f9dd2a83ee7ad3fbf0e428.webp",
-      "https://img.cofynd.com/images/latest_images_2024/ab0ae39d8f83efa4b6f69eb614eef2d6b6005387.webp",
-      "https://img.cofynd.com/images/latest_images_2024/4e7f63f9f2b8cf476706fa87aebb336029d2e3e3.webp",
-      "https://img.cofynd.com/images/latest_images_2024/59e94b71ee11606eecb678987b5104a8a4ed1789.webp",
-      "https://img.cofynd.com/images/latest_images_2024/df87c4f9d9fbc9ad9811189b6f643d316bdee953.webp",
-      "https://img.cofynd.com/images/latest_images_2024/3ccf5cee5aabce0991eb7c3c2d19eb9e8a373e32.webp",
-      "https://img.cofynd.com/images/latest_images_2024/3241f9f7632b26251315c987806532a0f08d7bf8.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b18fa1f74bca181be0537aa78539107388a0d41a.webp",
-      "https://img.cofynd.com/images/latest_images_2024/30052a4783a5a21e1557eff6b5a25600288856f7.webp"
+      "/images/ahmedabad/8bd9709a6d8645.webp",
+      "/images/ahmedabad/459cfbb6535838.webp",
+      "/images/ahmedabad/81a6f4d619d8a4.webp",
+      "/images/ahmedabad/7670a25344dead.webp",
+      "/images/ahmedabad/29b85d73c15f0a.webp",
+      "/images/ahmedabad/fb76f4b20fef99.webp",
+      "/images/ahmedabad/89f381479f8315.webp",
+      "/images/ahmedabad/3d587bb6eaa903.webp",
+      "/images/ahmedabad/6a1ce37fe7c805.webp"
     ],
     "address": "Navrangpura, Ahmedabad",
     "landmark": "Gandhigram",
@@ -4459,13 +4459,13 @@ export const pageTwoFinalAhmedabadOfficeCards = [
     "priceFormatted": "₹2,589 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/2ae08fbd16bd942b307e244486ba9f03a9cbe5ef.webp",
-      "https://img.cofynd.com/images/latest_images_2024/4a9e7bc9d344e7d99ac1af555d2e42b64e71e992.webp",
-      "https://img.cofynd.com/images/latest_images_2024/3dcf5f5b08f1ee1bacfee1f3589e4a1c77996110.webp",
-      "https://img.cofynd.com/images/latest_images_2024/0d7ca8f613228bd7778f882134a687e4b98e6525.webp",
-      "https://img.cofynd.com/images/latest_images_2024/3527c2dc5db5e96287a811605957b91db4d349b5.webp",
-      "https://img.cofynd.com/images/latest_images_2024/f48cdbc30a9d606ea0f679316335f278c92f1155.webp",
-      "https://img.cofynd.com/images/latest_images_2024/bedf1ce351f823eea7d4870e29ec78529e12aefa.webp"
+      "/images/ahmedabad/2280f24873b09d.webp",
+      "/images/ahmedabad/47c9afb358c88a.webp",
+      "/images/ahmedabad/0d3961a8ce690b.webp",
+      "/images/ahmedabad/1b8b7167e75fd1.webp",
+      "/images/ahmedabad/aba5e6bc62ef1f.webp",
+      "/images/ahmedabad/d56984158c93ed.webp",
+      "/images/ahmedabad/6046f2ce75cad9.webp"
     ],
     "address": "Navrangpura, Ahmedabad",
     "landmark": "Commerce Six Metro Station",
@@ -4559,13 +4559,13 @@ export const pageTwoFinalAhmedabadOfficeCards = [
     "priceFormatted": "₹9,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/a64b0077b7df578c5bc56d9cad556ce42a1d4abe.webp",
-      "https://img.cofynd.com/images/latest_images_2024/fd76d040b8179bf6c49878370631eba9252ac324.webp",
-      "https://img.cofynd.com/images/latest_images_2024/1518230bea0da653628069ec8341e70810fcdc2c.webp",
-      "https://img.cofynd.com/images/latest_images_2024/9c31cee939600e4e70c835940b2ff3abfcb7c0d6.webp",
-      "https://img.cofynd.com/images/latest_images_2024/8e4ee3983eb98b72831719da7c1e50f41fea5978.webp",
-      "https://img.cofynd.com/images/latest_images_2024/cecaf1034783a306aea846c878546479d007ae5c.webp",
-      "https://img.cofynd.com/images/latest_images_2024/6922ffede02863e3a1020657b9749dca3129f025.webp"
+      "/images/ahmedabad/a55de1dcbf73dc.webp",
+      "/images/ahmedabad/b73ab853f8c26e.webp",
+      "/images/ahmedabad/e96439df01cdeb.webp",
+      "/images/ahmedabad/b5234f5f5d32d6.webp",
+      "/images/ahmedabad/20459651c11c84.webp",
+      "/images/ahmedabad/5aab0b4d91c216.webp",
+      "/images/ahmedabad/e617b8de388d64.webp"
     ],
     "address": "Sindhu Bhavan Road, Ahmedabad",
     "landmark": null,
@@ -4650,15 +4650,15 @@ export const pageTwoFinalAhmedabadOfficeCards = [
     "priceFormatted": "₹6,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/6e96b0e013bbc83a5e484682b7d1f09b0a6c4603.webp",
-      "https://img.cofynd.com/images/latest_images_2024/7e8598725fdd955a2394372b35280f51de854456.webp",
-      "https://img.cofynd.com/images/latest_images_2024/ff86ad2ab285014e8fccb684d4c90bc29cd2c2a3.webp",
-      "https://img.cofynd.com/images/latest_images_2024/3a3ed720104e28a3639b3e66fe6179c31ec355f5.webp",
-      "https://img.cofynd.com/images/latest_images_2024/2a2a1760f73e0c93ea7560fd68f2aba43ecbb61d.webp",
-      "https://img.cofynd.com/images/latest_images_2024/6910801b12fa8cf38a5d4c0b1fc780853e0e0aca.webp",
-      "https://img.cofynd.com/images/latest_images_2024/c4b11d02e5c8d6b5ee21792cac8e9df5ede3fe31.webp",
-      "https://img.cofynd.com/images/latest_images_2024/82943f9bab94393b1042f62dfa21151d26b632ab.webp",
-      "https://img.cofynd.com/images/latest_images_2024/37667da750b56bb7c12ec6c564280050fecc5021.webp"
+      "/images/ahmedabad/66dd1c366d3700.webp",
+      "/images/ahmedabad/122e196e5ac2e9.webp",
+      "/images/ahmedabad/e9256080211e4f.webp",
+      "/images/ahmedabad/819f9f914e28d9.webp",
+      "/images/ahmedabad/c83432e5b1f046.webp",
+      "/images/ahmedabad/def035dcc62c65.webp",
+      "/images/ahmedabad/800a1ec9507260.webp",
+      "/images/ahmedabad/15ecbe31b3b33d.webp",
+      "/images/ahmedabad/a32fae9e1d5e0b.webp"
     ],
     "address": "Jagatpur Road, Ahmedabad",
     "landmark": "S G highway",
@@ -4738,11 +4738,11 @@ export const pageTwoFeaturedAhmedabadOfficeCards = [
     "priceFormatted": "₹2,999 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/8bfb871a66e119faf07acfd4f174d6c9f594e8b6.webp",
-      "https://img.cofynd.com/images/latest_images_2024/9ba813260e848f18664685fa7603cde11f6bafbc.webp",
-      "https://img.cofynd.com/images/latest_images_2024/7c528bed85710d4be127eb159279c02c25c5518d.webp",
-      "https://img.cofynd.com/images/latest_images_2024/a7c81fc7db0e1cba8301e8d2c42554ccd0d123f7.webp",
-      "https://img.cofynd.com/images/latest_images_2024/bad1943a0ad81dd0a46d6f9ddf6b59f9542a37b7.webp"
+      "/images/ahmedabad/012250121ec283.webp",
+      "/images/ahmedabad/c62063a6bcba14.webp",
+      "/images/ahmedabad/a86c0ef56fb625.webp",
+      "/images/ahmedabad/5e71c9fb8f4dc4.webp",
+      "/images/ahmedabad/5288b4b87506ad.webp"
     ],
     "address": "Nikol, Ahmedabad",
     "landmark": "Vastral",
@@ -4804,11 +4804,11 @@ export const pageTwoFeaturedAhmedabadOfficeCards = [
     "priceFormatted": "₹5,999 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/a16eb6175645d469a7a82afa9287f2b68287f9ab.webp",
-      "https://img.cofynd.com/images/latest_images_2024/a0cdbbbe0bd8dcfcf756b3bc4f49482db4da39ce.webp",
-      "https://img.cofynd.com/images/latest_images_2024/021d102230a2e03b12d8b6c45a697fe5aeb5fce9.webp",
-      "https://img.cofynd.com/images/latest_images_2024/8bdd40156501ce0335ed565a0987ef9d13b82268.webp",
-      "https://img.cofynd.com/images/latest_images_2024/fdf451977465e1d809b8e5729446574efa902d7c.webp"
+      "/images/ahmedabad/3dcd364142ff72.webp",
+      "/images/ahmedabad/c97f99ca8c280a.webp",
+      "/images/ahmedabad/6e6c032d412c52.webp",
+      "/images/ahmedabad/60e84593c0100a.webp",
+      "/images/ahmedabad/af588c2b929754.webp"
     ],
     "address": "SG Highway, Ahmedabad",
     "landmark": null,
@@ -4869,17 +4869,17 @@ export const pageTwoFeaturedAhmedabadOfficeCards = [
     "priceFormatted": "₹6,499 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/b02b2650320ed883e04aed9e551f79cd06b43f0a.webp",
-      "https://img.cofynd.com/images/latest_images_2024/4454a4a1f36c927688518a5d17326d4f893a7992.webp",
-      "https://img.cofynd.com/images/latest_images_2024/4367cf3ed992515cb3662e506b63e622a6e97aa7.webp",
-      "https://img.cofynd.com/images/latest_images_2024/e2e63d14ef51a04531d114023d6f717d0433b5c3.webp",
-      "https://img.cofynd.com/images/latest_images_2024/12a8490fcb353ed0aa388afc3085ddd651f6c22e.webp",
-      "https://img.cofynd.com/images/latest_images_2024/4dbd50b1b5eb3431e18fa5eae82bd5f6fbc1a98d.webp",
-      "https://img.cofynd.com/images/latest_images_2024/0161e59093e9e3818a64f611d5e9e41896debfb4.webp",
-      "https://img.cofynd.com/images/latest_images_2024/94e18f635167a3f163ca9179406656851214af48.webp",
-      "https://img.cofynd.com/images/latest_images_2024/bb645e9196c551380af15ea540000cc84babe0db.webp",
-      "https://img.cofynd.com/images/latest_images_2024/604f646e37168e100f43c881ff65e17af5805d33.webp",
-      "https://img.cofynd.com/images/latest_images_2024/712bdd38a2dce6e8398034f3a511e0b5fdd7cb01.webp"
+      "/images/ahmedabad/4d12025d831552.webp",
+      "/images/ahmedabad/74ef796e1a772e.webp",
+      "/images/ahmedabad/206246adac7869.webp",
+      "/images/ahmedabad/960871b2f5dbcf.webp",
+      "/images/ahmedabad/86f6069cf9f01d.webp",
+      "/images/ahmedabad/fe5d7c4ef8336d.webp",
+      "/images/ahmedabad/7a0e7331c8e781.webp",
+      "/images/ahmedabad/ed381f69614938.webp",
+      "/images/ahmedabad/73c240c0178966.webp",
+      "/images/ahmedabad/d454541fbdf860.webp",
+      "/images/ahmedabad/df5d336d276ba6.webp"
     ],
     "address": "Navrangpura, Ahmedabad",
     "landmark": null,
@@ -4972,15 +4972,15 @@ export const pageTwoFeaturedAhmedabadOfficeCards = [
     "priceFormatted": "₹8,999 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/d1dfffed71c656fe927e63a80b37e04821937f73.webp",
-      "https://img.cofynd.com/images/latest_images_2024/8838db087f7246281a4e9d31cdcc17134b66609f.webp",
-      "https://img.cofynd.com/images/latest_images_2024/720c10f0aeb6e25d24c76a754c48cb92d0f89f5c.webp",
-      "https://img.cofynd.com/images/latest_images_2024/043ba9b3753be2f64622c1467197ed8b3df27c8a.webp",
-      "https://img.cofynd.com/images/latest_images_2024/fcda7237659fe396707e5c72e63132371f07760c.webp",
-      "https://img.cofynd.com/images/latest_images_2024/48bcbc552b4ae8ebeda2d64ca1c3f9d37f92183f.webp",
-      "https://img.cofynd.com/images/latest_images_2024/22b150575233acccbd151229428e3decfbb81319.webp",
-      "https://img.cofynd.com/images/latest_images_2024/aa22481a09fe3b9a9ff62d69b85ccd45bec6c2fc.webp",
-      "https://img.cofynd.com/images/latest_images_2024/194fa07b9aab1ade7de2a6bc29b08a162227212c.webp"
+      "/images/ahmedabad/8e2bc44c327952.webp",
+      "/images/ahmedabad/92775a147b5f9f.webp",
+      "/images/ahmedabad/a27aad974da626.webp",
+      "/images/ahmedabad/aac388ae8a6714.webp",
+      "/images/ahmedabad/1ff2bb0910f106.webp",
+      "/images/ahmedabad/f2b9e78c7aa0df.webp",
+      "/images/ahmedabad/3834b38044e86b.webp",
+      "/images/ahmedabad/910841bc35eb77.webp",
+      "/images/ahmedabad/0ad36e81aa4717.webp"
     ],
     "address": "Ambli, Ahmedabad",
     "landmark": "Bopal Approach BRTS",
@@ -5066,17 +5066,17 @@ export const pageTwoFeaturedAhmedabadOfficeCards = [
     "priceFormatted": "₹10,000 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/3f205c885fe827436915792c339e71bece2bf34d.webp",
-      "https://img.cofynd.com/images/latest_images_2024/bc67998d8dc2b9339b16f3676f2504b84a808ff2.webp",
-      "https://img.cofynd.com/images/latest_images_2024/0e6c5389d0a5b4f78893581552988975b8830b6d.webp",
-      "https://img.cofynd.com/images/latest_images_2024/aa0323614c9de225b49505111012de4b675de5ec.webp",
-      "https://img.cofynd.com/images/latest_images_2024/3cdbf9e160ad68eba11e7c0b83180e418c96d66f.webp",
-      "https://img.cofynd.com/images/latest_images_2024/8eac0947e85c557b285d1e463092080ef86b36d4.webp",
-      "https://img.cofynd.com/images/latest_images_2024/93548892bce8ac7e27055f63b633da265509245f.webp",
-      "https://img.cofynd.com/images/latest_images_2024/e07bd0db440d4c6e8125bed8500348f31c6099be.webp",
-      "https://img.cofynd.com/images/latest_images_2024/beef903526bd9027fd2bb0e2f6148a5e6cea9418.webp",
-      "https://img.cofynd.com/images/latest_images_2024/eecf253ef29ea0f92ffb79c5fbe9b8d0909ea7b3.webp",
-      "https://img.cofynd.com/images/latest_images_2024/cb30eacfb2bd95fd5c41e0db0c24ed71e688ded7.webp"
+      "/images/ahmedabad/1641c161591f65.webp",
+      "/images/ahmedabad/4980490422e0df.webp",
+      "/images/ahmedabad/c4b5453f49a68a.webp",
+      "/images/ahmedabad/f6718f94b00543.webp",
+      "/images/ahmedabad/d2fa5bc95f9b1a.webp",
+      "/images/ahmedabad/4b512456e6ff53.webp",
+      "/images/ahmedabad/465480e2b09d53.webp",
+      "/images/ahmedabad/53b9075301bf86.webp",
+      "/images/ahmedabad/deb7bf27216ba9.webp",
+      "/images/ahmedabad/b5e7d548013d0b.webp",
+      "/images/ahmedabad/4249ef4f0cbc4a.webp"
     ],
     "address": "Navrangpura, Ahmedabad",
     "landmark": "Navrangpura",
@@ -5166,12 +5166,12 @@ export const pageTwoFeaturedAhmedabadOfficeCards = [
     "priceFormatted": "₹2,589 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/9c488d6ad00393ad7e3f4aa6ad7424263adc8d9e.webp",
-      "https://img.cofynd.com/images/latest_images_2024/a64f9eef8d0f172432aae451deeebe96e6540a3f.webp",
-      "https://img.cofynd.com/images/latest_images_2024/9b13782fddfc8e8083723514ad6dd629063e9b5a.webp",
-      "https://img.cofynd.com/images/latest_images_2024/ba0ae93a45b4d6b7a215b2acb56563967cf8d272.webp",
-      "https://img.cofynd.com/images/latest_images_2024/1986272b0878e7b04b069d35e0f097bcb9cd4813.webp",
-      "https://img.cofynd.com/images/latest_images_2024/00dd2b2b8372d55bee4841608fc605529165d6ae.webp"
+      "/images/ahmedabad/00cba17ff5e2a8.webp",
+      "/images/ahmedabad/d9842a522b7759.webp",
+      "/images/ahmedabad/a0c81fc0e69208.webp",
+      "/images/ahmedabad/f5aefeaf1edbc1.webp",
+      "/images/ahmedabad/6ffd493993631d.webp",
+      "/images/ahmedabad/e4dd25cdea1605.webp"
     ],
     "address": "SG Highway, Ahmedabad",
     "landmark": null,
@@ -5249,12 +5249,12 @@ export const pageTwoFeaturedAhmedabadOfficeCards = [
     "priceFormatted": "₹5,999 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/54ba57c5dff2c5918369e5c4aa95448cc2157967.webp",
-      "https://img.cofynd.com/images/latest_images_2024/baca89cf91dccb1571e4c3c6d4c3bb14450be938.webp",
-      "https://img.cofynd.com/images/latest_images_2024/ace933f8d90ee0f0371d8248f34522feac957633.webp",
-      "https://img.cofynd.com/images/latest_images_2024/9be27fef27644cafedca6c8ae67e8ae158686c16.webp",
-      "https://img.cofynd.com/images/latest_images_2024/13c5235c8007f4e8bd2018a79fc40876b84827e6.webp",
-      "https://img.cofynd.com/images/latest_images_2024/149a1a0c79e7eadd573d266cae20254dbddbc0ff.webp"
+      "/images/ahmedabad/9b8efc7da34151.webp",
+      "/images/ahmedabad/0cb257deb6af2e.webp",
+      "/images/ahmedabad/384f1d332b8b64.webp",
+      "/images/ahmedabad/0ae785f8ebe1f5.webp",
+      "/images/ahmedabad/d973fd3f12c77f.webp",
+      "/images/ahmedabad/71946848844866.webp"
     ],
     "address": "Memnagar, Ahmedabad",
     "landmark": null,
@@ -5312,15 +5312,15 @@ export const pageTwoFeaturedAhmedabadOfficeCards = [
     "priceFormatted": "₹8,999 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/2db919895ca720e30baabb9f92ef914c0840bf57.webp",
-      "https://img.cofynd.com/images/latest_images_2024/45f7231a38d67f11f781af2602771edf2ba6c985.webp",
-      "https://img.cofynd.com/images/latest_images_2024/419aa84310e4b7778c7ba5a6e020cadbdd0371fa.webp",
-      "https://img.cofynd.com/images/latest_images_2024/b7f41f1def2cc25681e3e018dd128e690aaeb6a1.webp",
-      "https://img.cofynd.com/images/latest_images_2024/bb228a1d3f3430746dfe375e4c8afd56762bbb6e.webp",
-      "https://img.cofynd.com/images/latest_images_2024/bc033399fd4cc26f8f287fdf39d86a6d2c760226.webp",
-      "https://img.cofynd.com/images/latest_images_2024/1f8d1ece4437df5e9f48563f314516bcf96a75c7.webp",
-      "https://img.cofynd.com/images/latest_images_2024/91919c760bc11defd8436430a9dfa9234905c060.webp",
-      "https://img.cofynd.com/images/latest_images_2024/3fa403b1d726618bdc45c5732a07f528df4a9bad.webp"
+      "/images/ahmedabad/9fb1486d93bb95.webp",
+      "/images/ahmedabad/7ffdb507f64e06.webp",
+      "/images/ahmedabad/f427f72bd6036b.webp",
+      "/images/ahmedabad/5806983a33f90b.webp",
+      "/images/ahmedabad/2374e262811a73.webp",
+      "/images/ahmedabad/65cc3dadbb3172.webp",
+      "/images/ahmedabad/4277abf9dc46bd.webp",
+      "/images/ahmedabad/41027bbd88779a.webp",
+      "/images/ahmedabad/f49667b697ab68.webp"
     ],
     "address": "Navrangpura, Ahmedabad",
     "landmark": null,
@@ -5399,11 +5399,11 @@ export const pageThreeAhmedabadOfficeCards = [
     "priceFormatted": "₹7,999 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/78db1ed6bc21e53e9a812dd64036d63384dfb74d.webp",
-      "https://img.cofynd.com/images/latest_images_2024/a9323a71bee79a9f07b30045fb2c14e1a32650c8.webp",
-      "https://img.cofynd.com/images/latest_images_2024/e6054c142760da43f4c1fba89f74e34106c305a6.webp",
-      "https://img.cofynd.com/images/latest_images_2024/79758cf80f521dea1556e067090368a9768d937e.webp",
-      "https://img.cofynd.com/images/latest_images_2024/c36dd4a46b5d1a9c6231469795d81e98045fb5c2.webp"
+      "/images/ahmedabad/7c7c97290c51a8.webp",
+      "/images/ahmedabad/907ffbf2d89b72.webp",
+      "/images/ahmedabad/474db2b0f4acbb.webp",
+      "/images/ahmedabad/6b348769b29512.webp",
+      "/images/ahmedabad/66f571c17b914a.webp"
     ],
     "address": "Ashok Vatika, Ahmedabad",
     "landmark": null,
@@ -5476,11 +5476,11 @@ export const pageThreeAhmedabadOfficeCards = [
     "priceFormatted": "₹9,999 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/484f24d1baa27daa1c456a1ed26291a333abbbe2.webp",
-      "https://img.cofynd.com/images/latest_images_2024/4e071aea1d33de57982643cc545380765433acdf.webp",
-      "https://img.cofynd.com/images/latest_images_2024/c7ee91d00c84e5fbf7a99f066bc6854fc5756be2.webp",
-      "https://img.cofynd.com/images/latest_images_2024/46d60fb1ff560989dc59b99ebc89371d3b6e1a52.webp",
-      "https://img.cofynd.com/images/latest_images_2024/36f764976178c098d760bc07ebb1e1737c6e91e7.webp"
+      "/images/ahmedabad/d63d0e0a50f46b.webp",
+      "/images/ahmedabad/41a4a0bc034ca7.webp",
+      "/images/ahmedabad/5c192ca1bf2360.webp",
+      "/images/ahmedabad/33aab0a097a8f1.webp",
+      "/images/ahmedabad/639e5af8dbb313.webp"
     ],
     "address": "Vastrapur, Ahmedabad",
     "landmark": null,
@@ -5538,11 +5538,11 @@ export const pageThreeAhmedabadOfficeCards = [
     "priceFormatted": "₹1,999 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/d44c2f75f580d4c6a85b5765f1d2c3254ac1ff63.webp",
-      "https://img.cofynd.com/images/latest_images_2024/48331906d7a61c3d94ef861a11923ee0d01ae3ea.webp",
-      "https://img.cofynd.com/images/latest_images_2024/f76ba6114db10e451885f8c4ff396b24de32a3ed.webp",
-      "https://img.cofynd.com/images/latest_images_2024/563671ad3aacc8a14ae538833caf161e7004dfdb.webp",
-      "https://img.cofynd.com/images/latest_images_2024/7e409b1564fe4fc83d8d6c7e5052f8c99e0faa99.webp"
+      "/images/ahmedabad/da39e168312cb0.webp",
+      "/images/ahmedabad/5f094d736d3f3f.webp",
+      "/images/ahmedabad/e1f23125d76160.webp",
+      "/images/ahmedabad/564c662ff71d90.webp",
+      "/images/ahmedabad/43673d3119bb3c.webp"
     ],
     "address": "SG Highway Ahmedabad",
     "landmark": null,
@@ -5623,10 +5623,10 @@ export const pageThreeAhmedabadOfficeCards = [
     "priceFormatted": "₹7,699 / month",
     "ctaText": "Get Quote",
     "images": [
-      "https://img.cofynd.com/images/latest_images_2024/fd9a38277636834871fc93f9e1644d1753db5e78.webp",
-      "https://img.cofynd.com/images/latest_images_2024/f1c25aaf752344cafc8f14bd1c490a2c68039583.webp",
-      "https://img.cofynd.com/images/latest_images_2024/0d3bcf2b1a4f73409326e9d5b02b6414a3cb8215.webp",
-      "https://img.cofynd.com/images/latest_images_2024/f88a9feeb7573ae0c27cd642459af7e0a76fd46f.webp"
+      "/images/ahmedabad/30c6082d8bccb2.webp",
+      "/images/ahmedabad/a71a8337a6f9a9.webp",
+      "/images/ahmedabad/684c3d4462521f.webp",
+      "/images/ahmedabad/8d9a7d8ea9beae.webp"
     ],
     "address": "Chandkheda Ahmedabad",
     "landmark": null,
@@ -5780,7 +5780,7 @@ export const topAhmedabadCoworkingLocations = [
     "id": "loc-sg-highway",
     "name": "SG Highway",
     "title": "Coworking Space in SG Highway",
-    "image": "https://img.cofynd.com/images/latest_images_2024/2545b33892d39ee81aeb1e2020327bbe684c633b.webp",
+    "image": "/images/ahmedabad/7e77f3cd227ee0.webp",
     "ctaText": "Explore Spaces"
   },
   // 2. Navrangpura
@@ -5788,7 +5788,7 @@ export const topAhmedabadCoworkingLocations = [
     "id": "loc-navrangpura",
     "name": "Navrangpura",
     "title": "Coworking Space in Navrangpura",
-    "image": "https://img.cofynd.com/images/latest_images_2024/72942c4ab8aa9fd5ef8eee6e89d53cfdbb4a3e8d.webp",
+    "image": "/images/ahmedabad/fa3a8ebdcc2153.webp",
     "ctaText": "Explore Spaces"
   },
   // 3. Vastrapur
@@ -5796,7 +5796,7 @@ export const topAhmedabadCoworkingLocations = [
     "id": "loc-vastrapur",
     "name": "Vastrapur",
     "title": "Coworking Space in Vastrapur",
-    "image": "https://img.cofynd.com/images/latest_images_2024/57afd5ff2dc482161ab02de4e2e5a98fb60db58a.webp",
+    "image": "/images/ahmedabad/4c0f9d9b152e62.webp",
     "ctaText": "Explore Spaces"
   },
   // 4. Prahlad Nagar
@@ -5804,7 +5804,7 @@ export const topAhmedabadCoworkingLocations = [
     "id": "loc-prahlad-nagar",
     "name": "Prahlad Nagar",
     "title": "Coworking Space in Prahlad Nagar",
-    "image": "https://img.cofynd.com/images/latest_images_2024/25d732f6569b236e5241a1145bd2d75fa592a230.webp",
+    "image": "/images/ahmedabad/43484fe5cef36f.webp",
     "ctaText": "Explore Spaces"
   },
   // 5. Satellite
@@ -5812,7 +5812,7 @@ export const topAhmedabadCoworkingLocations = [
     "id": "loc-satellite",
     "name": "Satellite",
     "title": "Coworking Space in Satellite",
-    "image": "https://img.cofynd.com/images/latest_images_2024/855f20f2aec864a4d1b672a0c5cc9ab3b0342bd1.webp",
+    "image": "/images/ahmedabad/252dc04e57cbe4.webp",
     "ctaText": "Explore Spaces"
   },
   // 6. Ellisbridge
@@ -5820,7 +5820,7 @@ export const topAhmedabadCoworkingLocations = [
     "id": "loc-ellisbridge",
     "name": "Ellisbridge",
     "title": "Coworking Space in Ellisbridge",
-    "image": "https://img.cofynd.com/images/latest_images_2024/fe558cf587c397356f68a0da02a6e6dcdc85ea01.webp",
+    "image": "/images/ahmedabad/da41afc7e47efd.webp",
     "ctaText": "Explore Spaces"
   },
   // 7. Makarba
@@ -5828,7 +5828,7 @@ export const topAhmedabadCoworkingLocations = [
     "id": "loc-makarba",
     "name": "Makarba",
     "title": "Coworking Space in Makarba",
-    "image": "https://img.cofynd.com/images/original/d088ccbd560018ab4c9c0448aa4eedb67b52a92e.jpg",
+    "image": "/images/ahmedabad/8f5ca6b0e591b0.webp",
     "ctaText": "Explore Spaces"
   },
   // 8. Bopal
@@ -5836,7 +5836,7 @@ export const topAhmedabadCoworkingLocations = [
     "id": "loc-bopal",
     "name": "Bopal",
     "title": "Coworking Space in Bopal",
-    "image": "https://img.cofynd.com/images/latest_images_2024/a0e8549479beccb787fd36cdc04d544ddf267860.webp",
+    "image": "/images/ahmedabad/c14e8aad34d0df.webp",
     "ctaText": "Explore Spaces"
   }
 ];

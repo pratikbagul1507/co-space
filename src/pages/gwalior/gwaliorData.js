@@ -27,10 +27,10 @@ export const gwaliorSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/fcc0aa46e374887b789a70f9d996313c_pvqbR2Sn1l.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/ac6242ae1995a64841e0648428b696ac_C_GSKJg5fw.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/a11c08d5870ca505d1e5689184255109_XbJBW1HSJt.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/1b09e2a7c835af31d5f83f8dfd2024c5_WYONQeBKwu.jpeg'
+      '/images/gwalior/e2a137ef6b4297.webp',
+      '/images/gwalior/c89ee8eaba1ed5.webp',
+      '/images/gwalior/d5d300fd147dcb.webp',
+      '/images/gwalior/1c77ba3b3cdf85.webp'
     ]
   },
   {
@@ -52,9 +52,9 @@ export const gwaliorSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1655716927/cx06c7yonhqfbsssiyp0.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1655716900/jinwuxbvlbcpspyjawir.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1655716900/xqg1z3wop2vxqnb2igtr.webp'
+      '/images/gwalior/2b5f650f76c535.webp',
+      '/images/gwalior/416eb4603d942f.webp',
+      '/images/gwalior/81ef3868e60274.webp'
     ]
   },
   {
@@ -76,10 +76,10 @@ export const gwaliorSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/85de9e095cacfa096f1749c0de8c8e95_CTXXuMrjw.png',
-      'https://ik.imagekit.io/qdesq/qdesq/077c4e6f6cd1f24d208fdc33b00aa2d1_1FkHwSpUD.png',
-      'https://ik.imagekit.io/qdesq/qdesq/69a53fccf5b4e1c1d2c92810fa356a9f_Xv1rOfiDWB.png',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1705563995/owkkteh1nsnmumgxbbzb.png'
+      '/images/gwalior/d53da473fe0bf5.webp',
+      '/images/gwalior/56bb4b80dc37da.webp',
+      '/images/gwalior/e1bd792ee91a56.webp',
+      '/images/gwalior/a7458ec422ebc9.webp'
     ]
   },
   {
@@ -101,10 +101,10 @@ export const gwaliorSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1688120028/pxjwe5quambndtauujx1.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1688119965/qqnntlnsujc7mppt89wi.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1688119965/kep7mpank1xntuoeti7r.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1688119965/hvdqisos08t34frxhzs4.webp'
+      '/images/gwalior/7198c3c72ab5b6.webp',
+      '/images/gwalior/2473d9274b5fac.webp',
+      '/images/gwalior/9520f9ee9326ea.webp',
+      '/images/gwalior/9c3c7d8e5c41ea.webp'
     ]
   }
 ];
@@ -130,7 +130,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -142,14 +142,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

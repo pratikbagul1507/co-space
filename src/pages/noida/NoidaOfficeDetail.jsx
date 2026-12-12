@@ -913,7 +913,7 @@ const OfficeDetail = () => {
                   {/* Card Image */}
                   <div className="w-full aspect-[16/10] rounded-2xl overflow-hidden bg-slate-100 shadow-2xs group-hover:shadow-md transition-shadow">
                     <img referrerPolicy="no-referrer"
-                      src={resizeNoidaImage((Array.isArray(item.images) && item.images[0]) || item.image, 600, 400) || 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80'}
+                      src={resizeNoidaImage((Array.isArray(item.images) && item.images[0]) || item.image, 600, 400) || '/images/components/99a9b342837750.webp'}
                       alt={`${item.name} - ${item.location || item.area || 'coworking space'}`}
                       loading="lazy"
                       className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"

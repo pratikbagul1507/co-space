@@ -27,10 +27,10 @@ export const guwahatiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/8bd406ac0bd77f35b04de244de226966_MdaFX2gou.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/45ac3329cd447fe08f427197bafdb8d7_e4kdADeSA.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/558a681ed45018e69518b791b9b15531_8x6xebUns.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/ebab42702dc4288e4fa4ef8afd4f87be_7lrGAZNOX.JPG'
+      '/images/guwahati/91e235b8cf6a53.webp',
+      '/images/guwahati/c3d66362a3eb33.webp',
+      '/images/guwahati/af72efab3a87fd.webp',
+      '/images/guwahati/016c9cb9d4dd37.webp'
     ]
   },
   {
@@ -52,10 +52,10 @@ export const guwahatiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1668676661/udbrrr49jsveh56httfz.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1668676592/xsv6e5vtxkkbbb0cxax5.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1668676567/mih64v1s6ob7clbwy2fx.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1668676571/wivpw6uguvk8bt3rfopa.webp'
+      '/images/guwahati/d838086be5c657.webp',
+      '/images/guwahati/6afc433e8590aa.webp',
+      '/images/guwahati/42a911f4e93aad.webp',
+      '/images/guwahati/3c3b53a1ae7111.webp'
     ]
   },
   {
@@ -77,10 +77,10 @@ export const guwahatiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1676362939/irj8ktp8ymhuw4nicjun.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1676362923/lbwps5wgha5sqibbig2v.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1676362923/ovy7b8qiegn3iawul0wc.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1676363103/i32onpcyyj4ry83wfzbw.webp'
+      '/images/guwahati/beabd6cbb4215a.webp',
+      '/images/guwahati/91268817ab8650.webp',
+      '/images/guwahati/13d9ea802c989c.webp',
+      '/images/guwahati/84cf54fbfad42a.webp'
     ]
   },
   {
@@ -102,10 +102,10 @@ export const guwahatiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/a4f2d3f2c778f2da284ddcad77fd159e_sPm-YkxkS.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/4cd4ebcd6dfe16b7d18dbdb6a64a011b_io8jqxgIV.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/26828498b29a9995c42aa91b17f1fd41_IyHvN43n5.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/8c5201c4e9f78fd32aaaffb4a06abbac_pxU-R7hv6.jpg'
+      '/images/guwahati/5c6928f148b6ca.webp',
+      '/images/guwahati/e3217017857cf4.webp',
+      '/images/guwahati/e22e9a3c55b26e.webp',
+      '/images/guwahati/f801eb135b11b0.webp'
     ]
   },
   {
@@ -127,10 +127,10 @@ export const guwahatiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/c51a4a6c29eb6314f7990e514feaba6c_fdzEWyOhj.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/a745e30d646d91f464a0a629466a49c5_mfx7ANQRG.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/901760337792ec7098756749815563fb_QdnwdUBCE.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/2884aad11064c2ce5a03e26d67b3a467_aLxn24xLpL.JPG'
+      '/images/guwahati/22e2776334fe15.webp',
+      '/images/guwahati/c87f23e841a4f1.webp',
+      '/images/guwahati/06b350317dabd7.webp',
+      '/images/guwahati/c103649b31b4b4.webp'
     ]
   },
   {
@@ -152,9 +152,9 @@ export const guwahatiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1567411760/bh1lzb2xlgocewrnapfi.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1567411789/kffolipn12lh9bpihfgu.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1567411790/f6fd1saakfi60p23bu1g.webp'
+      '/images/guwahati/802c5ef8b31633.webp',
+      '/images/guwahati/647c3cae03be71.webp',
+      '/images/guwahati/f69274cb0f5c65.webp'
     ]
   },
   {
@@ -175,10 +175,10 @@ export const guwahatiSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1670584238/wi2glnaea4cloj2vww4o.webp',
-      'https://ik.imagekit.io/qdesq/qdesq/fd7bb944502084a89d08917a68063192_SkdyUFUMO.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/0ff02edcea993b4ba4c15c2cb72a80de_0TdtfqJkr.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/01ddc090af02806e49a7e263fbc1f7f9_qiWWs_JZz.JPG'
+      '/images/guwahati/397e458ee61b41.webp',
+      '/images/guwahati/8146e05e3663a1.webp',
+      '/images/guwahati/d893e65033c25b.webp',
+      '/images/guwahati/b8ed3eb7dc14ba.webp'
     ]
   },
   {
@@ -199,10 +199,10 @@ export const guwahatiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_2-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG_9604-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/img-24-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/img-27-min.jpg'
+      '/images/guwahati/39b5259cadb457.webp',
+      '/images/guwahati/c088094b12cf78.webp',
+      '/images/guwahati/0887874b5baa20.webp',
+      '/images/guwahati/368a1c89b8953a.webp'
     ]
   },
   {
@@ -223,7 +223,7 @@ export const guwahatiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/WhatsApp-Image-2021-02-21-at-6.13.09-PM-min.jpeg'
+      '/images/guwahati/a9872a5698fb18.webp'
     ]
   },
   {
@@ -244,10 +244,10 @@ export const guwahatiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/1-min-1.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2-min-4.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/3-min-4.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/4-min-2.jpeg'
+      '/images/guwahati/8d37a235440d0a.webp',
+      '/images/guwahati/0ff8ca680ae609.webp',
+      '/images/guwahati/7b0cf1ececb345.webp',
+      '/images/guwahati/30f5ea0676161e.webp'
     ]
   },
   {
@@ -267,10 +267,10 @@ export const guwahatiSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-04-21-1-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-04-21-2-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-04-21-3-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-04-21-min.jpg'
+      '/images/guwahati/555c0628199ea5.webp',
+      '/images/guwahati/2e308589da18dd.webp',
+      '/images/guwahati/c1cb224f102343.webp',
+      '/images/guwahati/192c690dee762e.webp'
     ]
   },
   {
@@ -291,9 +291,9 @@ export const guwahatiSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG-20220705-WA0007-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG-20220705-WA0009-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/IMG-20220705-WA0010-min.jpg'
+      '/images/guwahati/eb45a0ba0fa9b7.webp',
+      '/images/guwahati/bcee0a57f08d9e.webp',
+      '/images/guwahati/c96708e74dd43c.webp'
     ]
   },
   {
@@ -314,10 +314,10 @@ export const guwahatiSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desk_1697026293345%3Falt%3Dmedia%26token%3D9d5d673c-d2d0-4945-8063-bef1487dee9e.webp?alt=media&token=bac0b0ab-c3a8-4eec-b235-5871ae17ec32',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desk_1697026299911%3Falt%3Dmedia%26token%3D0610df93-8cf4-461f-a2ef-030099ceda50.webp?alt=media&token=d7b93c79-fa05-412b-8e78-b0079b5a91b8',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desk_1697026314933%3Falt%3Dmedia%26token%3De81a6971-84b6-466b-a924-e0b33d7f4697.webp?alt=media&token=862e3440-c400-4fea-bdc5-439bbf386201',
-      'https://coworkingers.com/wp-content/uploads/2023/08/20210709230845_IMG_0600-min.jpg'
+      '/images/guwahati/14735070d44c7a.webp',
+      '/images/guwahati/bb7d9e3df5b512.webp',
+      '/images/guwahati/cafae6d0d8a8a6.webp',
+      '/images/guwahati/47b99bb53f6415.webp'
     ]
   },
   {
@@ -338,9 +338,9 @@ export const guwahatiSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desk_1697027186545%3Falt%3Dmedia%26token%3D50f76a54-5bfa-492a-92d4-ead922cb962e.webp?alt=media&token=47cac1f3-0719-4714-be51-ae6cb88165dc',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desk_1697027202717%3Falt%3Dmedia%26token%3Da9d5f35b-6d8f-409f-aeb4-0735a232ba01.webp?alt=media&token=3e29dcb0-1426-41eb-8ae0-dfc5d27bba04',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desk_1697027212901%3Falt%3Dmedia%26token%3D000240e7-be83-4edc-9047-614f3f60fd26.webp?alt=media&token=f4405289-fada-4253-8994-e9f97f6cc00c'
+      '/images/guwahati/dab350a9179bef.webp',
+      '/images/guwahati/ee51aac4ba3bc4.webp',
+      '/images/guwahati/ec5a46bf947af4.webp'
     ]
   }
 ];
@@ -366,7 +366,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -378,14 +378,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

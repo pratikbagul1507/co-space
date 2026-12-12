@@ -24,10 +24,10 @@ export const bhopalSpaces = [
     ctaText: 'Get Quote',
     website: 'https://www.mybranch.co.in/coworking-space-in-bhopal-mp-nagar',
     images: [
-      'https://www.mybranch.co.in/office/office_images/bhopal_cw.webp',
-      'https://www.mybranch.co.in/office/office_images/bhopal_mr.webp',
-      'https://www.mybranch.co.in/office/office_images/bhopal_caf.webp',
-      'https://www.mybranch.co.in/office/office_images/bhopal_recp.webp'
+      '/images/bhopal/af3f1cf41ca6e2.webp',
+      '/images/bhopal/287b978f29ce8e.webp',
+      '/images/bhopal/e0b6540b9b12c9.webp',
+      '/images/bhopal/aa06277b8efb27.webp'
     ]
   },
   {
@@ -49,10 +49,10 @@ export const bhopalSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/90fc3c315c46d15d88eccc62356ba8d9_-EtjTqk3l.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/e59efb743c7a126c152f2bfbaf5dd318_EilK-fU_k.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/433c725e2949378b1055516353d74506_ngtCyKZZu.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/b14e4b494c312363a6c93c25f29f1ff6_7lUdODGdQ.jpg'
+      '/images/bhopal/7da7182ced5860.webp',
+      '/images/bhopal/80cba63feab293.webp',
+      '/images/bhopal/a0228ec8ff8277.webp',
+      '/images/bhopal/1f747dfba89e63.webp'
     ]
   },
   {
@@ -73,9 +73,9 @@ export const bhopalSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/032dff97381dbd66b3fbb2f0cb882255_XP0G4FQBb.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/485be9b1c4e461b59ba6d0db728b4670_QXrFpbY3y.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/6b24394fcc0fe5d0ddb7565fc2680fea_yT0vJ6gcA.jpeg'
+      '/images/bhopal/879ac15d45f8f8.webp',
+      '/images/bhopal/5bd7e2cc78e57c.webp',
+      '/images/bhopal/6fa76992fc27d2.webp'
     ]
   },
   {
@@ -97,8 +97,8 @@ export const bhopalSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/img/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1566300979/ldzauh02itwke9obyxql.webp',
-      'https://qdesq.imagekit.io/img/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1566300978/ogorr5iimr0ekohe4fbl.webp'
+      '/images/bhopal/d0f03fbfb1f77b.webp',
+      '/images/bhopal/66d717ab11acb9.webp'
     ]
   },
   {
@@ -119,8 +119,8 @@ export const bhopalSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1614370398/zphdfe6zuuni99ey2t4c.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1614370440/vzmnyyynznhcqtybudya.jpg'
+      '/images/bhopal/40b03925b3d2d3.webp',
+      '/images/bhopal/0fb46d24fd621e.webp'
     ]
   },
   {
@@ -141,9 +141,9 @@ export const bhopalSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/img/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1578652872/vo3zbctffbtzwj7ydu1v.webp',
-      'https://qdesq.imagekit.io/img/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1578652872/yzw1wueecsms19cx2ty9.webp',
-      'https://qdesq.imagekit.io/img/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1578653923/h2yxkipmdjuphv9zjpu2.webp'
+      '/images/bhopal/964807dce5ebb3.webp',
+      '/images/bhopal/de2a43d0e091b9.webp',
+      '/images/bhopal/d9520321e05342.webp'
     ]
   },
   {
@@ -163,8 +163,8 @@ export const bhopalSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1624618255/j5njl52ph1tr2a4x897p.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1624618255/ldvztptd2mwon4lbhufn.jpg'
+      '/images/bhopal/420d9f072ee09f.webp',
+      '/images/bhopal/54ec381f9b9155.webp'
     ]
   },
   {
@@ -184,8 +184,8 @@ export const bhopalSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1640329711/hyhcbgi32x957grx7owt.png',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1640329711/wryhq8xhs3xeqwzuont4.png'
+      '/images/bhopal/7a196ad994a595.webp',
+      '/images/bhopal/2600a675373671.webp'
     ]
   },
   {
@@ -205,7 +205,7 @@ export const bhopalSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/AIC-AARTECH-003-min.jpg'
+      '/images/bhopal/054f1d6e3217de.webp'
     ]
   },
   {
@@ -225,9 +225,9 @@ export const bhopalSpaces = [
     priceNote: 'Coworkingers listing, plans ₹4,000–₹6,000',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/S.PACE-Bhopal-001-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/S.PACE-Bhopal-003-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/S.PACE-Bhopal-002-min.jpg'
+      '/images/bhopal/93c3caf5985056.webp',
+      '/images/bhopal/23745321510bc6.webp',
+      '/images/bhopal/c55af40cf484d1.webp'
     ]
   },
   {
@@ -248,9 +248,9 @@ export const bhopalSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/The-WorkPad-Co-working-Space-001-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/The-WorkPad-Co-working-Space-002-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/The-WorkPad-Co-working-Space-003-min.jpg'
+      '/images/bhopal/178a7d2ad26ae9.webp',
+      '/images/bhopal/268e51cc7e002b.webp',
+      '/images/bhopal/96a16bef5a69bb.webp'
     ]
   },
   {
@@ -270,9 +270,9 @@ export const bhopalSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/DSC_8041-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/DSC_8024-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2021-01-21-min-1.jpg'
+      '/images/bhopal/4c04b33e46b6c7.webp',
+      '/images/bhopal/b7a881c50442d7.webp',
+      '/images/bhopal/98d2f1b7e5a6ab.webp'
     ]
   },
   {
@@ -292,9 +292,9 @@ export const bhopalSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/image00004-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/image00014-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/eul468710ejdbzq7txki-min.png'
+      '/images/bhopal/7d36a3b672bd85.webp',
+      '/images/bhopal/5042358479b828.webp',
+      '/images/bhopal/520d3da783147b.webp'
     ]
   },
   {
@@ -315,8 +315,8 @@ export const bhopalSpaces = [
     priceNote: 'Open desk, GoFloaters listing (dedicated desk ₹3,750)',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FFlexDesk_1692042850544%3Falt%3Dmedia%26token%3Dc7381334-f622-4f34-866e-2dbbff5ccc99.webp?alt=media&token=bf5c4d76-e0df-4502-a617-ffdaaa9a314d',
-      'https://cdn.app.gofloaters.com/images%2FDedicated-Desks_1692042956504.webp?alt=media&token=7dd6edc8-7e32-44ba-ab13-63e21195a3f6'
+      '/images/bhopal/7e87e1e8bd0e12.webp',
+      '/images/bhopal/ef16efd9b1ea27.webp'
     ]
   },
   {
@@ -337,8 +337,8 @@ export const bhopalSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks_1750943781611%3Falt%3Dmedia%26token%3D95e3f649-2283-44c6-ae17-f5a3d1a779a7.webp?alt=media&token=dd7b4a7c-0cc8-4bd1-8e04-27a226833523',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252F4%2520Seater%2520Private%2520Cabin_1750943847104%3Falt%3Dmedia%26token%3Db57d0317-4c55-4afa-bc24-5a989471af16.webp?alt=media&token=6edf24f8-6005-46ce-b28e-3a5c377df10e'
+      '/images/bhopal/6c2cb445219046.webp',
+      '/images/bhopal/7698e10754c3f9.webp'
     ]
   }
 ];
@@ -364,7 +364,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -376,14 +376,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

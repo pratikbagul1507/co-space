@@ -27,8 +27,8 @@ export const pimpriChinchwadSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/10/WhatsApp-Image-2023-10-05-at-13.02.52_7ae172f5-768x512-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/10/WhatsApp-Image-2023-10-05-at-13.02.54_3d676516-768x512-1.jpg'
+      '/images/pimpri-chinchwad/4ff19858ae5952.webp',
+      '/images/pimpri-chinchwad/479a74328c05dd.webp'
     ]
   },
   {
@@ -49,9 +49,9 @@ export const pimpriChinchwadSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/10/2023-08-09-1.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/10/2023-08-09-2.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/10/2023-08-09-3.jpg'
+      '/images/pimpri-chinchwad/be26979ab658e9.webp',
+      '/images/pimpri-chinchwad/27711e3d2676c6.webp',
+      '/images/pimpri-chinchwad/26d780fc6aebc8.webp'
     ]
   },
   {
@@ -72,9 +72,9 @@ export const pimpriChinchwadSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/10/project_3.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/10/unnamed-41.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/10/WhatsApp-Image-2020-01-02-at-11.56.56-AM-4.jpeg'
+      '/images/pimpri-chinchwad/2332a630b60f27.webp',
+      '/images/pimpri-chinchwad/8f33b096304c84.webp',
+      '/images/pimpri-chinchwad/79a8418a0691e9.webp'
     ]
   },
   {
@@ -95,7 +95,7 @@ export const pimpriChinchwadSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/10/IMG20220613114610.jpeg'
+      '/images/pimpri-chinchwad/ab739e7f935fbd.webp'
     ]
   },
   {
@@ -116,9 +116,9 @@ export const pimpriChinchwadSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/10/IMG_8928.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/10/IMG_8931.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/10/IMG_8933-2.jpg'
+      '/images/pimpri-chinchwad/c1e0dd482ce34f.webp',
+      '/images/pimpri-chinchwad/4e7b03e09ebfed.webp',
+      '/images/pimpri-chinchwad/85d7fea874457a.webp'
     ]
   }
 ];
@@ -144,7 +144,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -156,14 +156,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

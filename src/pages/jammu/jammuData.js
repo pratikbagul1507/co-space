@@ -27,8 +27,8 @@ export const jammuSpaces = [
     priceNote: 'Per desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://www.mybranch.co.in/office/office_images/1785151066_big-cabins.webp',
-      'https://www.mybranch.co.in/office/office_images/1785151066_meeting-room.webp'
+      '/images/jammu/e0343e5b9f8667.webp',
+      '/images/jammu/7659ca3abfe1c0.webp'
     ]
   },
   {
@@ -50,10 +50,10 @@ export const jammuSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/356e93aee8885f200d20c1b2f84ca1ef_1w1XYyFCb.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/15faa975c60b37481811f0aa10166b8f_yuBRmLdEQ.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/e54eea963e6384bdc76b537de211e375_OiJTyGxY5.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/8e6a68b950c8cbf6e1fa02e61071c88b_QY7-AjJ8Y.jpg'
+      '/images/jammu/3eae31c8f4a835.webp',
+      '/images/jammu/5ffa980b520085.webp',
+      '/images/jammu/45199d9829592a.webp',
+      '/images/jammu/a0386f33b28aed.webp'
     ]
   },
   {
@@ -75,10 +75,10 @@ export const jammuSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1707134137/jcimvgchgnlhuakblmrg.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1707896339/ucjahzheh1xsqaejduhi.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1707896339/nzebqnpncswklaa6pefn.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1707896340/lk6fk0spcal2hptpbncw.webp'
+      '/images/jammu/1c948144e4c9e8.webp',
+      '/images/jammu/4db3f2ccf7b2a2.webp',
+      '/images/jammu/c7784700a70d17.webp',
+      '/images/jammu/f8c65ed6af1efe.webp'
     ]
   }
 ];
@@ -104,7 +104,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -116,14 +116,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import QuoteModal from '../QuoteModal.jsx';
 
-const FALLBACK_IMAGE = 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80';
+const FALLBACK_IMAGE = '/images/components/99a9b342837750.webp';
 
 const CoWorkingOfficeCard = ({ space }) => {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);

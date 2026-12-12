@@ -4,7 +4,7 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // Spaces with no published price show "Price on request". Alt Space has no photos yet,
 // so it uses the placeholder image below until real ones are added.
 
-export const rishikeshFallbackImage = 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80';
+export const rishikeshFallbackImage = '/images/components/99a9b342837750.webp';
 
 export const rishikeshCoworking = [
   {
@@ -20,9 +20,9 @@ export const rishikeshCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJ2wOnzvQ_CTkREa8qo-LyoGU',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SBtYDc6hyf39GhgsmzOLxU5im2XhqDv8VCBFbEGaKqPET6bZA-E2CVHJue_JJvcRs1Ik2rLHLvOJ-jfieR7Q-m0JmBr_R2BUg9NYto7O8wD92LceyKM-bovoFXdeaXso4e9SJL6AeWh4Y=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SPTS3xa8ZRsxyP0Gsc8Vyx-46tzeARqkpkIunqa04c6DmmY7i3MrlGB0ZlDFq8rEGmnRgRelUSKP141EeNauQ0ZKRk0VM5fra8LRa9DCfPlM91RiL2SFGARnYzphGaHV3Pb2OpEHNm2zrn=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9StjBtWIqpjGLpB0aoHiEAsMu-2_6gQVnhN9N7hD5bVDrmCTaemIWuk1DBfp0fskmLi6VObcreCUwaSRbiBU8b1MNpF9FUmUjjSoEOP4YaNtioDn4QDXTp90qSlfHASmJd7-j6ZzDyZRMrf=w1200-h675-k-no'
+      '/images/rishikesh/c34f6e679a178d.webp',
+      '/images/rishikesh/e58da06f26460a.webp',
+      '/images/rishikesh/6b01e5c0f2e843.webp'
     ]
   },
   {
@@ -51,10 +51,9 @@ export const rishikeshCoworking = [
     priceFormatted: 'Price on Request',
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJw_6TkxE_CTkRJhnsR-v__XQ',
-    images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R3flLnNRqsjGwYQ-SxNtb6mq8Re2tk21f9ivqew4LgUhln_A_gF9SGH4uL15wEqx3WPbVQ2Tty2oeskm53KDfBDOxzJfbtkJlPhyxBV9TsdZOEvhEfAfiLbQrKuiqkyEhTRHI=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3D4LjAP2OSwpyytd6rUkZ61Z54c_KsAjxQh5VvHO5zC5wjMJN9gWcav_JcrIBvH3Gvc00m37K3w4-dJwSTQFmjdMpPfGMyRiLt0cuM75H4Mm49m_dpLHDwMmr5x2GCRbNX33fYK1fFNGX=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TerSld1TH-QnX9NZarco8ac2_AA9wngtdcu27euTXJcgUM1Kh7PLwfq5Jm0IKUqfWCxqejFr8VD-dAyco6QzQBQ_EvXkNFF_iXM044u4SuU6rwXubNMSqWPVADdySKB-7pTWVFx9wWnUg=w1200-h675-k-no'
+    images: [
+      '/images/rishikesh/204f40a71b9bdd.webp',
+      '/images/rishikesh/a93bb85fb0cabf.webp'
     ]
   },
   {
@@ -69,10 +68,8 @@ export const rishikeshCoworking = [
     priceFormatted: 'Price on Request',
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJuZ-N3c0XCTkRTje-V2oz8CA',
-    images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TGDhoLXQCRbPQvlcQlqyUT9gGqaRZsuDNp9ET6yOn6_aq4OoTzLBH8tZ3fcQTEKkH_JLH_UdEAf_HIeyngk4feJqCmAl_YKkLKpERPIyvL7xKrKJdJsXjPtkDGZY7MlgEDbwO32-X_RLI=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T5vthB2gaILhD-vWOClbLsx34mKCsjlbkCgjcpqffwv0ramOaAwXnoFODLzaPuG_JPx2VKmzv97j38O_941eKlkxbCe0h-YdLcIqh1tKBz-lXkWXlyJhJwqtQpI_zTtVqQ2B0AfqFJhpKc=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SdylDs8tsDG2OpFlbC6aERlURxiqE4MjCEMQUQWbe0L1LxCINvAuXUhxoDdW3XFOWNLGMoNT8wkhGXa3k_CSGydGfK8q_UlHF5kEzF3_hE8TwVC-7DsX1l1gl3M39eyQbrUEVyzXYKVQE=w1200-h675-k-no'
+    images: [
+      '/images/rishikesh/1e2fa848825b0f.webp'
     ]
   },
   {
@@ -87,10 +84,9 @@ export const rishikeshCoworking = [
     priceFormatted: 'Price on Request',
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJXVPnPsEXCTkReT7MHdubGCA',
-    images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ROTgBaNtUhTfGAZCyI4VdIy3S3TCcLacM1S36zqsS7yqeUMZcVpI4z1SWJm1ua6ZHtWktxnZNkaUD7AsmW0GNFO3oCWVElWwNvV_aEwiQL6G7ZeZ2D9Io6I0kgXCfJt1P1UlABww=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TBA4fXjKzXAPQsDIbU4VHRTsNKMul0IkJ2QJ_cA-tVZI2Pw_J1hpC4aTNrGUEJDiZHMmz4Zv2eK_mkf342KSHO-nXqu9kRrTj3toa5vBaQkjkA1yxClwzdOr0aXoBmrw1TfsPrtZVVlHVg=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R6FkN6Y6wqT_yTlU8Vw96JL5L9WQlRx_DO0o9X_x2NXZN9urYXy9_6OQDoyib07oywqqecg-Ke6w9LVbsKlrlKDIdBT5W14tVhvHQLkFYySA1No4UdJqOW1beheHXwCcpxdPPMN21hJyuD=w1200-h675-k-no'
+    images: [
+      '/images/rishikesh/ec6fe047170122.webp',
+      '/images/rishikesh/1cc4c8869708fb.webp'
     ]
   },
   {
@@ -106,9 +102,9 @@ export const rishikeshCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJ0xxr2lgXCTkRMW0ktMgDJT0',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QAQ2dBOaUkg8oVL-7byz--ZShaDKu66a_oGMxATlpOaVgQKKCj4EBrB_VVCbyyWG7TVAsqwD8WpZ5cvwRcFjLHfgzV2kXWcauFOi9ztHMbSN9OOPS4dGqbrD1MPRfNT9si1_W1673yimfz=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SZN74BCI2np6DfTfTNr1Z0LDT7qKs5K7tnWmg9qnJOCusXQ3Q1oNFJETOxZFoVy_Ak82chxxKxuIvNfSKUWLQ75Uut3XDdtfyFn6MtmwBZsqHCm6W_lCPznSq-xoUsTKrj7wGWzYw4taU=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RYURyymyHcIX8CspJsh2rVXKji_WLIr2oHQPR93jdiuNc3zDo-Uc1-OA4zkM5fmWrtCrcbKwVqI1TgPy94ykGXN1I3j9a1XkvkgnUO7KvE5agQ-nyd-ItCIztk-mbEHNTwW43tyZdSHoQ=w1200-h675-k-no'
+      '/images/rishikesh/a680e4295a3ccc.webp',
+      '/images/rishikesh/a64cc13926fded.webp',
+      '/images/rishikesh/a1db7733ca3f89.webp'
     ]
   }
 ];
@@ -136,7 +132,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -148,14 +144,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

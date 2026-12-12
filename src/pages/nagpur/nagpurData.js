@@ -28,9 +28,9 @@ export const nagpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://www.mybranch.co.in/office/office_images/nagpur_rep.webp',
-      'https://www.mybranch.co.in/office/office_images/nagpur_caf.webp',
-      'https://www.mybranch.co.in/office/office_images/nagpur_cw.webp'
+      '/images/nagpur/64a5b504f305f3.webp',
+      '/images/nagpur/780abcb0b6444a.webp',
+      '/images/nagpur/767ad76ffea32b.webp'
     ]
   },
   {
@@ -51,9 +51,9 @@ export const nagpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1609157168/nqmarlrkeodxnsjpfm5b.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1524125061/ukxnocj7ybwmbr293ipa.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1524124584/h3bv0sob6qe4b3puufuk.webp'
+      '/images/nagpur/39d549814cdd74.webp',
+      '/images/nagpur/77edc57fc2deee.webp',
+      '/images/nagpur/74e2dfd9e08e63.webp'
     ]
   },
   {
@@ -74,8 +74,8 @@ export const nagpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1612172685/vo4glyjaubio9s9a1dzc.png',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1612173192/n8tcnp4pv9kmgrnfhmoy.webp'
+      '/images/nagpur/2cff76d9b45ca5.webp',
+      '/images/nagpur/018e1f3aecca44.webp'
     ]
   },
   {
@@ -96,9 +96,9 @@ export const nagpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1637648705/csdgldpstn4acug42r5w.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1637648705/vc5jnjewaxiuzrrrfybd.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1637648705/l68dbdhbrxjf8iw6eav3.jpg'
+      '/images/nagpur/7add64bc504f4f.webp',
+      '/images/nagpur/c989a6c3b4be0d.webp',
+      '/images/nagpur/4c39e54ea9086b.webp'
     ]
   },
   {
@@ -120,9 +120,9 @@ export const nagpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1677487103/yzzyvkruw1ro2qen5fmv.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1677487005/tbag8avxnyjchhyhvxb5.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1677487004/vivxb24mvbd5wcq6ky1x.webp'
+      '/images/nagpur/9a360c8b615136.webp',
+      '/images/nagpur/af3cc52324cc31.webp',
+      '/images/nagpur/43545eae2e270e.webp'
     ]
   },
   {
@@ -144,9 +144,9 @@ export const nagpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1671607043/vumn8dlzngk2ocfeihll.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1671522031/kfuhpb48vgng4kpclfia.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1671607019/mveyu5n7oig38gsvja6h.webp'
+      '/images/nagpur/5848c474ade3d7.webp',
+      '/images/nagpur/931b51d2e3ad10.webp',
+      '/images/nagpur/965ddb11bbf99c.webp'
     ]
   },
   {
@@ -168,9 +168,9 @@ export const nagpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1703006172/rpiuxjsbxadkm2tx0vy4.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1703160532/oads2vxl1hwvfil5axrt.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1703160531/xgnzjkgxajilpknfthku.webp'
+      '/images/nagpur/d05532a1f6e5d0.webp',
+      '/images/nagpur/62647e8ad28d34.webp',
+      '/images/nagpur/bb57bbabbac3ef.webp'
     ]
   },
   {
@@ -191,9 +191,9 @@ export const nagpurSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1649311839/rb3hpgzihfn26wquzvp8.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1649311773/niqvlulu66l7mtv6olcl.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1649311787/bs7asfgyvqu3rpmpwl0u.webp'
+      '/images/nagpur/c1f2d8e2f7eb41.webp',
+      '/images/nagpur/44b95278cef455.webp',
+      '/images/nagpur/78982c90789d7e.webp'
     ]
   },
   {
@@ -214,9 +214,9 @@ export const nagpurSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/Eureka-Coworking-Nagpur-001-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Eureka-Coworking-Nagpur-002-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Eureka-Coworking-Nagpur-003-min.jpg'
+      '/images/nagpur/3f5b7059c2636e.webp',
+      '/images/nagpur/8f521eb8c8806e.webp',
+      '/images/nagpur/2bad7afbb26cae.webp'
     ]
   },
   {
@@ -237,9 +237,9 @@ export const nagpurSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/Cobrew-Cafe-Cum-Coworking-Space-Nagpur-001-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Cobrew-Cafe-Cum-Coworking-Space-Nagpur-002-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Cobrew-Cafe-Cum-Coworking-Space-Nagpur-003-min.jpg'
+      '/images/nagpur/e9f50c8d99481b.webp',
+      '/images/nagpur/99945c55199af2.webp',
+      '/images/nagpur/d5b5f4d1cefa06.webp'
     ]
   },
   {
@@ -260,9 +260,9 @@ export const nagpurSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2020/07/Stint-Studio-CōWORKING-Nagpur-001-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Stint-Studio-CōWORKING-Nagpur-002-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2020/07/Stint-Studio-CōWORKING-Nagpur-003-min.jpg'
+      '/images/nagpur/8fa73935973f45.webp',
+      '/images/nagpur/32a939c23e009b.webp',
+      '/images/nagpur/22c61cfddf1720.webp'
     ]
   },
   {
@@ -283,9 +283,9 @@ export const nagpurSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desk_1699359061284%3Falt%3Dmedia%26token%3Dfafd272a-0759-4634-a06a-ea57bfa2de75.webp?alt=media&token=718798a5-6901-4407-9b22-72404be4d700',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desk_1699359050487%3Falt%3Dmedia%26token%3Da3c87869-9aac-4c94-b8b1-565321fdf102.webp?alt=media&token=6f0a7b8b-b14b-48d1-9d57-3eb83a8854a2',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Desks%2520%257C%2520Giripeth_1699942594232%3Falt%3Dmedia%26token%3D48e14b94-88f5-476e-a4b5-678e546897ec.webp?alt=media&token=b1874592-ecfc-43f7-94de-2f80208de028'
+      '/images/nagpur/4fe71e292c5ebd.webp',
+      '/images/nagpur/3f2a9254cbfb1d.webp',
+      '/images/nagpur/01e0ea05a6ef0c.webp'
     ]
   },
   {
@@ -306,9 +306,9 @@ export const nagpurSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/images%2FOpen-Desks-Mate-Square_1674546194392.webp?alt=media&token=cf7b0a1d-14ac-4645-8abd-ba53b776f6fc',
-      'https://cdn.app.gofloaters.com/images%2FOpen-Desks-Mate-Square_1674546205910.webp?alt=media&token=06e4482f-a922-4664-94e4-394a1123e932',
-      'https://cdn.app.gofloaters.com/images%2FOpen-Desks-Mate-Square_1674546226227.webp?alt=media&token=e4939c91-c8c5-4523-b818-bb0a90857db7'
+      '/images/nagpur/8df24895e83ce1.webp',
+      '/images/nagpur/8dcb6e1ebaa5cf.webp',
+      '/images/nagpur/97a5c4504ce20f.webp'
     ]
   },
   {
@@ -329,9 +329,9 @@ export const nagpurSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FFloter%2520and%2520Fixed%2520Desks%2520_1751618816756%3Falt%3Dmedia%26token%3D0cbd7f92-70bd-483a-bba6-75cdd8bb0dfd.webp?alt=media&token=1fcc5683-856c-4ed4-8171-9116fb144aeb',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FFloter%2520and%2520Fixed%2520Desks%2520_1751618846983%3Falt%3Dmedia%26token%3D111f9e5c-fc38-41e4-8555-13766d4e858b.webp?alt=media&token=50ac6c99-71d4-4d75-89bd-2a47a96d89e1',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FFloter%2520and%2520Fixed%2520Desks%2520_1751618879416%3Falt%3Dmedia%26token%3Dd06d265d-f12e-4012-8781-08979723b0ea.webp?alt=media&token=c15ef350-079d-4802-b69c-a5a838161724'
+      '/images/nagpur/7d8209b460f5db.webp',
+      '/images/nagpur/6b2a6d99918ec4.webp',
+      '/images/nagpur/63d8b4df482172.webp'
     ]
   },
   {
@@ -351,9 +351,9 @@ export const nagpurSpaces = [
     cabinPrice: '₹1,000',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/images%2FCabin_1645019571822.webp?alt=media&token=a1ef911d-fbe4-42a1-b4ac-00bf89058d6d',
-      'https://cdn.app.gofloaters.com/images%2FCabin_1645019593966.webp?alt=media&token=3fad7d7b-a52f-43e2-bee5-4e6a0adcdfe7',
-      'https://cdn.app.gofloaters.com/images%2FCabin_1645013718890.webp?alt=media&token=aef480bb-b2dc-45f7-a367-1ecedd64d8f8'
+      '/images/nagpur/cbce9d66477b0c.webp',
+      '/images/nagpur/95c6a21ff1b853.webp',
+      '/images/nagpur/cf414ec9f2a645.webp'
     ]
   },
   {
@@ -374,8 +374,8 @@ export const nagpurSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/images%2FOpen-Desks-KT-Nagar_1663940078712.webp?alt=media&token=151dc974-fbb4-4584-af80-e5eec4f31064',
-      'https://cdn.app.gofloaters.com/images%2FOpen-Desks-KT-Nagar_1663940084411.webp?alt=media&token=94ed5ca0-f94b-400e-86c2-13971e61a242'
+      '/images/nagpur/3401e8021aa6c7.webp',
+      '/images/nagpur/e18407c32b10f7.webp'
     ]
   }
 ];
@@ -401,7 +401,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -413,14 +413,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

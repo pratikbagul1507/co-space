@@ -4,7 +4,7 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // Spaces with no published price show "Price on request". Nestaa Cowork has no photos yet,
 // so it uses the placeholder image below until real ones are added.
 
-export const rohtakFallbackImage = 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80';
+export const rohtakFallbackImage = '/images/components/99a9b342837750.webp';
 
 export const rohtakCoworking = [
   {
@@ -20,9 +20,9 @@ export const rohtakCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJY6qU4QGFDTkR0Km0xj3o2wQ',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9St7feWW4I1QIjK7PLDEJad5HnXETqjTyY3yHBx_X1c0Tghs0KOy08354Y8mNubU207668xF69mFMpLkQ5ZsFogB09BcMY5Le4mHJ7Y0NL5qVzUw-qGPpROx3a2cP94SCdP766Puy0_SYHx=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QfRdijikKuil61jrCqi8yGXboXHZ2mSw_irUNrEPQaoyEet1DmGptr_EdkdYalNptB9Q3B0316fAjDXPu_rf5RTcayzO1yEarHYxfGfsOPbXEDxWeEoQv0psRljO7jPo2hPCU3ETfm09Hz=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SY9kDL6QGUs-dYJ-74PCo8Q4bIQ02DtS6Hk9VYtodjKEy5CzzmVn1mRbEYA90RTH0TbIvXGDjPTbXRBVcucmO7sf09J7kjeWmBhzNluVDx4viLQAJrJkMZpZXE9bqcivh5QkzT12jVPVjc=w1200-h675-k-no'
+      '/images/rohtak/816ee9cd70cb3e.webp',
+      '/images/rohtak/47aef2877d1985.webp',
+      '/images/rohtak/6832568460903b.webp'
     ]
   },
   {
@@ -38,8 +38,8 @@ export const rohtakCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJtxCdF5NJraQRh91-VM1_4FA',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ToH2T88M7yxtNIXiX2C-s8Jv66Xyp4RlFpgDGVDKKCnySuwCb1R9aB8u2apnIr9Dc4CZB-hTsB2YJ4TeObXLjmJ87LYH4BknMDf_-MbhXXR_TrVqUfEvjJXVWtXOoknMZbVe16=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2Yotcr5uphGOr5Wff8jv80LiyPPWV9-OY_QPFOV256j616rVll8Il86_DZFwLKnYtDep3OcMDlsvFZoq2ciLao-tdZ6c2dZEuBfUYsNWh7OsGJHsCMtzDQRa5CavRt8lgJLBc-A=w1200-h675-k-no'
+      '/images/rohtak/5da2c0decc40b4.webp',
+      '/images/rohtak/2a0327faaebd7e.webp'
     ]
   },
   {
@@ -55,9 +55,9 @@ export const rohtakCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJpeqPn-eFDTkRihwJPNwmiQA',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R9UDiHiKBWXxG0oeiMmhCScrbYDkVVLjpmVoN1o2cVR4MbxaLKEbzmeSVLBvmY8mmgV_GqD9W81dmMLUMyL_9DgonXL0tc4O1OynYj8r2eYWI4-RxYhFs2AIS_HFZYdwZvOi_M=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qp3YdlDvv68nMuAS4T6miUMJq8fmM9Gt_Bw8lOboctByRB1ABB7WMyE7MEZm7O_9VlSS-U7nVgiLM8Q2flNdvZHfNFVxYEMFaRaD0vQ1l2_dvmdtwdtLLBdx6XEq-JiS5rHTsz=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R5OYEFcWUdH2vHybVrAWXqqnSn3JBpvcalxe4sV6k1U-T7cH92aGsyDK3TICk0KPr5d_vDxnPSRob1nfU92fP-jXSdkxuPWDr7yPOInSODU5xr6EzAwRLcDMEQUfsH81g9BXkR5w=w1200-h675-k-no'
+      '/images/rohtak/fc420b856465eb.webp',
+      '/images/rohtak/2046c03eface0e.webp',
+      '/images/rohtak/ff91b8b8d9f4ac.webp'
     ]
   },
   {
@@ -99,7 +99,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -111,14 +111,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

@@ -6,8 +6,8 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // Coworker.com, operator website). No stock, fallback or other-space photos are used.
 // Compiled: 4 Nov 2026. Prices are listed/quoted starting prices and can change.
 
-const JD = 'https://images.jdmagicbox.com/';
-const MYHQ = 'https://res.cloudinary.com/myhq/image/upload/q_auto/w_1920/f_auto/';
+const JD = '/images/placeholder.svg';
+const MYHQ = '/images/placeholder.svg';
 
 export const chhatrapatiSambhajinagarCoworking = [
   // ───────────── Mondha / Rokadiya Hanuman Colony / Seven Hills ─────────────
@@ -24,8 +24,8 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: '₹399 / Day',
     ctaText: 'Get Quote',
     images: [
-      'https://networkcoworking.net/web/image/1287-f2e91bf3/6.webp',
-      'https://networkcoworking.net/web/image/1288-8b3b1de4/4.webp',
+      '/images/aurangabad/bb7bf2d2937ad9.webp',
+      '/images/aurangabad/846380366e9cc4.webp',
       JD + 'comp/aurangabad-maharashtra/e4/9999px240.x240.250826163719.v3e4/catalogue/network-coworking-banjara-colony-aurangabad-maharashtra-coworking-space-on-rent-tdlwu9j22l.jpg',
       JD + 'comp/aurangabad-maharashtra/e4/9999px240.x240.250826163719.v3e4/catalogue/network-coworking-banjara-colony-aurangabad-maharashtra-coworking-space-on-rent-omjtm7xsx0.jpg',
       JD + 'comp/aurangabad-maharashtra/e4/9999px240.x240.250826163719.v3e4/catalogue/network-coworking-banjara-colony-aurangabad-maharashtra-coworking-space-on-rent-jyx8r20ynd.jpg',
@@ -68,8 +68,8 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: '₹4,000 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://assets.instantoffices.com/image/upload/f_webp,w_3840/v1790234641/TIG/Locations/9e09a8f8-8f3f-4df8-8219-5776a60d1ab3/9bb3d03c-b172-4de6-8005-693d3ee731e7.webp',
-      'https://assets.instantoffices.com/image/upload/f_webp,w_3840/v1783585031/TIG/Locations/1982a98d-d56b-4fd0-ab52-2e435df65af7/615f034c-b6ff-4d41-9025-a93cf2025c8b.webp'
+      '/images/chhatrapati-sambhajinagar/8cf6aeb9694f57.webp',
+      '/images/chhatrapati-sambhajinagar/2f47c324d0d2d6.webp'
     ]
   },
   {
@@ -86,12 +86,12 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: '₹4,500 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://coworker.imgix.net/photos/india/aurangabad/scale/main.jpeg?w=1200&q=90&auto=format,compress',
-      'https://coworker.imgix.net/photos/india/aurangabad/scale/1.jpeg?w=1200&q=90&auto=format,compress',
-      'https://coworker.imgix.net/photos/india/aurangabad/scale/2.jpeg?w=1200&q=90&auto=format,compress',
-      'https://coworker.imgix.net/photos/india/aurangabad/scale/3.jpeg?w=1200&q=90&auto=format,compress',
-      'https://coworker.imgix.net/photos/india/aurangabad/scale/4.jpeg?w=1200&q=90&auto=format,compress',
-      'https://coworker.imgix.net/photos/india/aurangabad/scale/5.jpeg?w=1200&q=90&auto=format,compress'
+      '/images/chhatrapati-sambhajinagar/39b77cf424a764.webp',
+      '/images/chhatrapati-sambhajinagar/4ad3bbebb8cbfd.webp',
+      '/images/chhatrapati-sambhajinagar/d27feb1ede2c26.webp',
+      '/images/chhatrapati-sambhajinagar/bc6294aa3133e7.webp',
+      '/images/chhatrapati-sambhajinagar/5f47e47930722c.webp',
+      '/images/chhatrapati-sambhajinagar/c9ad2d5f97cd5d.webp'
     ]
   },
 
@@ -109,13 +109,13 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: '₹7,401 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/officehub/tr:w-1200,fo-auto/https://dr3h7ptpe31k5.cloudfront.net/Assets/images/54286/-Maharashtra-Aurangabad-Plot-No16-Midc-Chikalthana-Opp-Airportkhinvasara-Headquarter-4123569.jpg',
-      'https://ik.imagekit.io/officehub/tr:w-1200,fo-auto/https://dr3h7ptpe31k5.cloudfront.net/Assets/images/54286/-Maharashtra-Aurangabad-Plot-No16-Midc-Chikalthana-Opp-Airportkhinvasara-Headquarter-4123571.jpg',
-      'https://ik.imagekit.io/officehub/tr:w-1200,fo-auto/https://dr3h7ptpe31k5.cloudfront.net/Assets/images/54286/-Maharashtra-Aurangabad-Plot-No16-Midc-Chikalthana-Opp-Airportkhinvasara-Headquarter-4123573.jpg',
-      'https://ik.imagekit.io/officehub/tr:w-1200,fo-auto/https://dr3h7ptpe31k5.cloudfront.net/Assets/images/54286/-Maharashtra-Aurangabad-Plot-No16-Midc-Chikalthana-Opp-Airportkhinvasara-Headquarter-4123574.jpg',
-      'https://ik.imagekit.io/officehub/tr:w-1200,fo-auto/https://dr3h7ptpe31k5.cloudfront.net/Assets/images/54286/-Maharashtra-Aurangabad-Plot-No16-Midc-Chikalthana-Opp-Airportkhinvasara-Headquarter-4123575.jpg',
-      'https://ik.imagekit.io/officehub/tr:w-1200,fo-auto/https://dr3h7ptpe31k5.cloudfront.net/Assets/images/54286/-Maharashtra-Aurangabad-Plot-No16-Midc-Chikalthana-Opp-Airportkhinvasara-Headquarter-4123576.jpg',
-      'https://ik.imagekit.io/officehub/tr:w-1200,fo-auto/https://dr3h7ptpe31k5.cloudfront.net/Assets/images/54286/-Maharashtra-Aurangabad-Plot-No16-Midc-Chikalthana-Opp-Airportkhinvasara-Headquarter-4123577.jpg'
+      '/images/chhatrapati-sambhajinagar/097f678cf77bf3.webp',
+      '/images/chhatrapati-sambhajinagar/333fe9c52dea93.webp',
+      '/images/chhatrapati-sambhajinagar/001be7d8d73d79.webp',
+      '/images/chhatrapati-sambhajinagar/de3dd0281a50e6.webp',
+      '/images/chhatrapati-sambhajinagar/90336a2f457c1f.webp',
+      '/images/chhatrapati-sambhajinagar/2cc22f4890e0cf.webp',
+      '/images/chhatrapati-sambhajinagar/cfef0cad8eddbd.webp'
     ]
   },
 
@@ -137,9 +137,9 @@ export const chhatrapatiSambhajinagarCoworking = [
       MYHQ + 'workspaces/wabi-sabi-gadiavihar/5stdht.jpg',
       MYHQ + 'workspaces/wabi-sabi-gadiavihar/kcgajy.jpg',
       MYHQ + 'workspaces/wabi-sabi-gadiavihar/8au65r.jpg',
-      'https://imagedelivery.net/hqJxI8rUiqlrmmYC5X1wIA/5ec1690e-ad61-474a-1386-5b4c99568b00/public',
-      'https://imagedelivery.net/hqJxI8rUiqlrmmYC5X1wIA/78785662-34cf-4480-e719-0488554a8300/public',
-      'https://imagedelivery.net/hqJxI8rUiqlrmmYC5X1wIA/010d7bfd-7ed2-4f2f-50da-6d3f31bce000/public'
+      '/images/chhatrapati-sambhajinagar/5d6896958c73b0.webp',
+      '/images/chhatrapati-sambhajinagar/d2102d30756f87.webp',
+      '/images/chhatrapati-sambhajinagar/d73d0a1a42422e.webp'
     ]
   },
 
@@ -161,7 +161,7 @@ export const chhatrapatiSambhajinagarCoworking = [
       MYHQ + 'workspaces/shed2-coworking-midc/8uqfrc.jpg',
       MYHQ + 'workspaces/shed2-coworking-midc/vrdf35.jpg',
       MYHQ + 'workspaces/shed2-coworking-midc/b4ycw7.jpg',
-      'https://coworker.imgix.net/photos/india/aurangabad/shed-2-coworking/main-1713683965.jpg?w=1200&q=90&auto=format,compress'
+      '/images/chhatrapati-sambhajinagar/5b455a4c255450.webp'
     ]
   },
 
@@ -181,7 +181,7 @@ export const chhatrapatiSambhajinagarCoworking = [
     images: [
       MYHQ + 'workspaces/v-connect-cidco/27um96.jpg',
       MYHQ + 'workspaces/v-connect-cidco/pegn72.jpg',
-      'https://coworker.imgix.net/photos/india/aurangabad/v-connect-co-working-space/main.jpeg?w=1200&q=90&auto=format,compress'
+      '/images/chhatrapati-sambhajinagar/8cf55d971eb5d5.webp'
     ]
   },
   {
@@ -265,9 +265,9 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: '₹6,000 / Month',
     ctaText: 'Get Quote',
     images: [
-      'https://imagedelivery.net/hqJxI8rUiqlrmmYC5X1wIA/7fa2607b-eb2e-4bf2-c7dc-1992a9d18200/public',
-      'https://imagedelivery.net/hqJxI8rUiqlrmmYC5X1wIA/27487fd5-5bfc-41b1-1ee8-0c63996dc700/public',
-      'https://imagedelivery.net/hqJxI8rUiqlrmmYC5X1wIA/3a965988-73f2-488f-6f16-076d3bcf8c00/public'
+      '/images/chhatrapati-sambhajinagar/d01dc54ab7e252.webp',
+      '/images/chhatrapati-sambhajinagar/07a1b2fbabdfaa.webp',
+      '/images/chhatrapati-sambhajinagar/c130ad0c721351.webp'
     ]
   },
   {
@@ -399,7 +399,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -411,14 +411,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

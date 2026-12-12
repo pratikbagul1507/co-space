@@ -27,10 +27,10 @@ export const greaterNoidaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1688645518/bnfxzmdk8z1r0fpo9wdb.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1583731998/ayjdubx0zx2y305fgzmp.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1583731998/yt3qj01bhw37kmpcsuvj.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1583731999/s0nxjkhtaorptkw92r9m.webp'
+      '/images/greater-noida/a2c21336620473.webp',
+      '/images/greater-noida/0ec3d811827b3d.webp',
+      '/images/greater-noida/77789afbde3ac2.webp',
+      '/images/greater-noida/7c81164c105bb1.webp'
     ]
   },
   {
@@ -52,10 +52,10 @@ export const greaterNoidaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/c552854a497cf3300216fb5c30cd2ed7_yx_Cl5b0S0.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/c5efc08515eb9890613ffde98b7b9f6f_R5Jgpc8y0.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/d2a26b9c003d860682470bb98cdf73c1_1Oa9SEad-.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/cc80d2321cbb65815f017cbe09d7fb78_cnkf6wWe4.JPG'
+      '/images/greater-noida/81ef4b85e88815.webp',
+      '/images/greater-noida/66e6bf96f382ec.webp',
+      '/images/greater-noida/91d42e6a70bc78.webp',
+      '/images/greater-noida/c3e293044bdfde.webp'
     ]
   },
   {
@@ -75,10 +75,10 @@ export const greaterNoidaSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2021-11-30-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-04-23-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/WhatsApp-Image-2021-11-30-at-11.10.35-AM-min.jpeg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/WhatsApp-Image-2021-11-30-at-11.10.37-AM-1-min.jpeg'
+      '/images/greater-noida/db1501e27546be.webp',
+      '/images/greater-noida/c1fae0d5193070.webp',
+      '/images/greater-noida/d763062f6399b3.webp',
+      '/images/greater-noida/738be31cbd274f.webp'
     ]
   },
   {
@@ -99,10 +99,10 @@ export const greaterNoidaSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/20230220_115501-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/20230220_121822-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/20230220_124104-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/20230313_153451-min.jpg'
+      '/images/greater-noida/8ccb6c8d030636.webp',
+      '/images/greater-noida/0e854aafaefae8.webp',
+      '/images/greater-noida/09257d128fe6c7.webp',
+      '/images/greater-noida/8045076cbf16ca.webp'
     ]
   },
   {
@@ -124,10 +124,10 @@ export const greaterNoidaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1715591455/jvmd8wwhkcj0yvipmshg.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1715580688/v2z0q0abrzeruuav0cfp.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1715582740/pgikisrhg65eejmkp90g.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1715580943/cynq1l6esosiadccumxm.jpg'
+      '/images/greater-noida/cb3d1308383d43.webp',
+      '/images/greater-noida/b90c3cd7ef499f.webp',
+      '/images/greater-noida/286e6f7fcfd9a1.webp',
+      '/images/greater-noida/42b9533062fe76.webp'
     ]
   }
 ];
@@ -153,7 +153,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -165,14 +165,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

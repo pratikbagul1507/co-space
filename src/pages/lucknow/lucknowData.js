@@ -28,10 +28,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=12421532574842286685',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/d8ac24a800cf71be5aaa9bf2f7c30d7315cae6e3.webp',
-      'https://img.cofynd.com/images/latest_images_2024/75c46a170af968b93cc622e71a0f93f85eb451ae.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c99eccaa1b3be776e100fb7fa7318b33dbab0944.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e323468238181c03be664d6815c19ea26ae7b497.webp'
+      '/images/lucknow/eee87cc19f716a.webp',
+      '/images/lucknow/a41e55c982241f.webp',
+      '/images/lucknow/afa7b6238b6924.webp',
+      '/images/lucknow/b1a4a55623fc41.webp'
     ]
   },
   // Maps listing: 'Incuspaze - Rohtas Summit'
@@ -48,10 +48,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=13992632530940576967',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/ad01ea98d8ab1c5b5ee0f57c6a9d85ff8f31e2ed.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b20a38175fdc3c3fc0bc0ccdb53b1d4968efb9bb.webp',
-      'https://img.cofynd.com/images/latest_images_2024/eb16c14dd7cac8276f3227428aff013b2325426d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/e19e04c4386dc8cc8f7d615e41aa5a6da6b92a71.webp'
+      '/images/lucknow/b09df57a5cf283.webp',
+      '/images/lucknow/88769a50aa60ed.webp',
+      '/images/lucknow/6cbe91bba4e64f.webp',
+      '/images/lucknow/8a5b06bcbdfab0.webp'
     ]
   },
   {
@@ -67,10 +67,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps?q=26.780245,80.948008',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/e86dab21e4c296db3d57302bac94947be3df4caa.webp',
-      'https://img.cofynd.com/images/latest_images_2024/11a86a51c8171f2921bba5b2aec7ed7bb737a7fa.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fa8b96fe146049e4dfef34cea9c969a5bfad149a.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f03d5db9d932e677a8f41aa6d8c8e44f041fff54.webp'
+      '/images/lucknow/cd5e0e11baa8b4.webp',
+      '/images/lucknow/068da3a382e71b.webp',
+      '/images/lucknow/c02d90fefab98c.webp',
+      '/images/lucknow/967fa669d1bcd1.webp'
     ]
   },
   {
@@ -86,10 +86,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=16896229098215972244',
     images: [
-      'https://img.cofynd.com/images/original/aae106a40ed9803434d7b8fb0694d3e4327faa3d.jpg',
-      'https://img.cofynd.com/images/original/83ac9e01467d10a27063eb20b4e78fe9e75e4c67.jpg',
-      'https://img.cofynd.com/images/original/35a94dc1ec34bb2be66ca88c66972e3a7ccaf680.jpg',
-      'https://img.cofynd.com/images/original/82ad45f1b08e5c32379c536592343d72c98d6478.jpg'
+      '/images/lucknow/f377295177addd.webp',
+      '/images/lucknow/0a4ca7d7c63156.webp',
+      '/images/lucknow/4ccb769c8098b9.webp',
+      '/images/lucknow/7de850b31cc91b.webp'
     ]
   },
   // CHECK: Incuspaze's only Summit Building listing is 'Incuspaze - Rohtas Summit' — same Maps listing and photos as id 2 (possible duplicate card)
@@ -106,10 +106,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=13992632530940576967',
     images: [
-      'https://img.cofynd.com/images/original/f42993066142e6cdb696b6ea17b774f8221cad7d.jpg',
-      'https://img.cofynd.com/images/original/51d2b17ae316cfe09231c644e3cd5e15adc00a2c.jpg',
-      'https://img.cofynd.com/images/original/47fc7fc1629695d4f95657e0b991a482ca7b756b.jpg',
-      'https://img.cofynd.com/images/original/9a7eb652704ce944054694d773fe65ca7cb64d7f.jpg'
+      '/images/lucknow/945cd133805840.webp',
+      '/images/lucknow/82ebd76ff7f85b.webp',
+      '/images/lucknow/f8827d687722c5.webp',
+      '/images/lucknow/e1d5a22dc5b20b.webp'
     ]
   },
   {
@@ -125,10 +125,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps?q=26.911650,80.944694',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/79b71d35f3651ed2e79764a39b7f460c76293282.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2a2dce8a8a7c93094f605f22682a241692e66762.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fd31d829ce3b2f9af5095bdd88ea9be26d5fbc89.webp',
-      'https://img.cofynd.com/images/latest_images_2024/67a8b80731d59116c5d2e22f929ad9f268fab1d3.webp'
+      '/images/lucknow/733d92583d91b0.webp',
+      '/images/lucknow/2fce75b6d5c3ba.webp',
+      '/images/lucknow/3797904919307d.webp',
+      '/images/lucknow/8928d832b2a4d6.webp'
     ]
   },
   // CHECK: Maps listing 'Knovatik Coworking Space' shows 4.1 vs card 5.0 (card rating kept)
@@ -145,10 +145,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=10770233861675185758',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/54502005c741556bbee26d14643fca5f4757a2a7.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5c8437ca0bed375434e5e64cb5c4e32d20352898.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ed5e5918f69910bd4bbd0bec54b593faf952807b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8c02155a15c4970b435d4487e7750a8890998a38.webp'
+      '/images/lucknow/b9b474704ddff5.webp',
+      '/images/lucknow/0845a49367da97.webp',
+      '/images/lucknow/d22a612ddab385.webp',
+      '/images/lucknow/ee06b5de055154.webp'
     ]
   },
   {
@@ -164,10 +164,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps?q=26.853280,80.956511',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/4be556bc99b1156d7370d114e53dc25a6c64386c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/c9214838960e8a85c85d0f73229ce01e71079d78.webp',
-      'https://img.cofynd.com/images/latest_images_2024/386a5d9193fb9f5f522bb404f23c41e9c303ff00.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0fe16dcf8052357ffd0ee81d05fec897e92c9879.webp'
+      '/images/lucknow/f621736c66858b.webp',
+      '/images/lucknow/618eb37cd32300.webp',
+      '/images/lucknow/33385075731850.webp',
+      '/images/lucknow/79b2497a67bc89.webp'
     ]
   },
   {
@@ -183,10 +183,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=12926445779279199484',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/49f44262859f6b436a3eda8013a641403269e06d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/4e94f4f9314bd93d47572bf026e8ea9297bcf2b8.webp',
-      'https://img.cofynd.com/images/latest_images_2024/69b3ff672ce6e50c4782851299479a15817b7767.webp',
-      'https://img.cofynd.com/images/latest_images_2024/1da43c3759d5bb16e236c6ebebca92ccccf39d21.webp'
+      '/images/lucknow/8be985079712fd.webp',
+      '/images/lucknow/c2ab0ae6fc4f5d.webp',
+      '/images/lucknow/ec53fb67c5b72e.webp',
+      '/images/lucknow/3f2e61ee6ed425.webp'
     ]
   },
   // CHECK: price/period kept exactly as card shows ('₹∞ /') — looks like a missing price on your site
@@ -203,10 +203,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=2524525224176723102',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/7fb2ce3f4c852022fa8576c61ac662dd21077369.webp',
-      'https://img.cofynd.com/images/latest_images_2024/3a4aa1e64956c7ed5a5210857688976ef8164b11.webp',
-      'https://img.cofynd.com/images/latest_images_2024/7c49762b82adb5a0f2d907fc7ed0da3a2106131b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/3bd139ede377bb8baf67df92b150887307b69b09.webp'
+      '/images/lucknow/b376222ecd085f.webp',
+      '/images/lucknow/4a4f477b0a8dc0.webp',
+      '/images/lucknow/46c53c2f992987.webp',
+      '/images/lucknow/4e6520a9fb0cd1.webp'
     ]
   },
   {
@@ -222,10 +222,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=12800037632051235809',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/1e1812b004ccbb70e792fc7370a045dae0feb912.webp',
-      'https://img.cofynd.com/images/latest_images_2024/47c16390a89fb943bccc4f4d7c1aabbcfbbd1d80.webp',
-      'https://img.cofynd.com/images/latest_images_2024/71fcdeeddebaad6c4e177ec28ec618e205b1674d.webp',
-      'https://img.cofynd.com/images/latest_images_2024/bb90075b535d884b0c94552856ed343e6601bfd9.webp'
+      '/images/lucknow/6aa52ce1bf07a1.webp',
+      '/images/lucknow/2c1879be739455.webp',
+      '/images/lucknow/9a31fa98f9e0d8.webp',
+      '/images/lucknow/5dce515bafab4b.webp'
     ]
   },
   {
@@ -241,10 +241,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=16659749582013621256',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/259617e2cfb1b28ff9881379f2ce7335e85df49e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2b940532ac4fc086fbbca718e9432a1cd682049f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/59fa7194251299fe9c71cbce874c8151a1f5717f.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f82f8677d4f7b17254473b230fec0d6d45baf085.webp'
+      '/images/lucknow/6d67cd5d35a2de.webp',
+      '/images/lucknow/eb680961f7c109.webp',
+      '/images/lucknow/c0dfb692abf955.webp',
+      '/images/lucknow/9c4ff9cddbf204.webp'
     ]
   },
   {
@@ -260,10 +260,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=15425458077152932991',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/513a630318c49f5dab8dc811bcf202bbb550dc56.webp',
-      'https://img.cofynd.com/images/latest_images_2024/002e294ccbd2803d305b113808d4598833b8c7fc.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0c387b89def2d4d73af6bb903d727d16213627c0.webp',
-      'https://img.cofynd.com/images/latest_images_2024/3f0aa5ffab25983c049b121a063906639850d7eb.webp'
+      '/images/lucknow/f6a987deeeb196.webp',
+      '/images/lucknow/635854507bd375.webp',
+      '/images/lucknow/f4f2a4b545fd23.webp',
+      '/images/lucknow/4dc471eba364b6.webp'
     ]
   },
   {
@@ -279,10 +279,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=6104388721701487576',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/4d9aa95e1b3e83e7e836cb903aea4a60b2f3beb2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/86bf22fafd612ded2cf7f93aef07ab10f1a55a60.webp',
-      'https://img.cofynd.com/images/latest_images_2024/ed358fef7f611f861f40ba3403e9bccffc87c5ac.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fd3f0bd98ec5fda7541ec5bf0e2a41c335a1774d.webp'
+      '/images/lucknow/39211a3cecc0e4.webp',
+      '/images/lucknow/93a1262e6e6021.webp',
+      '/images/lucknow/c283557aba434c.webp',
+      '/images/lucknow/df9d2f3b0cd2e7.webp'
     ]
   },
   {
@@ -298,10 +298,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=7095761864028767937',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/aac610f16e36abd737598dadfa948ddab7643ead.webp',
-      'https://img.cofynd.com/images/latest_images_2024/95ba38937e905ccc1b67dab6d09af1d9484ec80e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/8d13f15e404a8c41339808d9d7c5d2587b1374e7.webp',
-      'https://img.cofynd.com/images/latest_images_2024/1bbb569fa95e557facfe9025ad3db688c7c77dd3.webp'
+      '/images/lucknow/da1a76ae3a60b4.webp',
+      '/images/lucknow/10837aa9794384.webp',
+      '/images/lucknow/860736db0dd71f.webp',
+      '/images/lucknow/b2ec7025ee19a4.webp'
     ]
   },
   {
@@ -317,10 +317,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=16239298187310230355',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/c0b05f143e09e964f9aa50ff00d9699463185bf8.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f990cb05ccfad3bbd0340f34d0a5309eb945e421.webp',
-      'https://img.cofynd.com/images/latest_images_2024/245f153beed4ef004ee75ad0c0f2e33caecab252.webp',
-      'https://img.cofynd.com/images/latest_images_2024/04a99c48277357a4c7dc79eb1fedbdc5b3437498.webp'
+      '/images/lucknow/80ed5983d26111.webp',
+      '/images/lucknow/c69f9468d873b5.webp',
+      '/images/lucknow/f774bb99af8960.webp',
+      '/images/lucknow/b34a95b5b8e805.webp'
     ]
   },
   {
@@ -336,10 +336,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=12603718058566775542',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/9df0d681a30c4f0286f930d4134a9c5049c3879e.webp',
-      'https://img.cofynd.com/images/latest_images_2024/468f5419fd7d1ace13d1f4ac4fb460411a754acd.webp',
-      'https://img.cofynd.com/images/latest_images_2024/671a11381c302b83fd3f00f52ac7cf3f9ff3d987.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f30cff41680b9651b42f40b05c0d0f2331d99def.webp'
+      '/images/lucknow/2c3ac8e6abb7e8.webp',
+      '/images/lucknow/ed942dc4cc3d67.webp',
+      '/images/lucknow/4fbe30ebd2cd04.webp',
+      '/images/lucknow/be35ef9f8d584b.webp'
     ]
   },
   // CHECK: Maps listing isn't categorised as coworking and has no photos (Street View only); images are from Cofynd
@@ -356,10 +356,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=7093311503537046284',
     images: [
-      'https://img.cofynd.com/images/original/fbe3bec67fc941eb2f6c158336a0b84f1183e326.jpg',
-      'https://img.cofynd.com/images/original/73ef2a671804d2efb13c36307903b7ed5cd83f28.jpg',
-      'https://img.cofynd.com/images/original/229238547c02d0d488c3ee3aac8630a5872ba6db.jpg',
-      'https://img.cofynd.com/images/original/4eb7f60b5a8695d8b9c7c7881c1ffdc70fcf1433.jpg'
+      '/images/lucknow/77a89beb541b66.webp',
+      '/images/lucknow/35b0a160cd3317.webp',
+      '/images/lucknow/8bc29bf82cd4a0.webp',
+      '/images/lucknow/5db57ce952b15e.webp'
     ]
   },
   {
@@ -375,10 +375,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps?q=26.922111,80.965084',
     images: [
-      'https://img.cofynd.com/images/original/0f7cc3d618b323753bcd199b0a3aa0c95a1d752b.jpg',
-      'https://img.cofynd.com/images/original/0c188ffd77e1b0d7a4e3f15367c05eaae58a72c0.jpg',
-      'https://img.cofynd.com/images/original/f11b8a892a6767e9552830ebc19860777bae3fc7.jpg',
-      'https://img.cofynd.com/images/original/3e1e936db498d90c11e7ff938091da3e95393f70.jpg'
+      '/images/lucknow/6b5e15216e23bf.webp',
+      '/images/lucknow/9738bacf776af2.webp',
+      '/images/lucknow/7ba74aa50b2cd9.webp',
+      '/images/lucknow/69229da8389805.webp'
     ]
   },
   {
@@ -394,10 +394,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps?q=26.851329,80.983564',
     images: [
-      'https://img.cofynd.com/images/original/d788746be76e93271c9d61a19b63989565cda0dd.jpg',
-      'https://img.cofynd.com/images/original/4325f2e2cf667eaf727bc528633e9549c1a32306.jpg',
-      'https://img.cofynd.com/images/original/74eacb57f278b3b6daacc020120c8548db52789a.jpg',
-      'https://img.cofynd.com/images/original/149f94364111c3aa599fe5a15e7db25da2475d89.jpg'
+      '/images/lucknow/eff6d2ee9ef9da.webp',
+      '/images/lucknow/81b85b02fd1ae4.webp',
+      '/images/lucknow/d79b421604f278.webp',
+      '/images/lucknow/f43749b57e5683.webp'
     ]
   },
   // CHECK: Maps listing 'Neohub - Levana - Co-Working Spaces'; a second NeoHub Cyber Heights listing exists, and a recent review says this location closed
@@ -414,10 +414,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=6891141167012323112',
     images: [
-      'https://img.cofynd.com/images/original/9f25d4ca799307bbc7e79d2cded2e975b40dc61a.jpg',
-      'https://img.cofynd.com/images/original/a387531f1fcf199eda9a3359d3c9a10403d3c430.jpg',
-      'https://img.cofynd.com/images/original/8d71373ea115f5285e95dce045dce589294f7102.jpg',
-      'https://img.cofynd.com/images/original/5ed69c525bae440a632b68b667022834e581d9df.jpg'
+      '/images/lucknow/2104559cd37515.webp',
+      '/images/lucknow/c97da4f4346ce8.webp',
+      '/images/lucknow/a17a9523a51e87.webp',
+      '/images/lucknow/51915b8818a10f.webp'
     ]
   },
   {
@@ -433,10 +433,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=6710352506596890844',
     images: [
-      'https://img.cofynd.com/images/original/6a90607a509afae3f8872f0d122f33acded01d8c.jpg',
-      'https://img.cofynd.com/images/original/fb6aff691f1acf783e4fd494db69d7f00df22173.jpg',
-      'https://img.cofynd.com/images/original/e98f00cbe3ac12dddff70b30ce12b61397d6f2c9.jpg',
-      'https://img.cofynd.com/images/original/b44dbce9fc79cdb212b2ff14f82abdf23c3997c7.jpg'
+      '/images/lucknow/4ad7b0d7cba11b.webp',
+      '/images/lucknow/08f7a01ff5d9a6.webp',
+      '/images/lucknow/08d3160183b79b.webp',
+      '/images/lucknow/211efc3f3ea008.webp'
     ]
   },
   {
@@ -452,10 +452,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=10768808879565453308',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/3c9728c44a03353bbb7cbf6bd33b5513bfd1ad02.webp',
-      'https://img.cofynd.com/images/latest_images_2024/6a751da32e54e97d3642abb94f3a5c067cb31b88.webp',
-      'https://img.cofynd.com/images/latest_images_2024/606ee08db22e39516d5b7f398b30343bad1f8324.webp',
-      'https://img.cofynd.com/images/latest_images_2024/f5c23c3431fd078e58c7ab047396b7174bd52cec.webp'
+      '/images/lucknow/86cb5e93b51e08.webp',
+      '/images/lucknow/106e19fe9a82c4.webp',
+      '/images/lucknow/7e562c9563b3a9.webp',
+      '/images/lucknow/4ef545ed4cf04d.webp'
     ]
   },
   // Gomti Nagar branch — separate listing from the Hazratganj branch (id 10)
@@ -472,10 +472,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=13140610684463150963',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/6ecdb8c848e2dc7a725d8214bf13d115d4ac87bb.webp',
-      'https://img.cofynd.com/images/latest_images_2024/207b5efbe28d3345dccdc4de18bc11511425ff15.webp',
-      'https://img.cofynd.com/images/latest_images_2024/fc309ecd32a84419e954c4361045306c2c97b295.webp',
-      'https://img.cofynd.com/images/latest_images_2024/917241e788bc0fc744d33cf6c738c2fe545b1be9.webp'
+      '/images/lucknow/29dadff790d226.webp',
+      '/images/lucknow/2954872804f81d.webp',
+      '/images/lucknow/845607a8486f7b.webp',
+      '/images/lucknow/feacd50cdbeffe.webp'
     ]
   },
   {
@@ -491,10 +491,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=2421043184693087851',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/514a1fec25119c3b03d9504e2d16a047fe598d41.webp',
-      'https://img.cofynd.com/images/latest_images_2024/440a404f05c341856c15708a2f4deaf8d35fb9cc.webp',
-      'https://img.cofynd.com/images/latest_images_2024/a397a17565c7f869b67c2407968bf4a9a2464384.webp',
-      'https://img.cofynd.com/images/latest_images_2024/b3a60a067f4571d8e7ccd6dd2e062ea447139a51.webp'
+      '/images/lucknow/4b169882d5097a.webp',
+      '/images/lucknow/7af777d5853634.webp',
+      '/images/lucknow/275cf35e9bf681.webp',
+      '/images/lucknow/f0a2eed6684240.webp'
     ]
   },
   {
@@ -510,10 +510,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=11452483427697945889',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/02b0f4c994d98af3895850b7c3827dc33041ce16.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2f8b53d2b04890260e3d56b7803e0e8cb11845c2.webp',
-      'https://img.cofynd.com/images/latest_images_2024/0f38ed6ca475596233c609e2b1484f2ae97ccf54.webp',
-      'https://img.cofynd.com/images/latest_images_2024/229327c496cf25abaa28378f5098f5e03ee18407.webp'
+      '/images/lucknow/764556b26b0847.webp',
+      '/images/lucknow/dfd7237025b96b.webp',
+      '/images/lucknow/7062a8fb306f92.webp',
+      '/images/lucknow/87fcf048220c63.webp'
     ]
   },
   {
@@ -529,10 +529,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=12870695672317808092',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/299f62030213e982954621582dbb5cd6b5b4b5e1.webp',
-      'https://img.cofynd.com/images/latest_images_2024/805e14bf1fca7db4466d452b4c54999cd5ed8c1b.webp',
-      'https://img.cofynd.com/images/latest_images_2024/2b16ff7797a20d3b4286f76363a0411e15b245d5.webp',
-      'https://img.cofynd.com/images/latest_images_2024/5f059a198d708e21b9ac5f2a07e3ddafd031925e.webp'
+      '/images/lucknow/9b42e825610801.webp',
+      '/images/lucknow/5a02ef2958c75d.webp',
+      '/images/lucknow/f815182f424ed8.webp',
+      '/images/lucknow/08d8f9f26b12ed.webp'
     ]
   },
   {
@@ -548,10 +548,10 @@ export const lucknowSpaces = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=8199006420060542034',
     images: [
-      'https://img.cofynd.com/images/latest_images_2024/baf514b1f3fb29f14f66233a82d063b73de80c07.webp',
-      'https://img.cofynd.com/images/latest_images_2024/bfc6ba631ceb45372ccecc08634918ebaa0d124c.webp',
-      'https://img.cofynd.com/images/latest_images_2024/40ce77b5ce7175b7620b30bba6f047da3fa83a82.webp',
-      'https://img.cofynd.com/images/latest_images_2024/222deb55d9909f19ce89c8952d4d4f312cf5e332.webp'
+      '/images/lucknow/e6cbfc4409ebd1.webp',
+      '/images/lucknow/7f038c8fad5c0e.webp',
+      '/images/lucknow/f2e2746e9a9022.webp',
+      '/images/lucknow/47457c4908ce25.webp'
     ]
   }
 ];
@@ -564,13 +564,13 @@ export const getLucknowOfficeSlug = (space) => officePath(allLucknowOfficeCards,
 // Placeholder tiles (shared CoFynd stock images) - swap for Lucknow-specific photos when available.
 // Only areas that have at least one listed space.
 const sampleLocationImages = {
-  'Gomti Nagar': 'https://img.cofynd.com/images/latest_images_2024/b51cfb296e1d87a35723c9d4a3b957be96ea73cd.webp',
-  'Hazratganj': 'https://img.cofynd.com/images/latest_images_2024/a36d09bad7175ca9643ad8e88f77462bd8ec36e1.webp',
-  'Indira Nagar': 'https://img.cofynd.com/images/latest_images_2024/323979251e5458d1485f20d1ff9fcc33b230dfb8.webp',
-  'Vibhuti Khand': 'https://img.cofynd.com/images/latest_images_2024/d72385e6df621c44142ed89e03ee20dd32220d9d.webp',
-  'Butler Colony': 'https://img.cofynd.com/images/latest_images_2024/1288e19a7b909ea9ebbe71a2fa95c50736afc7c7.webp',
-  'Sector 5E': 'https://img.cofynd.com/images/latest_images_2024/ad7fa46d9bdb766ddb3da837e007525c9d1a0a11.webp',
-  'Gopal Nagar': 'https://img.cofynd.com/images/latest_images_2024/d0477af6807946ce717972841b30b7b5613cdfb9.webp'
+  'Gomti Nagar': '/images/bangalore/2ae1f5dc426921.webp',
+  'Hazratganj': '/images/bangalore/0b593da45a0ec7.webp',
+  'Indira Nagar': '/images/bangalore/f94af735ba9cd1.webp',
+  'Vibhuti Khand': '/images/bangalore/5c93620676e961.webp',
+  'Butler Colony': '/images/bangalore/a9f636568db97a.webp',
+  'Sector 5E': '/images/bangalore/6d01593a30e2da.webp',
+  'Gopal Nagar': '/images/bangalore/873f9ab731b8ab.webp'
 };
 
 export const topLucknowCoworkingLocations = Object.entries(sampleLocationImages).map(([name, image]) => ({
@@ -585,7 +585,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across Lucknow',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -597,14 +597,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 export const SPACES_PER_PAGE = 32;

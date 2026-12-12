@@ -36,9 +36,9 @@ export const patnaSpaces = [
     priceNote: 'Per desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://www.mybranch.co.in/office/office_images/patna_rep.webp',
-      'https://www.mybranch.co.in/office/office_images/patna_cw.webp',
-      'https://www.mybranch.co.in/office/office_images/patna_cw_2.webp'
+      '/images/patna/a3a4a40d17997a.webp',
+      '/images/patna/2a5ccd95e24581.webp',
+      '/images/patna/1a219842f08427.webp'
     ]
   },
   {
@@ -60,9 +60,9 @@ export const patnaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/de9f840d1d1d9b716c642329b121a140_4oDC8-NeH.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/032dfc2816e02485c15c3e0063cb9b8f_t57AcTRZT.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/6626582f813ed4da2d6c3316b0073e7a_RwauhwLhN.jpg'
+      '/images/patna/1c2ee0a72cf132.webp',
+      '/images/patna/c911f02a80d791.webp',
+      '/images/patna/ea4db70b97bee9.webp'
     ]
   },
   {
@@ -84,8 +84,8 @@ export const patnaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1675069704/vv5myantmvavlgxtiquu.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1675069727/n4lip6anchmt57vhmdhu.webp'
+      '/images/patna/21eb49030cdcd6.webp',
+      '/images/patna/e5fa88d9d67c7a.webp'
     ]
   },
   {
@@ -107,9 +107,9 @@ export const patnaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1677060168/hewoqe3yz87en0dukmns.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1556022045/lsv9tsvtmx1ez6ctvax2.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1677060304/xmdu8hsgzclqwbbrfuq2.webp'
+      '/images/patna/33705081ea6643.webp',
+      '/images/patna/d0f063ce86d14e.webp',
+      '/images/patna/e1486c5ecb9741.webp'
     ]
   },
   {
@@ -130,8 +130,8 @@ export const patnaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1632205200/lqeutpgou2y446euseup.png',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1677060712/fsxfpatlcsqek5bnlltv.webp'
+      '/images/patna/76e7e411507c17.webp',
+      '/images/patna/52f2f7066d85c1.webp'
     ]
   },
   {
@@ -153,8 +153,8 @@ export const patnaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1675071672/tnw7rkjxzwwoc6p6bh69.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1675071701/i7anokmjhfvohn5k52cu.webp'
+      '/images/patna/80ea836d7144b3.webp',
+      '/images/patna/4d6432472e5390.webp'
     ]
   },
   {
@@ -176,9 +176,9 @@ export const patnaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/d2177f33ba0a227b4e93aac00bcf2b49_tjPlDKWua.JPG',
-      'https://ik.imagekit.io/qdesq/qdesq/aab61747ebcf7ffa11dd39187a5ff05d_KxEHRY79-.jpeg',
-      'https://ik.imagekit.io/qdesq/qdesq/dc815ebd414ae4b9ff02defeffda15d1_PXXGAQsfW.jpg'
+      '/images/patna/b48c4733865e16.webp',
+      '/images/patna/a9609accc0bab6.webp',
+      '/images/patna/87935ffd2c2c47.webp'
     ]
   },
   {
@@ -200,9 +200,9 @@ export const patnaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1579248318/lxg2yvn8zwibffgwfegq.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1579248935/zgvxq7vfu1xsrwxh64ss.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1579248934/vqfsfwudsichkg32gjax.webp'
+      '/images/patna/5d56c0220b7757.webp',
+      '/images/patna/c99be26e0750f5.webp',
+      '/images/patna/bfaf497ce86c42.webp'
     ]
   },
   {
@@ -223,9 +223,9 @@ export const patnaSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1677060967/e3i2guvzdgkfl9wvtmsz.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1677060933/jtt3i7el88kavbdmh86q.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1677060933/ufbj4cvtzr1c9ezs6bse.webp'
+      '/images/patna/a07ac7bff3b5a0.webp',
+      '/images/patna/c99be40b8d4193.webp',
+      '/images/patna/b3db0309b0916e.webp'
     ]
   },
   {
@@ -245,9 +245,9 @@ export const patnaSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2021-03-02-1-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2021-03-02-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2021-03-17-min.jpg'
+      '/images/patna/50562a5dd9cc07.webp',
+      '/images/patna/5b01729b0f6c20.webp',
+      '/images/patna/00d3473e4bd062.webp'
     ]
   },
   {
@@ -268,9 +268,9 @@ export const patnaSpaces = [
     priceNote: 'Per desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FDedicated%2520Desks_1752339397567%3Falt%3Dmedia%26token%3D92ebbd01-b8c7-4b34-bcce-aae0ffd6b23b.webp?alt=media&token=151c4f6f-72b1-41df-aa5d-55b078ed9f57',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FDedicated%2520Desks_1752339410705%3Falt%3Dmedia%26token%3Daeea0108-d9ca-4933-a777-35adf68653e5.webp?alt=media&token=11e07ae4-d8ae-46fb-8b68-550105f6e10c',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FDedicated%2520Desks_1752339403850%3Falt%3Dmedia%26token%3D12578572-4f47-49b1-be40-778d623eb75b.webp?alt=media&token=75e165b1-d472-404c-b523-dad80eeb0a07'
+      '/images/patna/3232aba231f488.webp',
+      '/images/patna/75d0089738d7d2.webp',
+      '/images/patna/74f99054662c93.webp'
     ]
   },
   {
@@ -291,9 +291,9 @@ export const patnaSpaces = [
     priceNote: 'Open desk, GoFloaters listing',
     ctaText: 'Get Quote',
     images: [
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Seats_1660139029859%3Falt%3Dmedia%26token%3D447625b7-e0d1-4681-b5b3-6de0fdeb7aeb.webp?alt=media&token=0bd17745-7a22-4801-8fb8-777eb7a549c9',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Seats_1660139045572%3Falt%3Dmedia%26token%3D62e61768-70a0-49f8-a233-80f5e37ba41b.webp?alt=media&token=d5afacff-dbb6-48a8-988b-1a059642cfa9',
-      'https://cdn.app.gofloaters.com/.%2Fimages%252FOpen%2520Seats_1660139054133%3Falt%3Dmedia%26token%3D995e4749-0ad6-4048-9b09-a57c3004c35c.webp?alt=media&token=0a07aea9-0878-4ac9-bb61-5a843eb397e3'
+      '/images/patna/4f2dafd1c5c259.webp',
+      '/images/patna/585376da9c11d6.webp',
+      '/images/patna/cf2af52aac734a.webp'
     ]
   }
 ];
@@ -319,7 +319,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -331,14 +331,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

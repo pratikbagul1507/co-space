@@ -26,10 +26,10 @@ export const jalandharSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://www.mybranch.co.in/office/office_images/jalandhar_cw.webp',
-      'https://www.mybranch.co.in/office/office_images/jalandhar_mr.webp',
-      'https://www.mybranch.co.in/office/office_images/jalandhar_caf.webp',
-      'https://www.mybranch.co.in/office/office_images/jalandhar_rep.webp'
+      '/images/jalandhar/1ca4471a38552c.webp',
+      '/images/jalandhar/50d84c9786b43f.webp',
+      '/images/jalandhar/8d9742075e4634.webp',
+      '/images/jalandhar/a531009b8d42f6.webp'
     ]
   },
   {
@@ -51,10 +51,10 @@ export const jalandharSpaces = [
     priceNote: 'Per desk, Qdesq listing',
     ctaText: 'Get Quote',
     images: [
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1625128319/wd4vkfqj964gxepdnvxu.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1625128368/krzyy2rxz7h3kps5dnnn.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1625128432/y4fa2y8xclotlayecacm.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1625128493/tpvfddzxcwrt2gdcuo9r.webp'
+      '/images/jalandhar/de3edc07dabdfd.webp',
+      '/images/jalandhar/fc07f9680a08cd.webp',
+      '/images/jalandhar/8a630eaa3e84d9.webp',
+      '/images/jalandhar/4b2029a60e28de.webp'
     ]
   },
   {
@@ -75,10 +75,10 @@ export const jalandharSpaces = [
     priceNote: 'Coworkingers listing',
     ctaText: 'Get Quote',
     images: [
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-07-13-1-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-07-13-2-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-07-13-3-min.jpg',
-      'https://coworkingers.com/wp-content/uploads/2023/08/2023-07-13-min.jpg'
+      '/images/jalandhar/3de0f0cf50e553.webp',
+      '/images/jalandhar/3f0b40be385207.webp',
+      '/images/jalandhar/226f69ba1eb3a5.webp',
+      '/images/jalandhar/12b7ba2dfc706b.webp'
     ]
   }
 ];
@@ -104,7 +104,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -116,14 +116,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

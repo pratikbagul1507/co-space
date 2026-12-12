@@ -23,13 +23,7 @@ export const ayodhyaSpaces = [
     priceNote: 'Per desk, Office Hub listing (1–16 desks available)',
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=3170817257395596178',
-    images: [
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLdJET8rqunB4vNhP9wPFj-HNlVQIh3-E0t4rw75EnLcfmlQWM6gb1_JPC-p-99Rtiz4lSLbolLwYRRu0Fqh7EC9NQwLKUh6_UdVvT5yO2QN2uO95HrHaG5DuMDow3s7Ew7InPEhYg=s4800-w800-h600',
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLfa5hT0NqgHeMUlf2Br3xWg5fgBgNjSxwkUKa1qUQ3IhibYCsNJb7RQ2UPpO5-zXHq3djgRLic3HEcTNonFw9Sh_nhFcc-fyXRgwtBtM413NghVcaJ8SE8wajxAUyASrUsTqTOi7w=s4800-w800-h600',
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLe2S93UkdMGO1m6HPGvFfluKScMm7F9k-X1sEcOxxP2BK5cXFN0FHig6bHd8wyxXokWMp3w4HEvCrdFfzUTKqOX9DvHY0EwMd8o9b0O8P5igR-b0kD6LU3OzhGozDGut9hQDhJ6Wg=s4800-w800-h600',
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLfOUDZf4hl80MM8Xza34ILTTpXnbVtAjPN3qX6EXeEII-0dNDLCphaVG65ycRVP9tyix1uikUUsRLdl1zHBpeSBRFysZuBFib6Jriu_26esbHYHY4SxkWc2T-DUn5kvjIUCBhgw=s4800-w800-h600',
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLfhAJM1Wfh_SAqtxsVs8fowI9RYNXzHfXM4bHZq8fkkQKpQjPb_C__d1ga6dMAN-CN6rag5Iaqq7kP7DiqGOy_Btv1mLdWQ3HfVMIKgfhhxL3GK7FBMzTTmYd-y2fFig19jZ20e3g=s4800-w800-h600'
-    ]
+    images: ['/images/placeholder.svg']
   },
   {
     // Low confidence: only 1 review, no phone or hours listed — verify before publishing.
@@ -48,9 +42,7 @@ export const ayodhyaSpaces = [
     priceFormatted: 'Price on request',
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=7538111381281412080',
-    images: [
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLeujwjo2bXigSnhBeJjoHCfHDJ1t1PYHz-MDuIDYWSNonrYR6fCuMTj0teE6zeVj9FEzmZqAomPs9X-gToNde1549ZJ8J_sGHW7oXNhf-7NC1nozQkvL61H_0eIt9LE6yGDMaSxWZHGI_hb=s4800-w800-h600'
-    ]
+    images: ['/images/placeholder.svg']
   }
 ];
 
@@ -75,7 +67,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -87,14 +79,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

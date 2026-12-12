@@ -24,11 +24,8 @@ export const agartalaSpaces = [
     ctaText: 'Get Quote',
     website: 'https://www.mybranch.co.in/coworking-space-in-agartala-madhyapara',
     images: [
-      'https://www.mybranch.co.in/office/office_images/1765266096_3_11zon.webp',
-      'https://www.mybranch.co.in/office/office_images/1765266096_4_11zon.webp',
-      'https://www.mybranch.co.in/office/office_images/1765266096_2_11zon.webp',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1672656249/jwqlqwiyystcf3odvdqx.jpg',
-      'https://qdesq.imagekit.io/image/upload/tr=w-782,h-408,cm-pad_resize,bg-F3F3F3/v1672656249/tb6m22s1n6crld6ga5ms.jpg'
+      '/images/agartala/e81b3445a653c6.webp',
+      '/images/agartala/70f52cb340707f.webp'
     ]
   },
   {
@@ -48,9 +45,9 @@ export const agartalaSpaces = [
     cabinPrice: null,
     ctaText: 'Get Quote',
     images: [
-      'https://ik.imagekit.io/qdesq/qdesq/77d0687c5ec120f37be0a72a3b51640f_n_NiNwRAv.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/330a99fb5f60da2497291774d68098e8_P2Q1QcVsn.jpg',
-      'https://ik.imagekit.io/qdesq/qdesq/684713b4f676cc5b1737a6ff638b4454_tIHTNj6oEb.jpg'
+      '/images/agartala/7b23d31e960119.webp',
+      '/images/agartala/3797684c39c834.webp',
+      '/images/agartala/e8987f0c91832e.webp'
     ]
   }
 ];
@@ -76,7 +73,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -88,14 +85,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

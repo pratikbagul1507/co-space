@@ -19,13 +19,7 @@ export const ahmednagarSpaces = [
     priceFormatted: 'Price on request',
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://maps.google.com/?cid=7109497752792594117',
-    images: [
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLfXovkH9dB_G2eFvPu4_xGTyNHNMwb8foRV_P_wzvFbbl3WRhiLzRVO0xXXwhsvxS-7lIc6W8pEA42HVGaVeRh9N9u9ffFTV4tDdd5SYSTEoRwDdmV3txy52_miC2My1z-S8IY0Fq-gfK1v=s4800-w800-h600',
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLdWRrYrRAjStMt04li5zwim_yMK2kf438dw7G-nk7iyCDLILM2yBXB39EORTG3N21aDlNZUvOwl9P_dwh6oGLoCzVfNLB-23-DsAuUhbIHytCGC6_zo7MebvqF3SDPCLh6zPFQpEYOCQVeh=s4800-w800-h600',
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLdDAysCTyu3kuZdQ6ARH7wVhmqdf90Q08sRabeClPbk0FGX_CAr4RVwnrmor38XRwKeVLXKZk59YJGaMRltGNYXsAFNSHftR-SAaxdCs-GZw-pd4mQOHM1E4wOmDJGvb32t3-8pYlCTjzcw=s4800-w800-h600',
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLcEJJtSfYX5SkoN7jNy3MDtTA7S3qRfRKnRPttxtL8reP3LUpVNdrzE0-kPoDS3T7B99swdR9n_MiM8txVI3dVzeFgAyjgCTcMPZY1fIWCaPOn3sPwWmIWs3ci6TkkZs7Zo4X4ne1zvyf3k=s4800-w800-h600',
-      'https://lh3.googleusercontent.com/grass-cs/AABkmLfnhzmXy54KND8QN7e5jhnCkGbLdM5gx9_q5Q8tsUIQ8ZDfT9fch41yUVYe5OED6HxIfMlivohmsdO8PEcP6w7_nmpsgpYl2l3lwAM64kN5PDguKcZ3NvF1-VMR-Wv_xZb0GAS06rUF450=s4800-w800-h600'
-    ]
+    images: ['/images/placeholder.svg']
   }
 ];
 
@@ -50,7 +44,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -62,14 +56,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================

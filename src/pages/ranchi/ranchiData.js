@@ -4,7 +4,7 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // Spaces with no published price show "Price on request". BlueOffice Workspace and Paragon Finance Campus have no photos yet,
 // so they use the placeholder image below until real ones are added.
 
-export const ranchiFallbackImage = 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80';
+export const ranchiFallbackImage = '/images/components/99a9b342837750.webp';
 
 export const ranchiCoworking = [
   {
@@ -20,8 +20,8 @@ export const ranchiCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJt1E2-d3h9DkRIL_v5O4UFbc',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SUpmMhcsNTo9nye9B2B_eeA8K7n-lvjrMpbrnPqHy-tLiaBfmaD29rKKVC8a0yzXWiHVS883de-kJ6VdJtJU9jr_tj-L5RIFEzZ3D1SdrBw9fuihFShGdz4Isx9dy1fi9Ao_3l=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SYqfBIn7uFYQrTnhtmasDXKCvV1D2ZwTLMqHByRNCYK_Pcz87kwvn8Tp2whHK9jnesM5mai1H7jvIVQ1tFMb2PXyO70ilXqpCSPyeFNtgVZr7eyWyAR5xoNiyWgd9AlAjbwrNb6w=w1200-h675-k-no'
+      '/images/ranchi/f2831350661029.webp',
+      '/images/ranchi/634539d821f785.webp'
     ]
   },
   {
@@ -37,8 +37,8 @@ export const ranchiCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJO5i9RtLj9DkRJ_4-BOeWM6Y',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RKFITsnLhsYhMbtvTlvvBu6yhUumNZYsyLC_QqQUUkSXYPsEKKlMZJAFsCAfBtpQDMSTD2TQZo7IRiOI9J5S_-7XlDMyeBa3nDww9ZHWSPuPvXw3fHJ7-FqEu-2emUkswzqUYPY7T-5siG=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TFbTBkbztNHdYhbvLwCBrXi1Qff9t1NMXPFiAgwkgT1tRHgqyGxRnJ2r0R7iWkRIHFZBFbznynoQgCsaSxxP5C5PyXmGnD6hltqOhHqAuB-zMP7DE2mXOqm-oymmZgFQFH_TTxDC7O_vQv=w1200-h675-k-no'
+      '/images/ranchi/f307bae409b761.webp',
+      '/images/ranchi/cd35de731a1490.webp'
     ]
   },
   {
@@ -54,8 +54,8 @@ export const ranchiCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJb1RnFa3h9DkR3GoSKNPdIRw',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S9p_kEXMFgEXW0xNjWyz14RbcfqolXSeAuXMTutEVkHpRwo0g4tar7cXhcq8CPQ_K01I3RCj3TnvpHkKZmCSmz9qEQLcx4yxjBGQs-rZZGQsw1iinHM-9HKv3QKbG4NA=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RM20mPzRGfeXxl8pa6AglB8rb0n8PzfISWQ3KZUOHG1l8ni2Nav47fOCgZbv6qlVYvDH6e27marZCnrYO8z6I6hCNKejnWAxqH4TrfxOZidbnk_Bed-JBm0B59GL8HWynB9Ico=w1200-h675-k-no'
+      '/images/ranchi/3baf92492fd23f.webp',
+      '/images/ranchi/af7c313c2eb926.webp'
     ]
   },
   {
@@ -71,9 +71,9 @@ export const ranchiCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJoUDhNXjh9DkR3XJnWSRiYg4',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QXdjFwhsyPpBssbOBpJZloYMh5Y6UlEpnComUN692MyJZSFnT_Mp_BKWV1fDszG_66DIEN8evqd44No7nxqxAWrKXc934aBcR_c1fJ32HUuWBlBSMSuet_csVfEEOYFkrgY6kp7w=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9STIxl5MFUk_fuReyixYReBy7-QSJoDLsEg00vqZ-Fe2WbHgCJTCg_f4Oxp4rG648nuBXAPd4UrZ6j6iXzkKkEzMpbuwLhhivAz3M2_nARXsJslQYQsQ6vwuC_keW7ROa1J0g7a=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RJLd0lVPAJ6IFG6uWqy5ju8wbo5yTQy_0MJ_rJpBEq46VX1t4lHIwiv2yHSvoMuKsoWaMSjrM3bPE0AmuxjcTNKBII_yCE_4VGUgHzD4dnDa_eQR2KhghnTKAkxdSYmOgLAKxp4g=w1200-h675-k-no'
+      '/images/ranchi/6ab10deadd10f4.webp',
+      '/images/ranchi/dffc013810b341.webp',
+      '/images/ranchi/8bef96eb4d4f5e.webp'
     ]
   },
   {
@@ -102,9 +102,8 @@ export const ranchiCoworking = [
     priceFormatted: '₹5,500 / Month',
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJl7cflXPh9DkRFuqiyBZo7Yc',
-    images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tfcy7onBPztDYDctmv09LtIZ7pdfZXpRKvlscbk-Ps1WtEWLT8V5LURPvjc9nXh4fmtHZ8uMSJzvoZOO9aXKKUCmoryFju1IUwuTPyMAuQCZxWd6TuB365fWMSSZZ_vWNMBXyEjA=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXbken4r7--hYukMcWMU-7z9JFfOauHAvbzp3u4B5ZyjU2OvtUeRjK2RZKweASUK40CdJoPa34owO4UxJWJtHHv0SfDYmWHwvKzWTV3MU3hcLZQomjE95XpjBZ-k2w9rcMxt9n=w1200-h675-k-no'
+    images: [
+      '/images/ranchi/6ffd100505b902.webp'
     ]
   },
   {
@@ -120,9 +119,9 @@ export const ranchiCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJs9o2WEHh9DkRcr1TIhlTd_k',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R8xr5lwRmpDmldmyUWqoGEeY2GScwQWWZCOzLdlgGg7zZvRpuEJOqIc78jukSUkLsIqeriG_OUcSwymhU__jIbrZAOUYyS4Drf0vZkfxABc5wm7X980BsjC8A2pIfdkR-oy_0e3SxfoNC-=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RfHMwfEKSqr7onYD16Rid1-nPEQNwKbq9ClRTJIYWd6IFiPJrJHZ098ouyImKrFKG7pVC5kT9HS9yaSX1WN_qob4xz2iIBQBm_hXtOdpYybenYb1Zu3dtW2fD6lNp1Pa8_vTlUTc1yd9Q=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TqJeIdP4vZGAZPFRNugxDRhp151WApAtZKher8WRVS6SSNuwmG53LdBWab7Xp6LZY1KAGy6vRDtdyPc7QoFfa-k4L-kKcC69Xk1Pxwc0KGSiTioY_78HnVpW9hBg-P_mybAm96s7_UNwY=w1200-h675-k-no'
+      '/images/ranchi/3676353859e597.webp',
+      '/images/ranchi/78092d2a187bec.webp',
+      '/images/ranchi/e01e9a91add0d7.webp'
     ]
   },
   {
@@ -138,9 +137,9 @@ export const ranchiCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJc6asPevh9DkRF_LzKNwGSNQ',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rgrev5PnTHzJZ0fmCOFreyV1yVj1lbFMdmsSOlQwIpCxiY2LOOMBv5bGWYFSemsKDAq_qJz-0p4wv-U2Arfzp1bsCJPh3ybeI0fPhPTrCyUVR-hfQ5zRkWbnTHoYDyWgBTLVDEWA=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SrcJ44yHclP6wHMxE1P3q1p-VGZoWGH0ljVHiyhomKptGZf4TQ-MvZfabepY0Ou2Tw3fnis9aQPspX8b6tPPKubSIGxacEmwcEGaGGnwNH_WsE0Ce-LjksxB7vYBhiyHOzKALG56irOEpU=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TRgx_jkgbkI-CyoUNsWrqBQz0-pgopCLeK0pUL7NE1HZ4Guq2zGuEDR8E7XQwIE4t4KnXm0N8j7cyoZ0TH_UgcSicPe-wQvodjF08CjfBWYEXDZtHlKLvCFPU1CVUfOg0J-HTLgRUr4as6=w1200-h675-k-no'
+      '/images/ranchi/034b3c062d38bc.webp',
+      '/images/ranchi/a18278879c7424.webp',
+      '/images/ranchi/0fa1a0cfd6d0c9.webp'
     ]
   },
   {
@@ -156,8 +155,8 @@ export const ranchiCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Boxally+coworking+Lalpur+Ranchi',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sg_sibxTjtGOeDHtqRbOsMgKaOWaYr0xQPdpjAd-XRwRh6nFKkVb_YU5ychD_TrnI51SRnpxhSwEVqhtn8brfmWQYxD0xkqgRKWTGmqSHL9IX3UmtojRhhgFCvQsCgSCs9Bng=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SD2H3U-AjlNwA9ABMjYuFlYlUKBpFUTgjr1m2c1GMdtOOr0Gt01HUE885fPWWTvp8Y9el0bGLFZIQ7KAr6uFGxXKxE20_kmSBsWE2e6trnFo_XlQyy8adAqw8cNsaQ3azXanK6EA=w1200-h675-k-no'
+      '/images/ranchi/3c0a6da11b2e1a.webp',
+      '/images/ranchi/a0c73cd08602d4.webp'
     ]
   },
   {
@@ -173,9 +172,9 @@ export const ranchiCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=MyBranch+coworking+Kanke+Road+Ranchi',
     images: [
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QBOCBIWL05oaIvLVaQg46sML0CyPDdFyUh8RxwwCbBPo2_GbmVgDo3UiB17CPMM-RN0VMvZGRh7ffbQeVLTLK1GDJQjrBs6BxcFqp47zrI1S2ENm-aWLYCbBq8FqlTtafxDIZU1w=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QFiUA40GK8Gdz_GzH-dD2niElApMBKBr9FHC7qZKMA2KEniR3BXZcMtVdvFbvGdmSy1WwlJMMVB6jZ_p6Os8nI028eI67anQNgzLLUhILi-ducQC4b_bk6LRCNdCMJC-QouFS0=w1200-h675-k-no',
-      'https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QlPc5YH_5ztxlNkOW9B5fQBVlUmcAr2zPzvKRgRLrxEmRSa_9oJfUzIQDPh-ASLe16xniC84POPWNdwex8bHGwuebLbm1_MrBhQ_Q-BvdxOVnMgxs04sDKpPsQlIKv9trW0GpYpg=w1200-h675-k-no'
+      '/images/ranchi/1a9e95f4a5a677.webp',
+      '/images/ranchi/cbd6bb40b013b8.webp',
+      '/images/ranchi/c912c8b501b729.webp'
     ]
   },
   {
@@ -219,7 +218,7 @@ export const perfectWorkspaceBanner = {
   title: 'Discover your perfect workspace with Mycoworking',
   subtitle: 'Explore Flexible Coworking Solutions, Premium Amenities, and Prime Locations Across India',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/28f41de2ee6c67528d528dc3b55fc7ad2801dcbc.webp'
+  bgImage: '/images/agartala/cd75d854faa96b.webp'
 };
 
 export const customizedOfficeBanner = {
@@ -231,14 +230,14 @@ export const customizedOfficeBanner = {
     { id: 4, text: 'Perfect for 50+ Team Size' }
   ],
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/83bb813890447d5d3d6bda55c7133a5fd48cdbc5.webp'
+  bgImage: '/images/agartala/184759e85441af.webp'
 };
 
 export const stillNotFindingBanner = {
   title: 'Still not able to find coworking space?',
   subtitle: 'Our space experts will help you find the perfect coworking space in prime locations',
   ctaText: 'Enquire Now',
-  bgImage: 'https://img.cofynd.com/images/latest_images_2024/406c83ccb0729b57d9beb973b7e4088ab7640ef3.webp'
+  bgImage: '/images/agartala/fff0755762f50b.webp'
 };
 
 // ============================================================================
