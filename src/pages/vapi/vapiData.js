@@ -7,8 +7,6 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // "centres" that are really shopping/office complexes (Capital Business Center, Solitaire
 // Business Centre) and networking groups (StartupVapi) are excluded. Checked 12 Nov 2026.
 
-const G = (id) => `https://lh3.googleusercontent.com/${id}=w1200-h800-k-no`;
-const MYHQ = (path) => `https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/${path}`;
 const MAPS = (cid) => `https://maps.google.com/?cid=${cid}`;
 
 export const vapiCoworking = [
@@ -28,13 +26,8 @@ export const vapiCoworking = [
     priceFormatted: 'Price on Request',
     ctaText: 'Get Quote',
     googleMapsUrl: MAPS('16192719232074936499'),
-    images: [
-      G('grass-cs/AABkmLdP9Eh4V9cHoN8gQEJKNJR3xDCC3K2IdBvWbi_PZfokGqVQqm6umTJAM0xh0wxchpgP_5n9b6xUgAg2me30k79zmIb91pZdacvN5hpbL9nnWIW1sKH0nyxT4m4vXBJdZ31vbbgY'),
-      G('grass-cs/AABkmLf530sbJUrFfJik__VUHGddZGMBmMVxTNXjBggYeuVYUcBPpn-ZV6eIHe1VigAYiuT7xXMpnCPeu_uAXtLGYfUD3lZ_RvJS7xOG2FwrOCXrnp0wz0JiyCrKC7Tq13kaDfkzouUc'),
-      MYHQ('calm-se-kaam-gidc/8fy92n.jpg'),
-      G('gps-cs-s/ANWiy9RaufgFAbiKTfD-E9ZybrrHfqcrhJc6U_rjEcuScs9PNdJDkgnr-7NpTjJzbO3QdmnDa6S3SOIaVZdYD5i1auSqqvaM7mmtyYvIM004KC92U3Ip8ruwO_ogF2szgf_eP84qIZZ2'),
-      G('grass-cs/AABkmLeMWEDwKi824j0jT_r5ECfUaYp81z2cArseYrFlVeYA1pVM9eCciV4KflNXmy0JuKcubvWGl9P46M6QFkytG1M_RwRTaJ07AyWGfEPzL-wkS6N6oiw2mQCklwkefuKwfHCZvr9e'),
-      G('grass-cs/AABkmLd-e0Ob1JjPEgQNWoWqX3i7BIWSSNfZxjycPR-eDveJ-pRyfRBwaahDDkZCEYO9RRnWTachygqAmK1erpcWc5QX4I_8__dHX8p3mRqRpndqC8ZbfsZ2MTiGqxz0tR9wsXoxcszXKQ')
+    images: [
+      '/images/vapi/18dfb366478be5.webp',
     ]
   }
 ];

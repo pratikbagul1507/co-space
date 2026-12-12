@@ -6,7 +6,6 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // because Google Maps photos cannot be fetched. Every photo was checked visually: people, whiteboard/graphic shots
 // and duplicates were removed. Spaces with no genuine photos found were left out. Checked 17 Nov 2026.
 
-const MYHQ = (path) => `https://res.cloudinary.com/myhq/image/upload/q_auto/w_1200/f_auto/workspaces/${path}`;
 
 export const tiruchirappalliCoworking = [
   // ───────────── Thillai Nagar ─────────────
@@ -26,7 +25,7 @@ export const tiruchirappalliCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Universe+Coworks+74A+Salai+Road+Thillai+Nagar+Tiruchirappalli',
     images: [
-      MYHQ('universe-coworks-westthillainagar/x2esgd.jpg')
+      '/images/tiruchirappalli/32656bd3cc15bc.webp'
     ]
   },
   {
@@ -44,10 +43,10 @@ export const tiruchirappalliCoworking = [
     ctaText: 'Get Quote',
     googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Mikro+Grafeio+Thillai+Nagar+Trichy',
     images: [
-      MYHQ('mikro-grafeio-westthillainagar/2jneun.jpg'),
-      MYHQ('mikro-grafeio-westthillainagar/ujmxj5.jpg'),
-      MYHQ('mikro-grafeio-westthillainagar/4kjmjt.jpg'),
-      MYHQ('mikro-grafeio-westthillainagar/xxjbua.jpg')
+      '/images/tiruchirappalli/f81b09dc93c369.webp',
+      '/images/tiruchirappalli/12f4862e94cbce.webp',
+      '/images/tiruchirappalli/ee96cb418dde95.webp',
+      '/images/tiruchirappalli/b1c786a86a6a96.webp'
     ]
   }
 ];
