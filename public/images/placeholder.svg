@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#e2e8f0"/><text x="600" y="415" font-family="sans-serif" font-size="48" fill="#64748b" text-anchor="middle">Photo not available</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eff6ff"/><stop offset="1" stop-color="#dbeafe"/></linearGradient></defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <g fill="none" stroke="#3b82f6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M470 440V230h180v210M650 300h80v140M430 440h340"/>
+    <path d="M515 280h20m50 0h20M515 335h20m50 0h20M540 440v-50h40v50M690 345h2M690 390h2"/>
+  </g>
+  <text x="600" y="540" font-family="Arial, sans-serif" font-size="56" font-weight="700" fill="#1e3a8a" text-anchor="middle">Photos coming soon</text>
+  <text x="600" y="600" font-family="Arial, sans-serif" font-size="34" fill="#475569" text-anchor="middle">Enquire for a visit</text>
+</svg>

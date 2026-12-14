@@ -6,8 +6,6 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // Coworker.com, operator website). No stock, fallback or other-space photos are used.
 // Compiled: 4 Nov 2026. Prices are listed/quoted starting prices and can change.
 
-const JD = '/images/placeholder.svg';
-const MYHQ = '/images/placeholder.svg';
 
 export const chhatrapatiSambhajinagarCoworking = [
   // ───────────── Mondha / Rokadiya Hanuman Colony / Seven Hills ─────────────
@@ -26,10 +24,10 @@ export const chhatrapatiSambhajinagarCoworking = [
     images: [
       '/images/aurangabad/bb7bf2d2937ad9.webp',
       '/images/aurangabad/846380366e9cc4.webp',
-      JD + 'comp/aurangabad-maharashtra/e4/9999px240.x240.250826163719.v3e4/catalogue/network-coworking-banjara-colony-aurangabad-maharashtra-coworking-space-on-rent-tdlwu9j22l.jpg',
-      JD + 'comp/aurangabad-maharashtra/e4/9999px240.x240.250826163719.v3e4/catalogue/network-coworking-banjara-colony-aurangabad-maharashtra-coworking-space-on-rent-omjtm7xsx0.jpg',
-      JD + 'comp/aurangabad-maharashtra/e4/9999px240.x240.250826163719.v3e4/catalogue/network-coworking-banjara-colony-aurangabad-maharashtra-coworking-space-on-rent-jyx8r20ynd.jpg',
-      JD + 'comp/aurangabad-maharashtra/e4/9999px240.x240.250826163719.v3e4/catalogue/network-coworking-banjara-colony-aurangabad-maharashtra-coworking-space-on-rent-9k7razjz56.jpg'
+      '/images/chhatrapati-sambhajinagar/c62b86dedc6ecd.webp',
+      '/images/chhatrapati-sambhajinagar/c119f0b91970f2.webp',
+      '/images/chhatrapati-sambhajinagar/ff706ef51735ee.webp',
+      '/images/chhatrapati-sambhajinagar/e118ff6a9a8a57.webp'
     ]
   },
   {
@@ -45,12 +43,12 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: '₹4,500 / Month',
     ctaText: 'Get Quote',
     images: [
-      MYHQ + 'workspaces/scale-coworking-scale/4awp6y.jpg',
-      MYHQ + 'workspaces/scale-coworking-scale/aps3t2.jpg',
-      JD + 'comp/aurangabad-maharashtra/z5/9999px240.x240.251211122059.b5z5/catalogue/scale-coworking-seven-hill-aurangabad-maharashtra-coworking-space-on-rent-626e1g6upj.jpg',
-      JD + 'comp/aurangabad-maharashtra/z5/9999px240.x240.251211122059.b5z5/catalogue/scale-coworking-seven-hill-aurangabad-maharashtra-coworking-space-on-rent-ngxj0eqfog.jpg',
-      JD + 'comp/aurangabad-maharashtra/z5/9999px240.x240.251211122059.b5z5/catalogue/scale-coworking-seven-hill-aurangabad-maharashtra-coworking-space-on-rent-99czg29bll.jpg',
-      JD + 'comp/aurangabad-maharashtra/z5/9999px240.x240.251211122059.b5z5/catalogue/scale-coworking-seven-hill-aurangabad-maharashtra-coworking-space-on-rent-8sxpmpdqog.jpg'
+      '/images/chhatrapati-sambhajinagar/e5e5266a3a5ecc.webp',
+      '/images/chhatrapati-sambhajinagar/a1c859e94a3630.webp',
+      '/images/chhatrapati-sambhajinagar/7471262712bd19.webp',
+      '/images/chhatrapati-sambhajinagar/41a5242307ac63.webp',
+      '/images/chhatrapati-sambhajinagar/b3a441220bb3ee.webp',
+      '/images/chhatrapati-sambhajinagar/9af30ed094af4e.webp'
     ]
   },
 
@@ -133,10 +131,10 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: '₹6,000 / Month',
     ctaText: 'Get Quote',
     images: [
-      MYHQ + 'workspaces/wabi-sabi-gadiavihar/my7796.jpg',
-      MYHQ + 'workspaces/wabi-sabi-gadiavihar/5stdht.jpg',
-      MYHQ + 'workspaces/wabi-sabi-gadiavihar/kcgajy.jpg',
-      MYHQ + 'workspaces/wabi-sabi-gadiavihar/8au65r.jpg',
+      '/images/chhatrapati-sambhajinagar/40e4c380f33b34.webp',
+      '/images/chhatrapati-sambhajinagar/87a501616a65ce.webp',
+      '/images/chhatrapati-sambhajinagar/ec617a4e93ad19.webp',
+      '/images/chhatrapati-sambhajinagar/68ffa6a72be7bb.webp',
       '/images/chhatrapati-sambhajinagar/5d6896958c73b0.webp',
       '/images/chhatrapati-sambhajinagar/d2102d30756f87.webp',
       '/images/chhatrapati-sambhajinagar/d73d0a1a42422e.webp'
@@ -157,10 +155,10 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: '₹6,000 / Month',
     ctaText: 'Get Quote',
     images: [
-      MYHQ + 'workspaces/shed2-coworking-midc/8bc6v6.jpg',
-      MYHQ + 'workspaces/shed2-coworking-midc/8uqfrc.jpg',
-      MYHQ + 'workspaces/shed2-coworking-midc/vrdf35.jpg',
-      MYHQ + 'workspaces/shed2-coworking-midc/b4ycw7.jpg',
+      '/images/chhatrapati-sambhajinagar/f1c8b76db99d56.webp',
+      '/images/chhatrapati-sambhajinagar/762326315ba056.webp',
+      '/images/chhatrapati-sambhajinagar/52c59554de33a7.webp',
+      '/images/chhatrapati-sambhajinagar/17ca694afe1935.webp',
       '/images/chhatrapati-sambhajinagar/5b455a4c255450.webp'
     ]
   },
@@ -179,8 +177,8 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: '₹2,999 / Month',
     ctaText: 'Get Quote',
     images: [
-      MYHQ + 'workspaces/v-connect-cidco/27um96.jpg',
-      MYHQ + 'workspaces/v-connect-cidco/pegn72.jpg',
+      '/images/chhatrapati-sambhajinagar/64f39f48846de4.webp',
+      '/images/chhatrapati-sambhajinagar/598e135c71d3b8.webp',
       '/images/chhatrapati-sambhajinagar/8cf55d971eb5d5.webp'
     ]
   },
@@ -197,12 +195,12 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: 'Price on Request',
     ctaText: 'Get Quote',
     images: [
-      JD + 'comp/aurangabad-maharashtra/e5/9999px240.x240.190330024119.f1e5/catalogue/kaarobaar-the-co-working-space-cidco-n-1-aurangabad-maharashtra-estate-agents-for-commercial-rental-qnmsh02zb7.jpg',
-      JD + 'comp/aurangabad-maharashtra/e5/9999px240.x240.190330024119.f1e5/catalogue/kaarobaar-the-co-working-space-cidco-n-1-aurangabad-maharashtra-estate-agents-for-commercial-rental-293d1to3nm.jpg',
-      JD + 'comp/aurangabad-maharashtra/e5/9999px240.x240.190330024119.f1e5/catalogue/kaarobaar-the-co-working-space-cidco-n-1-aurangabad-maharashtra-estate-agents-for-commercial-rental-y1mr55td2n.jpg',
-      JD + 'comp/aurangabad-maharashtra/e5/9999px240.x240.190330024119.f1e5/catalogue/kaarobaar-the-co-working-space-cidco-n-1-aurangabad-maharashtra-estate-agents-for-commercial-rental-j31axelafm.jpg',
-      JD + 'comp/aurangabad-maharashtra/e5/9999px240.x240.190330024119.f1e5/catalogue/kaarobaar-the-co-working-space-cidco-n-1-aurangabad-maharashtra-estate-agents-for-commercial-rental-w197cqrup5.jpg',
-      JD + 'comp/aurangabad-maharashtra/e5/9999px240.x240.190330024119.f1e5/catalogue/kaarobaar-the-co-working-space-cidco-n-1-aurangabad-maharashtra-estate-agents-for-commercial-rental-tl2x95hgyk.jpg'
+      '/images/chhatrapati-sambhajinagar/a7c78a8bf3ec2c.webp',
+      '/images/chhatrapati-sambhajinagar/8c049e6f855679.webp',
+      '/images/chhatrapati-sambhajinagar/87059f9579480c.webp',
+      '/images/chhatrapati-sambhajinagar/d9c8f1ec160fe8.webp',
+      '/images/chhatrapati-sambhajinagar/b915ee334eb73f.webp',
+      '/images/chhatrapati-sambhajinagar/5cde067248cc01.webp'
     ]
   },
 
@@ -220,12 +218,12 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: 'Price on Request',
     ctaText: 'Get Quote',
     images: [
-      JD + 'comp/aurangabad-maharashtra/a1/9999px240.x240.221006232549.i9a1/catalogue/kaarobaar-co-working-aurangabad-ho-aurangabad-maharashtra-coworking-space-on-rent-2th518sk8l.jpg',
-      JD + 'comp/aurangabad-maharashtra/a1/9999px240.x240.221006232549.i9a1/catalogue/kaarobaar-co-working-aurangabad-ho-aurangabad-maharashtra-coworking-space-on-rent-5an0thg001.jpg',
-      JD + 'comp/aurangabad-maharashtra/a1/9999px240.x240.221006232549.i9a1/catalogue/kaarobaar-co-working-aurangabad-ho-aurangabad-maharashtra-coworking-space-on-rent-pqyw8rke1i.jpg',
-      JD + 'comp/aurangabad-maharashtra/a1/9999px240.x240.221006232549.i9a1/catalogue/kaarobaar-co-working-aurangabad-ho-aurangabad-maharashtra-coworking-space-on-rent-8uywrhkoo2.jpg',
-      JD + 'comp/aurangabad-maharashtra/a1/9999px240.x240.221006232549.i9a1/catalogue/kaarobaar-co-working-aurangabad-ho-aurangabad-maharashtra-coworking-space-on-rent-v3238xslc1.jpg',
-      JD + 'comp/aurangabad-maharashtra/a1/9999px240.x240.221006232549.i9a1/catalogue/kaarobaar-co-working-aurangabad-ho-aurangabad-maharashtra-coworking-space-on-rent-340d4806kw.jpg'
+      '/images/chhatrapati-sambhajinagar/386bfaf2dfff67.webp',
+      '/images/chhatrapati-sambhajinagar/13ca8040f6e5b3.webp',
+      '/images/chhatrapati-sambhajinagar/d7de554ddca57e.webp',
+      '/images/chhatrapati-sambhajinagar/35e1f7fc5dd8f4.webp',
+      '/images/chhatrapati-sambhajinagar/0e1ff716f99934.webp',
+      '/images/chhatrapati-sambhajinagar/68f1506383532a.webp'
     ]
   },
   {
@@ -241,13 +239,13 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: '₹4,500 / Month',
     ctaText: 'Get Quote',
     images: [
-      MYHQ + 'workspaces/kaarobaar-konkanwadi/mxcbsn.jpg',
-      MYHQ + 'workspaces/kaarobaar-konkanwadi/47fw88.jpg',
-      MYHQ + 'workspaces/kaarobaar-konkanwadi/9qz5j7.jpg',
-      MYHQ + 'workspaces/kaarobaar-konkanwadi/rsy6bp.jpg',
-      MYHQ + 'workspaces/kaarobaar-konkanwadi/r3nsry.jpg',
-      JD + 'comp/aurangabad-maharashtra/x3/9999px240.x240.230925210612.j1x3/catalogue/kaarobaar-konkanwadi-aurangabad-maharashtra-coworking-space-on-rent-wlwp0fuiq0.jpg',
-      JD + 'comp/aurangabad-maharashtra/x3/9999px240.x240.230925210612.j1x3/catalogue/kaarobaar-konkanwadi-aurangabad-maharashtra-coworking-space-on-rent-a0ogj7pdbf.jpg'
+      '/images/chhatrapati-sambhajinagar/fa85f7dd4cd630.webp',
+      '/images/chhatrapati-sambhajinagar/3681ac4c2eb7ab.webp',
+      '/images/chhatrapati-sambhajinagar/2ffe00c71dd2ef.webp',
+      '/images/chhatrapati-sambhajinagar/0fa0620b32bc88.webp',
+      '/images/chhatrapati-sambhajinagar/10d2a6e03de2fa.webp',
+      '/images/chhatrapati-sambhajinagar/1dd8717c7d8913.webp',
+      '/images/chhatrapati-sambhajinagar/7840b0b8ed95bd.webp'
     ]
   },
 
@@ -283,11 +281,11 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: 'Price on Request',
     ctaText: 'Get Quote',
     images: [
-      JD + 'comp/aurangabad-maharashtra/s9/9999px240.x240.200110204257.f7s9/catalogue/saga-co-working-spaces-aurangabad-aurangabad-maharashtra-coworking-space-on-rent-rtwrc6ijnk.jpg',
-      JD + 'comp/aurangabad-maharashtra/s9/9999px240.x240.200110204257.f7s9/catalogue/saga-co-working-spaces-aurangabad-aurangabad-maharashtra-coworking-space-on-rent-hkmku94kr2.jpg',
-      JD + 'comp/aurangabad-maharashtra/s9/9999px240.x240.200110204257.f7s9/catalogue/saga-co-working-spaces-aurangabad-aurangabad-maharashtra-coworking-space-on-rent-lb191a6gq5.jpg',
-      JD + 'comp/aurangabad-maharashtra/s9/9999px240.x240.200110204257.f7s9/catalogue/saga-co-working-spaces-aurangabad-aurangabad-maharashtra-coworking-space-on-rent-2fxwkdbzr6.jpg',
-      JD + 'comp/aurangabad-maharashtra/s9/9999px240.x240.200110204257.f7s9/catalogue/saga-co-working-spaces-aurangabad-aurangabad-maharashtra-coworking-space-on-rent-i5g4peqgs8.jpg'
+      '/images/chhatrapati-sambhajinagar/c4cac16019aaaa.webp',
+      '/images/chhatrapati-sambhajinagar/420286c89067a3.webp',
+      '/images/chhatrapati-sambhajinagar/c8200ef15981bc.webp',
+      '/images/chhatrapati-sambhajinagar/6d30980dbcca24.webp',
+      '/images/chhatrapati-sambhajinagar/f3863cd77a8e4c.webp'
     ]
   },
   {
@@ -303,12 +301,12 @@ export const chhatrapatiSambhajinagarCoworking = [
     priceFormatted: 'Price on Request',
     ctaText: 'Get Quote',
     images: [
-      JD + 'comp/aurangabad-maharashtra/z8/9999px240.x240.230404122032.e3z8/catalogue/cubicles-executive-shared-work-space-chetan-nagar-aurangabad-maharashtra-coworking-space-on-rent-fs67i2zkvk.jpg',
-      JD + 'comp/aurangabad-maharashtra/z8/9999px240.x240.230404122032.e3z8/catalogue/cubicles-executive-shared-work-space-chetan-nagar-aurangabad-maharashtra-coworking-space-on-rent-s6arm2kcuj.jpg',
-      JD + 'comp/aurangabad-maharashtra/z8/9999px240.x240.230404122032.e3z8/catalogue/cubicles-executive-shared-work-space-chetan-nagar-aurangabad-maharashtra-coworking-space-on-rent-8y6ajyirzr.jpg',
-      JD + 'comp/aurangabad-maharashtra/z8/9999px240.x240.230404122032.e3z8/catalogue/cubicles-executive-shared-work-space-chetan-nagar-aurangabad-maharashtra-coworking-space-on-rent-47kyrnp405.jpg',
-      JD + 'comp/aurangabad-maharashtra/z8/9999px240.x240.230404122032.e3z8/catalogue/rd2rt30d2x2oep5-072p9lypmw.jpg',
-      JD + 'comp/aurangabad-maharashtra/z8/9999px240.x240.230404122032.e3z8/catalogue/9txg4idg4vzdpzg-0pv9ncuxq8.jpg'
+      '/images/chhatrapati-sambhajinagar/997489b84d2fa1.webp',
+      '/images/chhatrapati-sambhajinagar/d208461934a730.webp',
+      '/images/chhatrapati-sambhajinagar/1c233105ae3321.webp',
+      '/images/chhatrapati-sambhajinagar/c1680aea90441b.webp',
+      '/images/chhatrapati-sambhajinagar/6e4848c8949450.webp',
+      '/images/chhatrapati-sambhajinagar/b5c497b21d7cdb.webp'
     ]
   }
 ];
