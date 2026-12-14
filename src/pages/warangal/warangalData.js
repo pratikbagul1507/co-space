@@ -51,71 +51,75 @@ export const warangalCoworking = [
   },
 
   // ───────────── Hanamkonda — Naim Nagar / KU Cross Road ─────────────
-  {
-    id: 3,
-    name: 'MyBranch – KSR Sastry Business Park',
-    badge: 'Popular',
-    rating: 4.9,
-    area: 'Naim Nagar',
-    location: 'Naim Nagar, KU Cross Road, Hanamkonda',
-    address: 'H No. 2, Dr. KSR Sastry Business Park, 2nd Floor, 1/583/1, KUC X Road, Nayeem Nagar, Lashkar Singaram, Hanamkonda, Telangana 506001',
-    price: 'On Request',
-    period: '',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('15513695847319381570'),
-    images: ['/images/placeholder.svg']
-  },
-  {
-    id: 4,
-    name: 'MyBranch – Kandakatla Gateway',
-    badge: 'Top Rated',
-    rating: 5.0,
-    area: 'KU Cross Road',
-    location: 'KU Cross Road, Hanamkonda',
-    address: '3rd Floor, Kandakatla Gateway, H No. 5-11-503/504, Kakatiya University Cross Road, Lashkar Singaram, Hanamkonda, Telangana 506001',
-    price: 'On Request',
-    period: '',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('10785135931623062155'),
-    images: ['/images/placeholder.svg']
-  },
-  {
-    id: 5,
-    name: 'Nexpreneur',
-    badge: 'New',
-    rating: 5.0,
-    area: 'Naim Nagar',
-    location: 'Jagruti Colony, Naim Nagar, Hanamkonda',
-    address: '2H83+QHF, Jagruti Colony, Naim Nagar, Hanamkonda, Telangana 506009',
-    price: 'On Request',
-    period: '',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('8800534868006300212'),
-    images: ['/images/placeholder.svg']
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 3,
+    // name: 'MyBranch – KSR Sastry Business Park',
+    // badge: 'Popular',
+    // rating: 4.9,
+    // area: 'Naim Nagar',
+    // location: 'Naim Nagar, KU Cross Road, Hanamkonda',
+    // address: 'H No. 2, Dr. KSR Sastry Business Park, 2nd Floor, 1/583/1, KUC X Road, Nayeem Nagar, Lashkar Singaram, Hanamkonda, Telangana 506001',
+    // price: 'On Request',
+    // period: '',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('15513695847319381570'),
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 4,
+    // name: 'MyBranch – Kandakatla Gateway',
+    // badge: 'Top Rated',
+    // rating: 5.0,
+    // area: 'KU Cross Road',
+    // location: 'KU Cross Road, Hanamkonda',
+    // address: '3rd Floor, Kandakatla Gateway, H No. 5-11-503/504, Kakatiya University Cross Road, Lashkar Singaram, Hanamkonda, Telangana 506001',
+    // price: 'On Request',
+    // period: '',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('10785135931623062155'),
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 5,
+    // name: 'Nexpreneur',
+    // badge: 'New',
+    // rating: 5.0,
+    // area: 'Naim Nagar',
+    // location: 'Jagruti Colony, Naim Nagar, Hanamkonda',
+    // address: '2H83+QHF, Jagruti Colony, Naim Nagar, Hanamkonda, Telangana 506009',
+    // price: 'On Request',
+    // period: '',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('8800534868006300212'),
+    // images: ['/images/placeholder.svg']
+  // }
 ];
 
 // Confirmed coworking-style listings with NO genuine photos.
 // Kept separate (and out of every listing, grid and area tile) so the UI never renders an
 // empty or wrong gallery. Move an entry into the array above once real photos are found.
 export const warangalCoworkingPendingPhotos = [
-  {
-    id: 101,
-    name: 'SHS Business Center Co-working Office',
-    badge: null,
-    rating: null,
-    area: 'Subedari',
-    location: 'Subedari, Hanamkonda, Warangal',
-    address: 'SHS Business Center, Subedari, Hanamkonda, Warangal, Telangana',
-    price: '₹70,000',
-    period: '/ Month',
-    priceFormatted: '₹70,000 / Month',
-    ctaText: 'Get Quote',
-    images: []
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 101,
+    // name: 'SHS Business Center Co-working Office',
+    // badge: null,
+    // rating: null,
+    // area: 'Subedari',
+    // location: 'Subedari, Hanamkonda, Warangal',
+    // address: 'SHS Business Center, Subedari, Hanamkonda, Warangal, Telangana',
+    // price: '₹70,000',
+    // period: '/ Month',
+    // priceFormatted: '₹70,000 / Month',
+    // ctaText: 'Get Quote',
+    // images: []
+  // }
 ];
 
 // Only spaces with real photos are listed.

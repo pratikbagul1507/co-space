@@ -3743,21 +3743,21 @@ export const topJaipurCoworkingLocations = [
     ctaText: "Explore Spaces"
   },
   // 5. Indrapuri
-  {
-    id: "loc-indrapuri",
-    name: "Indrapuri",
-    title: "Coworking Space in Indrapuri",
-    image: "/images/jaipur/2b63fd31778b43.webp",
-    ctaText: "Explore Spaces"
-  },
+  // {
+    // id: "loc-indrapuri",
+    // name: "Indrapuri",
+    // title: "Coworking Space in Indrapuri",
+    // image: "/images/jaipur/2b63fd31778b43.webp",
+    // ctaText: "Explore Spaces"
+  // },
   // 6. Ganpati Nagar
-  {
-    id: "loc-ganpati-nagar",
-    name: "Ganpati Nagar",
-    title: "Coworking Space in Ganpati Nagar",
-    image: "/images/jaipur/2b63fd31778b43.webp",
-    ctaText: "Explore Spaces"
-  },
+  // {
+    // id: "loc-ganpati-nagar",
+    // name: "Ganpati Nagar",
+    // title: "Coworking Space in Ganpati Nagar",
+    // image: "/images/jaipur/2b63fd31778b43.webp",
+    // ctaText: "Explore Spaces"
+  // },
   // 7. Pratap Nagar
   {
     id: "loc-pratap-nagar",
@@ -3775,13 +3775,13 @@ export const topJaipurCoworkingLocations = [
     ctaText: "Explore Spaces"
   },
   // 9. Subhash Nagar
-  {
-    id: "loc-subhash-nagar",
-    name: "Subhash Nagar",
-    title: "Coworking Space in Subhash Nagar",
-    image: "/images/jaipur/b40a5bef1029ba.webp",
-    ctaText: "Explore Spaces"
-  },
+  // {
+    // id: "loc-subhash-nagar",
+    // name: "Subhash Nagar",
+    // title: "Coworking Space in Subhash Nagar",
+    // image: "/images/jaipur/b40a5bef1029ba.webp",
+    // ctaText: "Explore Spaces"
+  // },
   // 10. Shyam Nagar
   {
     id: "loc-shyam-nagar",

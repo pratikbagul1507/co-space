@@ -10,127 +10,134 @@ const MAPS = (cid) => `https://maps.google.com/?cid=${cid}`;
 
 export const varanasiCoworking = [
   // ───────────── Sigra ─────────────
-  {
-    id: 1,
-    name: 'VHV Coworks',
-    badge: 'Top Rated',
-    rating: 4.9,
-    area: 'Sigra',
-    location: 'Sigra, Varanasi',
-    address: '5th Floor, VHV Tower, near Sajan Cinema, Sigra, 221010, Varanasi, Uttar Pradesh',
-    // 5th Floor, VHV Tower, near Sajan Cinema, Sigra, 221010 · 18 Google reviews · vhvcoworks.com
-    price: 'On Request',
-    period: '/ Month',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('12053890290818599404'),
-    images: ['/images/placeholder.svg']
-  },
-  {
-    id: 2,
-    name: 'MyBranch – Anant Complex',
-    badge: 'Popular',
-    rating: 4.8,
-    area: 'Sigra',
-    location: 'Chhittupura, Sigra, Varanasi',
-    address: '4th Floor, Anant Complex, Chhittupura, Sigra, 221010, Varanasi, Uttar Pradesh',
-    // 4th Floor, Anant Complex, Chhittupura, Sigra, 221010 · 76 Google reviews
-    price: '₹9,500',
-    period: '/ Month',
-    priceFormatted: '₹9,500 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('17638873253738310757'),
-    images: ['/images/placeholder.svg']
-  },
-  {
-    id: 3,
-    name: 'U&I Co Working Studio',
-    badge: 'Standard',
-    rating: 4.6,
-    area: 'Sigra',
-    location: 'Shivpurwa, Sigra, Varanasi',
-    address: 'D-64/98-A, Madhopur, Shivpurwa, Sigra, Varanasi, Uttar Pradesh',
-    // D-64/98-A, Madhopur, Shivpurwa, Sigra · 37 Google reviews
-    price: '₹6,300',
-    period: '/ Month',
-    priceFormatted: '₹6,300 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('14591050923068069319'),
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 1,
+    // name: 'VHV Coworks',
+    // badge: 'Top Rated',
+    // rating: 4.9,
+    // area: 'Sigra',
+    // location: 'Sigra, Varanasi',
+    // address: '5th Floor, VHV Tower, near Sajan Cinema, Sigra, 221010, Varanasi, Uttar Pradesh',
+    // // 5th Floor, VHV Tower, near Sajan Cinema, Sigra, 221010 · 18 Google reviews · vhvcoworks.com
+    // price: 'On Request',
+    // period: '/ Month',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('12053890290818599404'),
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 2,
+    // name: 'MyBranch – Anant Complex',
+    // badge: 'Popular',
+    // rating: 4.8,
+    // area: 'Sigra',
+    // location: 'Chhittupura, Sigra, Varanasi',
+    // address: '4th Floor, Anant Complex, Chhittupura, Sigra, 221010, Varanasi, Uttar Pradesh',
+    // // 4th Floor, Anant Complex, Chhittupura, Sigra, 221010 · 76 Google reviews
+    // price: '₹9,500',
+    // period: '/ Month',
+    // priceFormatted: '₹9,500 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('17638873253738310757'),
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 3,
+    // name: 'U&I Co Working Studio',
+    // badge: 'Standard',
+    // rating: 4.6,
+    // area: 'Sigra',
+    // location: 'Shivpurwa, Sigra, Varanasi',
+    // address: 'D-64/98-A, Madhopur, Shivpurwa, Sigra, Varanasi, Uttar Pradesh',
+    // // D-64/98-A, Madhopur, Shivpurwa, Sigra · 37 Google reviews
+    // price: '₹6,300',
+    // period: '/ Month',
+    // priceFormatted: '₹6,300 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('14591050923068069319'),
+    // images: ['/images/placeholder.svg']
+  // },
 
   // ───────────── Cantonment / Phulwaria ─────────────
-  {
-    id: 4,
-    name: 'S3 Workspace – Cantt',
-    badge: 'Top Rated',
-    rating: 4.9,
-    area: 'Cantonment',
-    location: 'Phulwaria, Varanasi Cantt, Varanasi',
-    address: 'Near Vaibhav Sweets, Varunapuri Colony, Phulwaria, Varanasi Cantonment, Varanasi, Uttar Pradesh',
-    // Near Vaibhav Sweets, Varunapuri Colony, Phulwaria, Varanasi Cantonment · 26 Google reviews
-    price: 'On Request',
-    period: '/ Month',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('329772619273409237'),
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 4,
+    // name: 'S3 Workspace – Cantt',
+    // badge: 'Top Rated',
+    // rating: 4.9,
+    // area: 'Cantonment',
+    // location: 'Phulwaria, Varanasi Cantt, Varanasi',
+    // address: 'Near Vaibhav Sweets, Varunapuri Colony, Phulwaria, Varanasi Cantonment, Varanasi, Uttar Pradesh',
+    // // Near Vaibhav Sweets, Varunapuri Colony, Phulwaria, Varanasi Cantonment · 26 Google reviews
+    // price: 'On Request',
+    // period: '/ Month',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('329772619273409237'),
+    // images: ['/images/placeholder.svg']
+  // },
 
   // ───────────── Lahartara ─────────────
-  {
-    id: 5,
-    name: 'S3 Workspace – Lahartara',
-    badge: 'Standard',
-    rating: 5.0,
-    area: 'Lahartara',
-    location: 'Lahartara, Varanasi',
-    address: '2nd Floor, Harihar Tower, D65/429-C-1-A, above SBI, Lahartara, Bazardiha, Varanasi, Uttar Pradesh',
-    // 2nd Floor, Harihar Tower, D65/429-C-1-A, above SBI, Lahartara, Bazardiha · 1 Google review · s3workspace.com
-    price: 'On Request',
-    period: '/ Month',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('13202597380559616675'),
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 5,
+    // name: 'S3 Workspace – Lahartara',
+    // badge: 'Standard',
+    // rating: 5.0,
+    // area: 'Lahartara',
+    // location: 'Lahartara, Varanasi',
+    // address: '2nd Floor, Harihar Tower, D65/429-C-1-A, above SBI, Lahartara, Bazardiha, Varanasi, Uttar Pradesh',
+    // // 2nd Floor, Harihar Tower, D65/429-C-1-A, above SBI, Lahartara, Bazardiha · 1 Google review · s3workspace.com
+    // price: 'On Request',
+    // period: '/ Month',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('13202597380559616675'),
+    // images: ['/images/placeholder.svg']
+  // },
 
   // ───────────── BHU / Lanka ─────────────
-  {
-    id: 6,
-    name: 'Atal Incubation Centre – BHU',
-    badge: 'Popular',
-    rating: 4.6,
-    area: 'BHU',
-    location: 'Banaras Hindu University, Varanasi',
-    address: '5th Floor, CDC Building, Banaras Hindu University, Varanasi, Uttar Pradesh',
-    // 5th Floor, CDC Building, Banaras Hindu University · 127 Google reviews · startup incubator (AIC-Mahamana Foundation) with coworking seats for incubated startups
-    price: 'On Request',
-    period: '/ Month',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('3222686737967785464'),
-    images: ['/images/placeholder.svg']
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 6,
+    // name: 'Atal Incubation Centre – BHU',
+    // badge: 'Popular',
+    // rating: 4.6,
+    // area: 'BHU',
+    // location: 'Banaras Hindu University, Varanasi',
+    // address: '5th Floor, CDC Building, Banaras Hindu University, Varanasi, Uttar Pradesh',
+    // // 5th Floor, CDC Building, Banaras Hindu University · 127 Google reviews · startup incubator (AIC-Mahamana Foundation) with coworking seats for incubated startups
+    // price: 'On Request',
+    // period: '/ Month',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('3222686737967785464'),
+    // images: ['/images/placeholder.svg']
+  // }
 ];
 
 // Operating, but no genuine photos of the space published yet.
 export const varanasiCoworkingPendingPhotos = [
-  {
-    id: 7,
-    name: 'Co-working Varanasi',
-    badge: 'New',
-    rating: null,
-    area: 'Shivpurwa',
-    location: 'Annapurna Nagar Colony, Shivpurwa, Varanasi',
-    // Annapurna Nagar Colony, Vidya Vihar Colony, Shivpurwa · no reviews and no photos yet
-    price: 'On Request',
-    period: '/ Month',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('9960235460941432018'),
-    images: []
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 7,
+    // name: 'Co-working Varanasi',
+    // badge: 'New',
+    // rating: null,
+    // area: 'Shivpurwa',
+    // location: 'Annapurna Nagar Colony, Shivpurwa, Varanasi',
+    // // Annapurna Nagar Colony, Vidya Vihar Colony, Shivpurwa · no reviews and no photos yet
+    // price: 'On Request',
+    // period: '/ Month',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('9960235460941432018'),
+    // images: []
+  // }
 ];
 
 // Single listing page: the first 8 spaces show on top, the rest fill the sections below (Pune layout).

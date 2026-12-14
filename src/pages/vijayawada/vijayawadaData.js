@@ -10,38 +10,40 @@ const MAPS = (cid) => `https://maps.google.com/?cid=${cid}`;
 
 export const vijayawadaCoworking = [
   // ───────────── Benz Circle ─────────────
-  {
-    id: 1,
-    name: 'Coworking Studio',
-    badge: 'Top Rated',
-    rating: 4.9,
-    area: 'Benz Circle',
-    location: 'Benz Circle, Vijayawada',
-    address: '4th Floor, Matha Tower, Guru Nanak Colony Rd, above Axis Bank, K P Nagar, Benz Circle, 520010, Vijayawada, Andhra Pradesh',
-    // 4th Floor, Matha Tower, Guru Nanak Colony Rd, above Axis Bank, K P Nagar, Benz Circle, 520010 · 90 Google reviews · coworkingstudio.in
-    price: '₹7,000',
-    period: '/ Month',
-    priceFormatted: '₹7,000 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('17765652278898489129'),
-    images: ['/images/placeholder.svg']
-  },
-  {
-    id: 2,
-    name: 'The Cowork Spaces – Benz Circle',
-    badge: 'Top Rated',
-    rating: 4.9,
-    area: 'Benz Circle',
-    location: 'Bhagat Singh Nagar, Benz Circle, Vijayawada',
-    address: 'R S Towers, near Screw Bridge signal, beside NH 16, Bhagat Singh Nagar, 520010, Vijayawada, Andhra Pradesh',
-    // R S Towers, near Screw Bridge signal, beside NH 16, Bhagat Singh Nagar, 520010 · 400 Google reviews · thecoworkspaces.com
-    price: '₹8,000',
-    period: '/ Month',
-    priceFormatted: '₹8,000 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('13567595231032964517'),
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 1,
+    // name: 'Coworking Studio',
+    // badge: 'Top Rated',
+    // rating: 4.9,
+    // area: 'Benz Circle',
+    // location: 'Benz Circle, Vijayawada',
+    // address: '4th Floor, Matha Tower, Guru Nanak Colony Rd, above Axis Bank, K P Nagar, Benz Circle, 520010, Vijayawada, Andhra Pradesh',
+    // // 4th Floor, Matha Tower, Guru Nanak Colony Rd, above Axis Bank, K P Nagar, Benz Circle, 520010 · 90 Google reviews · coworkingstudio.in
+    // price: '₹7,000',
+    // period: '/ Month',
+    // priceFormatted: '₹7,000 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('17765652278898489129'),
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 2,
+    // name: 'The Cowork Spaces – Benz Circle',
+    // badge: 'Top Rated',
+    // rating: 4.9,
+    // area: 'Benz Circle',
+    // location: 'Bhagat Singh Nagar, Benz Circle, Vijayawada',
+    // address: 'R S Towers, near Screw Bridge signal, beside NH 16, Bhagat Singh Nagar, 520010, Vijayawada, Andhra Pradesh',
+    // // R S Towers, near Screw Bridge signal, beside NH 16, Bhagat Singh Nagar, 520010 · 400 Google reviews · thecoworkspaces.com
+    // price: '₹8,000',
+    // period: '/ Month',
+    // priceFormatted: '₹8,000 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('13567595231032964517'),
+    // images: ['/images/placeholder.svg']
+  // },
   {
     id: 3,
     name: 'MyBranch – KK Towers',
@@ -60,178 +62,188 @@ export const vijayawadaCoworking = [
       '/images/vijayawada/36b664c463ca0b.webp',
     ]
   },
-  {
-    id: 4,
-    name: 'iSprout Business Centre',
-    badge: 'Premium',
-    rating: 4.4,
-    area: 'Benz Circle',
-    location: 'Chandra Mouli Puram, Benz Circle, Vijayawada',
-    address: 'Mouli Towers, 40-14-8/2, near Jyothi Convention Hall, Chandra Mouli Puram, Benz Circle, 520010, Vijayawada, Andhra Pradesh',
-    // Mouli Towers, 40-14-8/2, near Jyothi Convention Hall, Chandra Mouli Puram, Benz Circle, 520010 · 94 Google reviews
-    price: '₹9,000',
-    period: '/ Month',
-    priceFormatted: '₹9,000 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('13389674081454363198'),
-    images: ['/images/placeholder.svg']
-  },
-  {
-    id: 5,
-    name: 'iKushal Coworking Spaces',
-    badge: 'Popular',
-    rating: 4.7,
-    area: 'Benz Circle',
-    location: 'Koneru Lakshmaiah Veedhi, Benz Circle, Vijayawada',
-    address: '5th Floor, Prasad Plaza, Brooks backside lane, Koneru Lakshmaiah Gari Veedhi, 520010, Vijayawada, Andhra Pradesh',
-    // 5th Floor, Prasad Plaza, Brooks backside lane, Koneru Lakshmaiah Gari Veedhi, 520010 · 75 Google reviews
-    price: 'On Request',
-    period: '/ Month',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('14290158450630591415'),
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 4,
+    // name: 'iSprout Business Centre',
+    // badge: 'Premium',
+    // rating: 4.4,
+    // area: 'Benz Circle',
+    // location: 'Chandra Mouli Puram, Benz Circle, Vijayawada',
+    // address: 'Mouli Towers, 40-14-8/2, near Jyothi Convention Hall, Chandra Mouli Puram, Benz Circle, 520010, Vijayawada, Andhra Pradesh',
+    // // Mouli Towers, 40-14-8/2, near Jyothi Convention Hall, Chandra Mouli Puram, Benz Circle, 520010 · 94 Google reviews
+    // price: '₹9,000',
+    // period: '/ Month',
+    // priceFormatted: '₹9,000 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('13389674081454363198'),
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 5,
+    // name: 'iKushal Coworking Spaces',
+    // badge: 'Popular',
+    // rating: 4.7,
+    // area: 'Benz Circle',
+    // location: 'Koneru Lakshmaiah Veedhi, Benz Circle, Vijayawada',
+    // address: '5th Floor, Prasad Plaza, Brooks backside lane, Koneru Lakshmaiah Gari Veedhi, 520010, Vijayawada, Andhra Pradesh',
+    // // 5th Floor, Prasad Plaza, Brooks backside lane, Koneru Lakshmaiah Gari Veedhi, 520010 · 75 Google reviews
+    // price: 'On Request',
+    // period: '/ Month',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('14290158450630591415'),
+    // images: ['/images/placeholder.svg']
+  // },
 
   // ───────────── Guru Nanak Colony / NH 16 ─────────────
-  {
-    id: 6,
-    name: 'The Cowork Spaces – Sai Odyssey',
-    badge: 'Top Rated',
-    rating: 4.9,
-    area: 'Guru Nanak Colony',
-    location: 'Guru Nanak Colony, Vijayawada',
-    address: '4th & 5th Floor, Sai Odyssey, NH 16 Service Rd, beside KFC, Guru Nanak Colony, 520008, Vijayawada, Andhra Pradesh',
-    // 4th & 5th Floor, Sai Odyssey, NH 16 Service Rd, beside KFC, Guru Nanak Colony, 520008 · 369 Google reviews · thecoworkspaces.com
-    price: 'On Request',
-    period: '/ Month',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('6924994841613367045'),
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 6,
+    // name: 'The Cowork Spaces – Sai Odyssey',
+    // badge: 'Top Rated',
+    // rating: 4.9,
+    // area: 'Guru Nanak Colony',
+    // location: 'Guru Nanak Colony, Vijayawada',
+    // address: '4th & 5th Floor, Sai Odyssey, NH 16 Service Rd, beside KFC, Guru Nanak Colony, 520008, Vijayawada, Andhra Pradesh',
+    // // 4th & 5th Floor, Sai Odyssey, NH 16 Service Rd, beside KFC, Guru Nanak Colony, 520008 · 369 Google reviews · thecoworkspaces.com
+    // price: 'On Request',
+    // period: '/ Month',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('6924994841613367045'),
+    // images: ['/images/placeholder.svg']
+  // },
 
   // ───────────── MG Road / Brindavan Colony ─────────────
-  {
-    id: 7,
-    name: 'The Cowork Spaces – Corporate Centre',
-    badge: 'Popular',
-    rating: 4.8,
-    area: 'Brindavan Colony',
-    location: 'MG Road, Brindavan Colony, Vijayawada',
-    address: '4th Floor, Corporate Centre, 40-1-144, MG Road, beside Chandana Grand, Brindavan Colony, 520010, Vijayawada, Andhra Pradesh',
-    // 4th Floor, Corporate Centre, 40-1-144, MG Road, beside Chandana Grand, Brindavan Colony, 520010 · 47 Google reviews · Google listing is named "Politha Smart Solutions"
-    price: '₹6,000',
-    period: '/ Month',
-    priceFormatted: '₹6,000 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('7082120317227113328'),
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 7,
+    // name: 'The Cowork Spaces – Corporate Centre',
+    // badge: 'Popular',
+    // rating: 4.8,
+    // area: 'Brindavan Colony',
+    // location: 'MG Road, Brindavan Colony, Vijayawada',
+    // address: '4th Floor, Corporate Centre, 40-1-144, MG Road, beside Chandana Grand, Brindavan Colony, 520010, Vijayawada, Andhra Pradesh',
+    // // 4th Floor, Corporate Centre, 40-1-144, MG Road, beside Chandana Grand, Brindavan Colony, 520010 · 47 Google reviews · Google listing is named "Politha Smart Solutions"
+    // price: '₹6,000',
+    // period: '/ Month',
+    // priceFormatted: '₹6,000 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('7082120317227113328'),
+    // images: ['/images/placeholder.svg']
+  // },
 
   // ───────────── Moghalrajpuram / Labbipet ─────────────
-  {
-    id: 8,
-    name: 'PCS Business Centre',
-    badge: 'Popular',
-    rating: 4.5,
-    area: 'Moghalrajpuram',
-    location: 'Moghalrajpuram, Labbipet, Vijayawada',
-    address: '40-6/3-3, Co-operative Bank Colony, opp. Gravity College, Moghalrajpuram, 520010, Vijayawada, Andhra Pradesh',
-    // 40-6/3-3, Co-operative Bank Colony, opp. Gravity College, Moghalrajpuram, 520010 · 91 Google reviews
-    price: '₹7,200',
-    period: '/ Month',
-    priceFormatted: '₹7,200 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('4704608977416470003'),
-    images: ['/images/placeholder.svg']
-  },
-  {
-    id: 9,
-    name: 'PROACTIVE Co-Working',
-    badge: 'Standard',
-    rating: 5.0,
-    area: 'Moghalrajpuram',
-    location: 'Lakshmi Nagar, Moghalrajpuram, Vijayawada',
-    address: '40-1/1-30A, Lakshmi Nagar, Moghalrajpuram, Labbipet, 520010, Vijayawada, Andhra Pradesh',
-    // 40-1/1-30A, Lakshmi Nagar, Moghalrajpuram, Labbipet, 520010 · 4 Google reviews
-    price: 'On Request',
-    period: '/ Month',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('14041405389917978040'),
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 8,
+    // name: 'PCS Business Centre',
+    // badge: 'Popular',
+    // rating: 4.5,
+    // area: 'Moghalrajpuram',
+    // location: 'Moghalrajpuram, Labbipet, Vijayawada',
+    // address: '40-6/3-3, Co-operative Bank Colony, opp. Gravity College, Moghalrajpuram, 520010, Vijayawada, Andhra Pradesh',
+    // // 40-6/3-3, Co-operative Bank Colony, opp. Gravity College, Moghalrajpuram, 520010 · 91 Google reviews
+    // price: '₹7,200',
+    // period: '/ Month',
+    // priceFormatted: '₹7,200 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('4704608977416470003'),
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 9,
+    // name: 'PROACTIVE Co-Working',
+    // badge: 'Standard',
+    // rating: 5.0,
+    // area: 'Moghalrajpuram',
+    // location: 'Lakshmi Nagar, Moghalrajpuram, Vijayawada',
+    // address: '40-1/1-30A, Lakshmi Nagar, Moghalrajpuram, Labbipet, 520010, Vijayawada, Andhra Pradesh',
+    // // 40-1/1-30A, Lakshmi Nagar, Moghalrajpuram, Labbipet, 520010 · 4 Google reviews
+    // price: 'On Request',
+    // period: '/ Month',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('14041405389917978040'),
+    // images: ['/images/placeholder.svg']
+  // },
 
   // ───────────── Kanuru / Sri Ramachandra Nagar ─────────────
-  {
-    id: 10,
-    name: 'K Business Spaces',
-    badge: 'Standard',
-    rating: 4.5,
-    area: 'Kanuru',
-    location: 'Sri Ramachandra Nagar, Kanuru, Vijayawada',
-    address: 'APEITA IT Tech Park, Sri Ramachandra Nagar, Kanuru, 520007, Vijayawada, Andhra Pradesh',
-    // APEITA IT Tech Park, Sri Ramachandra Nagar, Kanuru, 520007 · 62 Google reviews
-    price: 'On Request',
-    period: '/ Month',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('7322406984691800989'),
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 10,
+    // name: 'K Business Spaces',
+    // badge: 'Standard',
+    // rating: 4.5,
+    // area: 'Kanuru',
+    // location: 'Sri Ramachandra Nagar, Kanuru, Vijayawada',
+    // address: 'APEITA IT Tech Park, Sri Ramachandra Nagar, Kanuru, 520007, Vijayawada, Andhra Pradesh',
+    // // APEITA IT Tech Park, Sri Ramachandra Nagar, Kanuru, 520007 · 62 Google reviews
+    // price: 'On Request',
+    // period: '/ Month',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('7322406984691800989'),
+    // images: ['/images/placeholder.svg']
+  // },
 
   // ───────────── Gannavaram ─────────────
-  {
-    id: 11,
-    name: 'iSprout – Medha Towers',
-    badge: 'Premium',
-    rating: 4.9,
-    area: 'Gannavaram',
-    location: 'Kesarapalli IT Park, Gannavaram, Vijayawada',
-    address: 'Medha Towers, Sy No 53, IT Park Rd, Kesarapalli, Gannavaram, Vijayawada, Andhra Pradesh',
-    // Medha Towers, Sy No 53, IT Park Rd, Kesarapalli, Gannavaram · 23 Google reviews
-    price: '₹9,000',
-    period: '/ Month',
-    priceFormatted: '₹9,000 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('5372049163263082015'),
-    images: ['/images/placeholder.svg']
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 11,
+    // name: 'iSprout – Medha Towers',
+    // badge: 'Premium',
+    // rating: 4.9,
+    // area: 'Gannavaram',
+    // location: 'Kesarapalli IT Park, Gannavaram, Vijayawada',
+    // address: 'Medha Towers, Sy No 53, IT Park Rd, Kesarapalli, Gannavaram, Vijayawada, Andhra Pradesh',
+    // // Medha Towers, Sy No 53, IT Park Rd, Kesarapalli, Gannavaram · 23 Google reviews
+    // price: '₹9,000',
+    // period: '/ Month',
+    // priceFormatted: '₹9,000 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('5372049163263082015'),
+    // images: ['/images/placeholder.svg']
+  // }
 ];
 
 // Operating, but no genuine photos of the space published yet.
 export const vijayawadaCoworkingPendingPhotos = [
-  {
-    id: 12,
-    name: 'HQ by Regus – Bricks & Palms',
-    badge: 'Premium',
-    rating: 1.0,
-    area: 'Labbipet',
-    location: 'Mogalrajapuram, Labbipet, Vijayawada',
-    // Bricks & Palms, 36-14-3/2, Mogalrajapuram Rd, Shanti Nagar, Labbipet, 520010 · 1 Google review · only photos of other Regus centres published
-    price: '₹10,990',
-    period: '/ Month',
-    priceFormatted: '₹10,990 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('847299417804108113'),
-    images: []
-  },
-  {
-    id: 13,
-    name: 'IndiQube Pushkar',
-    badge: 'Premium',
-    rating: null,
-    area: 'Gunadala',
-    location: 'Gunadala, Vijayawada',
-    // NH 16 Service Rd, beside Bank of Baroda Regional Office, Gunadala, 520008 · not on Google Maps yet · only IndiQube brand photos from other cities published
-    price: '₹9,000',
-    period: '/ Month',
-    priceFormatted: '₹9,000 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=IndiQube+Pushkar+NH+16+Service+Rd+Gunadala+Vijayawada',
-    images: []
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 12,
+    // name: 'HQ by Regus – Bricks & Palms',
+    // badge: 'Premium',
+    // rating: 1.0,
+    // area: 'Labbipet',
+    // location: 'Mogalrajapuram, Labbipet, Vijayawada',
+    // // Bricks & Palms, 36-14-3/2, Mogalrajapuram Rd, Shanti Nagar, Labbipet, 520010 · 1 Google review · only photos of other Regus centres published
+    // price: '₹10,990',
+    // period: '/ Month',
+    // priceFormatted: '₹10,990 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('847299417804108113'),
+    // images: []
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 13,
+    // name: 'IndiQube Pushkar',
+    // badge: 'Premium',
+    // rating: null,
+    // area: 'Gunadala',
+    // location: 'Gunadala, Vijayawada',
+    // // NH 16 Service Rd, beside Bank of Baroda Regional Office, Gunadala, 520008 · not on Google Maps yet · only IndiQube brand photos from other cities published
+    // price: '₹9,000',
+    // period: '/ Month',
+    // priceFormatted: '₹9,000 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=IndiQube+Pushkar+NH+16+Service+Rd+Gunadala+Vijayawada',
+    // images: []
+  // }
 ];
 
 // Single listing page: the first 8 spaces show on top, the rest fill the sections below (Pune layout).

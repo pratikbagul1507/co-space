@@ -25,20 +25,21 @@ export const rishikeshCoworking = [
       '/images/rishikesh/6b01e5c0f2e843.webp'
     ]
   },
-  {
-    id: 2,
-    name: 'Alt Space',
-    badge: 'New Listing',
-    rating: null,
-    area: 'Tapovan',
-    location: 'Tapovan, Rishikesh',
-    price: '₹8,000',
-    period: '/ Month',
-    priceFormatted: '₹8,000 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Alt+Space+coworking+Tapovan+Rishikesh',
-    images: []
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 2,
+    // name: 'Alt Space',
+    // badge: 'New Listing',
+    // rating: null,
+    // area: 'Tapovan',
+    // location: 'Tapovan, Rishikesh',
+    // price: '₹8,000',
+    // period: '/ Month',
+    // priceFormatted: '₹8,000 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Alt+Space+coworking+Tapovan+Rishikesh',
+    // images: []
+  // },
   {
     id: 3,
     name: 'Himalayan Yoga Cafe (Cowork Cafe)',

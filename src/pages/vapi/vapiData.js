@@ -34,21 +34,22 @@ export const vapiCoworking = [
 
 // Announced / opening, but no genuine photos of the space published yet.
 export const vapiCoworkingPendingPhotos = [
-  {
-    id: 2,
-    name: 'Regus – I Square',
-    badge: 'Premium',
-    rating: null,
-    area: 'Chala',
-    location: 'Chala, Daman Road, Vapi',
-    // 4th Floor, Office 401–404, I Square, Chala Daman Road, Vapi, 396191 · Regus lists it as "opening soon" (earlier "Opens June 2026") · not yet on Google Maps
-    price: 'On Request',
-    period: '/ Month',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=I+Square+Chala+Daman+Road+Vapi',
-    images: []
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 2,
+    // name: 'Regus – I Square',
+    // badge: 'Premium',
+    // rating: null,
+    // area: 'Chala',
+    // location: 'Chala, Daman Road, Vapi',
+    // // 4th Floor, Office 401–404, I Square, Chala Daman Road, Vapi, 396191 · Regus lists it as "opening soon" (earlier "Opens June 2026") · not yet on Google Maps
+    // price: 'On Request',
+    // period: '/ Month',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=I+Square+Chala+Daman+Road+Vapi',
+    // images: []
+  // }
 ];
 
 // Single listing page: the first 8 spaces show on top, the rest fill the sections below (Pune layout).

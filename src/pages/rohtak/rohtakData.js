@@ -60,20 +60,21 @@ export const rohtakCoworking = [
       '/images/rohtak/ff91b8b8d9f4ac.webp'
     ]
   },
-  {
-    id: 4,
-    name: 'Nestaa Cowork',
-    badge: 'New Listing',
-    rating: null,
-    area: 'Mansarover Colony, Delhi Road',
-    location: 'Mansarover Colony, Delhi Road, Rohtak',
-    price: 'On Request',
-    period: '',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJhzzwU_CFDTkRkRzTEGEBSNY',
-    images: []
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 4,
+    // name: 'Nestaa Cowork',
+    // badge: 'New Listing',
+    // rating: null,
+    // area: 'Mansarover Colony, Delhi Road',
+    // location: 'Mansarover Colony, Delhi Road, Rohtak',
+    // price: 'On Request',
+    // period: '',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJhzzwU_CFDTkRkRzTEGEBSNY',
+    // images: []
+  // }
 ];
 
 export const rohtakSpaces = rohtakCoworking;

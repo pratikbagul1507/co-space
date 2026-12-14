@@ -5,26 +5,27 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // deskPrice / cabinPrice are per-seat monthly rates from the listings above; null shows "On request" on the detail page.
 
 export const aizawlSpaces = [
-  {
-    // PIN from CoworkingCafe and Office Hub; MyBranch's own page prints 796001.
-    id: 1,
-    name: 'MyBranch Coworking Space',
-    area: 'Zarkawt',
-    location: 'Zarkawt, Aizawl',
-    address: '1st Floor, Plot No-60/1969, House No-TN 62, Varte Plaza, Zarkawt Main Road, Zarkawt, Aizawl, Mizoram 796007',
-    phone: null,
-    hours: null,
-    amenities: ['High Speed WiFi', 'Air Conditioning', 'Meeting Rooms', 'Housekeeping', 'Private Cabins'],
-    price: '₹9,500',
-    period: '/ month',
-    priceFormatted: '₹9,500 / month',
-    deskPrice: null,
-    cabinPrice: '₹9,500',
-    priceNote: '1-person private office, Office Hub listing (12-month term)',
-    ctaText: 'Get Quote',
-    website: 'https://www.mybranch.co.in/coworking-space-in-aizawl-varte-plaza',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // // PIN from CoworkingCafe and Office Hub; MyBranch's own page prints 796001.
+    // id: 1,
+    // name: 'MyBranch Coworking Space',
+    // area: 'Zarkawt',
+    // location: 'Zarkawt, Aizawl',
+    // address: '1st Floor, Plot No-60/1969, House No-TN 62, Varte Plaza, Zarkawt Main Road, Zarkawt, Aizawl, Mizoram 796007',
+    // phone: null,
+    // hours: null,
+    // amenities: ['High Speed WiFi', 'Air Conditioning', 'Meeting Rooms', 'Housekeeping', 'Private Cabins'],
+    // price: '₹9,500',
+    // period: '/ month',
+    // priceFormatted: '₹9,500 / month',
+    // deskPrice: null,
+    // cabinPrice: '₹9,500',
+    // priceNote: '1-person private office, Office Hub listing (12-month term)',
+    // ctaText: 'Get Quote',
+    // website: 'https://www.mybranch.co.in/coworking-space-in-aizawl-varte-plaza',
+    // images: ['/images/placeholder.svg']
+  // },
   {
     // Low confidence: landmark only, and this looks like desks inside a consultancy office rather than a dedicated coworking centre — verify before publishing.
     id: 2,

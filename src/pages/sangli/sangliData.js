@@ -9,21 +9,22 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 const MAPS = (cid) => `https://maps.google.com/?cid=${cid}`;
 
 export const sangliCoworking = [
-  {
-    id: 117,
-    name: 'Ratna Coworking Space',
-    badge: 'Popular',
-    rating: 4.9,
-    area: 'South Shivaji Nagar',
-    location: 'South Shivaji Nagar, Sangli',
-    address: 'Nishant Colony, South Shivaji Nagar, Sangli 416416',
-    price: '₹4,500',
-    period: '/ Month',
-    priceFormatted: '₹4,500 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: MAPS('14034910727306010616'),
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 117,
+    // name: 'Ratna Coworking Space',
+    // badge: 'Popular',
+    // rating: 4.9,
+    // area: 'South Shivaji Nagar',
+    // location: 'South Shivaji Nagar, Sangli',
+    // address: 'Nishant Colony, South Shivaji Nagar, Sangli 416416',
+    // price: '₹4,500',
+    // period: '/ Month',
+    // priceFormatted: '₹4,500 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: MAPS('14034910727306010616'),
+    // images: ['/images/placeholder.svg']
+  // },
   {
     id: 119,
     name: 'CoDesk Coworking Spaces',

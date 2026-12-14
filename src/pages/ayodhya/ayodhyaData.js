@@ -4,46 +4,48 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // Google photo URLs can expire — refresh via the Places API before production.
 
 export const ayodhyaSpaces = [
-  {
-    id: 1,
-    name: 'Cubicles | Co-Working Spaces',
-    badge: 'Top Rated',
-    rating: 4.8,
-    reviewCount: 12,
-    area: 'Deokali',
-    location: 'Deokali, Ayodhya',
-    address: 'Avdhut Nagar, near Prem Kunj Garden, Deokali, Faizabad (Ayodhya), Uttar Pradesh 224135',
-    phone: '+91 90268 15200',
-    hours: '10:00 AM – 8:00 PM, daily',
-    amenities: ['Dedicated Desks', 'Meeting Areas', 'Coffee', 'Printing', 'Mail Handling', 'Storage', 'Reception'],
-    capacity: 16,
-    price: '₹3,000',
-    period: '/ month',
-    priceFormatted: '₹3,000 / month',
-    priceNote: 'Per desk, Office Hub listing (1–16 desks available)',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=3170817257395596178',
-    images: ['/images/placeholder.svg']
-  },
-  {
-    // Low confidence: only 1 review, no phone or hours listed — verify before publishing.
-    id: 2,
-    name: 'Mooz Offices India Pvt Ltd',
-    badge: 'New',
-    rating: 5.0,
-    reviewCount: 1,
-    area: 'Saketpuri',
-    location: 'Saketpuri, Ayodhya',
-    address: 'Q5GG+2V6, Saketpuri, Ayodhya Rd, Ashapur, Faizabad (Ayodhya), Uttar Pradesh 224001',
-    phone: null,
-    hours: null,
-    price: 'On request',
-    period: '',
-    priceFormatted: 'Price on request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=7538111381281412080',
-    images: ['/images/placeholder.svg']
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 1,
+    // name: 'Cubicles | Co-Working Spaces',
+    // badge: 'Top Rated',
+    // rating: 4.8,
+    // reviewCount: 12,
+    // area: 'Deokali',
+    // location: 'Deokali, Ayodhya',
+    // address: 'Avdhut Nagar, near Prem Kunj Garden, Deokali, Faizabad (Ayodhya), Uttar Pradesh 224135',
+    // phone: '+91 90268 15200',
+    // hours: '10:00 AM – 8:00 PM, daily',
+    // amenities: ['Dedicated Desks', 'Meeting Areas', 'Coffee', 'Printing', 'Mail Handling', 'Storage', 'Reception'],
+    // capacity: 16,
+    // price: '₹3,000',
+    // period: '/ month',
+    // priceFormatted: '₹3,000 / month',
+    // priceNote: 'Per desk, Office Hub listing (1–16 desks available)',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=3170817257395596178',
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // // Low confidence: only 1 review, no phone or hours listed — verify before publishing.
+    // id: 2,
+    // name: 'Mooz Offices India Pvt Ltd',
+    // badge: 'New',
+    // rating: 5.0,
+    // reviewCount: 1,
+    // area: 'Saketpuri',
+    // location: 'Saketpuri, Ayodhya',
+    // address: 'Q5GG+2V6, Saketpuri, Ayodhya Rd, Ashapur, Faizabad (Ayodhya), Uttar Pradesh 224001',
+    // phone: null,
+    // hours: null,
+    // price: 'On request',
+    // period: '',
+    // priceFormatted: 'Price on request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=7538111381281412080',
+    // images: ['/images/placeholder.svg']
+  // }
 ];
 
 export default ayodhyaSpaces;

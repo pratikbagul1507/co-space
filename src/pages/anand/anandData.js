@@ -5,46 +5,48 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // Google photo URLs can expire — refresh via the Places API before production.
 
 export const anandSpaces = [
-  {
-    id: 1,
-    name: 'MyBranch - Coworking Space in Anand',
-    badge: 'Top Rated',
-    rating: 5.0,
-    reviewCount: 5,
-    area: 'Railway Station Road',
-    location: 'Ganesh Chokdi, Anand',
-    address: '205/206, B Block, Shree Ram Arcade, Railway Station Rd, Ganesh Chokdi, Sardar Ganj, Anand, Gujarat 388001',
-    phone: '+91 84519 99506',
-    hours: '9:00 AM – 8:00 PM, Mon–Sat',
-    amenities: ['Coworking Desks', 'Private Cabins', 'Coffee & Tea', 'Parking'],
-    price: '₹7,000',
-    period: '/ month',
-    priceFormatted: '₹7,000 / month',
-    priceNote: 'Per desk, Office Hub listing (12-month term)',
-    ctaText: 'Get Quote',
-    website: 'https://bit.ly/4n6x2w1',
-    googleMapsUrl: 'https://maps.google.com/?cid=16904313333536719632',
-    images: ['/images/placeholder.svg']
-  },
-  {
-    id: 2,
-    name: 'Business Boxx',
-    badge: 'Popular',
-    rating: 4.9,
-    reviewCount: 9,
-    area: 'Vallabh Vidyanagar',
-    location: 'Vallabh Vidyanagar, Anand',
-    address: 'F-16, Mahadev Road, Vallabh Vidyanagar, Anand, Gujarat 388120',
-    phone: null,
-    hours: null,
-    amenities: ['Furnished Offices', 'Staff Support'],
-    price: 'On request',
-    period: '',
-    priceFormatted: 'Price on request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=16827560600191692044',
-    images: ['/images/placeholder.svg']
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 1,
+    // name: 'MyBranch - Coworking Space in Anand',
+    // badge: 'Top Rated',
+    // rating: 5.0,
+    // reviewCount: 5,
+    // area: 'Railway Station Road',
+    // location: 'Ganesh Chokdi, Anand',
+    // address: '205/206, B Block, Shree Ram Arcade, Railway Station Rd, Ganesh Chokdi, Sardar Ganj, Anand, Gujarat 388001',
+    // phone: '+91 84519 99506',
+    // hours: '9:00 AM – 8:00 PM, Mon–Sat',
+    // amenities: ['Coworking Desks', 'Private Cabins', 'Coffee & Tea', 'Parking'],
+    // price: '₹7,000',
+    // period: '/ month',
+    // priceFormatted: '₹7,000 / month',
+    // priceNote: 'Per desk, Office Hub listing (12-month term)',
+    // ctaText: 'Get Quote',
+    // website: 'https://bit.ly/4n6x2w1',
+    // googleMapsUrl: 'https://maps.google.com/?cid=16904313333536719632',
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 2,
+    // name: 'Business Boxx',
+    // badge: 'Popular',
+    // rating: 4.9,
+    // reviewCount: 9,
+    // area: 'Vallabh Vidyanagar',
+    // location: 'Vallabh Vidyanagar, Anand',
+    // address: 'F-16, Mahadev Road, Vallabh Vidyanagar, Anand, Gujarat 388120',
+    // phone: null,
+    // hours: null,
+    // amenities: ['Furnished Offices', 'Staff Support'],
+    // price: 'On request',
+    // period: '',
+    // priceFormatted: 'Price on request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=16827560600191692044',
+    // images: ['/images/placeholder.svg']
+  // }
 ];
 
 export default anandSpaces;

@@ -1571,13 +1571,13 @@ export const topKochiCoworkingLocations = [
     ctaText: "Explore Spaces"
   },
   // 3. Kaloor
-  {
-    id: "loc-kaloor",
-    name: "Kaloor",
-    title: "Coworking Space in Kaloor",
-    image: "/images/kochi/88da8678703d99.webp",
-    ctaText: "Explore Spaces"
-  },
+  // {
+    // id: "loc-kaloor",
+    // name: "Kaloor",
+    // title: "Coworking Space in Kaloor",
+    // image: "/images/kochi/88da8678703d99.webp",
+    // ctaText: "Explore Spaces"
+  // },
   // 4. Edappally
   {
     id: "loc-edappally",

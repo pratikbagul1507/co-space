@@ -11,25 +11,26 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // deskPrice / cabinPrice are per-seat monthly rates; null shows "On request" on the detail page.
 
 export const mangaluruMangaloreSpaces = [
-  {
-    // Sources: https://www.mybranch.co.in/coworking-space-in-mangaluru-inland-ornate , https://gofloaters.com/office-space/gooffice-40376-4-seater-private-cabin-inland-ornate-mangaluru/ , https://gofloaters.com/office-space/gooffice-40377-dedicated-desks-inland-ornate-mangaluru/
-    id: 1,
-    name: 'MyBranch Coworking Space',
-    area: 'Inland Ornate',
-    location: 'Inland Ornate, Mangaluru',
-    address: 'Shop No 204, Door No 13-12-1395/33, Inland Ornate Building, 2nd Floor, Navabharath Circle, Mangalore-575003',
-    phone: null,
-    hours: null,
-    amenities: ['High Speed WiFi', 'Air Conditioning', 'Meeting Rooms', 'Housekeeping', 'Private Cabins'],
-    price: '₹9,000',
-    period: '/ month',
-    priceFormatted: '₹9,000 / month',
-    deskPrice: '₹9,000',
-    cabinPrice: null,
-    priceNote: 'Per desk, GoFloaters listing',
-    ctaText: 'Get Quote',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // // Sources: https://www.mybranch.co.in/coworking-space-in-mangaluru-inland-ornate , https://gofloaters.com/office-space/gooffice-40376-4-seater-private-cabin-inland-ornate-mangaluru/ , https://gofloaters.com/office-space/gooffice-40377-dedicated-desks-inland-ornate-mangaluru/
+    // id: 1,
+    // name: 'MyBranch Coworking Space',
+    // area: 'Inland Ornate',
+    // location: 'Inland Ornate, Mangaluru',
+    // address: 'Shop No 204, Door No 13-12-1395/33, Inland Ornate Building, 2nd Floor, Navabharath Circle, Mangalore-575003',
+    // phone: null,
+    // hours: null,
+    // amenities: ['High Speed WiFi', 'Air Conditioning', 'Meeting Rooms', 'Housekeeping', 'Private Cabins'],
+    // price: '₹9,000',
+    // period: '/ month',
+    // priceFormatted: '₹9,000 / month',
+    // deskPrice: '₹9,000',
+    // cabinPrice: null,
+    // priceNote: 'Per desk, GoFloaters listing',
+    // ctaText: 'Get Quote',
+    // images: ['/images/placeholder.svg']
+  // },
   {
     // Sources: https://www.qdesq.com/brand/wrkwrk-mindspace/yeyyadi-managalore-man010
     id: 2,

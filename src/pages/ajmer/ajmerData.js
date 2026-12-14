@@ -7,49 +7,52 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 
 export const ajmerSpaces = [
   // ---------- Dedicated coworking ----------
-  {
-    id: 1,
-    name: 'MyBranch - Coworking Space in Ajmer',
-    badge: 'Top Rated',
-    rating: 4.9,
-    area: 'Aravali Vihar',
-    location: '3rd Floor, Kamleshwaram, Plot No 88, behind Vaishali Petrol Pump, Aravali Vihar Colony, Ajmer',
-    price: '₹6,500',
-    period: '/ month',
-    priceFormatted: '₹6,500 / month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=12720813406357861888',
-    images: ['/images/placeholder.svg']
-  },
-  {
-    id: 2,
-    name: 'Chhaon Co-Working',
-    badge: 'Lake View',
-    rating: 5.0,
-    area: 'Ana Sagar',
-    location: 'Third Floor, Plot-14, Ana Sagar Circular Rd, opp. Anasagar Chaupati Garden, Ganapati Nagar, Ajmer',
-    price: 'On request',
-    period: '',
-    priceFormatted: 'Price on request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=1766221743610384731',
-    images: ['/images/placeholder.svg']
-  },
-  {
-    // Low confidence: only 2 Google reviews, no phone listed — verify before publishing.
-    id: 3,
-    name: 'Ajmer Co Working Space',
-    badge: 'New',
-    rating: 5.0,
-    area: 'Vaishali Nagar',
-    location: 'C21, Vaishali Rd, near Bikaner Mishthan Bhandar, Saket Colony, Vaishali Nagar, Ajmer',
-    price: 'On request',
-    period: '',
-    priceFormatted: 'Price on request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=770113030089553859',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 1,
+    // name: 'MyBranch - Coworking Space in Ajmer',
+    // badge: 'Top Rated',
+    // rating: 4.9,
+    // area: 'Aravali Vihar',
+    // location: '3rd Floor, Kamleshwaram, Plot No 88, behind Vaishali Petrol Pump, Aravali Vihar Colony, Ajmer',
+    // price: '₹6,500',
+    // period: '/ month',
+    // priceFormatted: '₹6,500 / month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=12720813406357861888',
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 2,
+    // name: 'Chhaon Co-Working',
+    // badge: 'Lake View',
+    // rating: 5.0,
+    // area: 'Ana Sagar',
+    // location: 'Third Floor, Plot-14, Ana Sagar Circular Rd, opp. Anasagar Chaupati Garden, Ganapati Nagar, Ajmer',
+    // price: 'On request',
+    // period: '',
+    // priceFormatted: 'Price on request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=1766221743610384731',
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // // Low confidence: only 2 Google reviews, no phone listed — verify before publishing.
+    // id: 3,
+    // name: 'Ajmer Co Working Space',
+    // badge: 'New',
+    // rating: 5.0,
+    // area: 'Vaishali Nagar',
+    // location: 'C21, Vaishali Rd, near Bikaner Mishthan Bhandar, Saket Colony, Vaishali Nagar, Ajmer',
+    // price: 'On request',
+    // period: '',
+    // priceFormatted: 'Price on request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=770113030089553859',
+    // images: ['/images/placeholder.svg']
+  // },
 ];
 
 export default ajmerSpaces;

@@ -6,84 +6,88 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // Google photo URLs can expire — refresh via the Places API before production.
 
 export const alwarSpaces = [
-  {
-    id: 1,
-    name: 'Dhanu Workspace',
-    badge: 'Popular',
-    rating: 3.8,
-    reviewCount: 5,
-    area: 'Daudpur',
-    location: 'Daudpur, Alwar',
-    address: '200 Ft Rd, near Sundarvan Resort, Daudpur, Alwar, Rajasthan 301001',
-    phone: '+91 96360 34734',
-    hours: '10:00 AM – 7:00 PM, Mon–Sat',
-    price: 'On request',
-    period: '',
-    priceFormatted: 'Price on request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=1216634106982811601',
-    images: ['/images/placeholder.svg']
-  },
-  {
-    // Only 1 review, no phone listed — verify before publishing.
-    id: 2,
-    name: 'Som Prabha Work Space',
-    badge: 'New',
-    rating: 5.0,
-    reviewCount: 1,
-    area: 'Katori Wala Tibara',
-    location: 'Katori Wala Tibara, Alwar',
-    address: 'Som Prabha Tower, Gate No 3, Katori Wala Tibara, opposite Shalimar, Alwar, Rajasthan 301001',
-    phone: null,
-    hours: '9:30 AM – 7:00 PM, Mon–Sat',
-    price: 'On request',
-    period: '',
-    priceFormatted: 'Price on request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=10138683932203161606',
-    images: ['/images/placeholder.svg']
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 1,
+    // name: 'Dhanu Workspace',
+    // badge: 'Popular',
+    // rating: 3.8,
+    // reviewCount: 5,
+    // area: 'Daudpur',
+    // location: 'Daudpur, Alwar',
+    // address: '200 Ft Rd, near Sundarvan Resort, Daudpur, Alwar, Rajasthan 301001',
+    // phone: '+91 96360 34734',
+    // hours: '10:00 AM – 7:00 PM, Mon–Sat',
+    // price: 'On request',
+    // period: '',
+    // priceFormatted: 'Price on request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=1216634106982811601',
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // // Only 1 review, no phone listed — verify before publishing.
+    // id: 2,
+    // name: 'Som Prabha Work Space',
+    // badge: 'New',
+    // rating: 5.0,
+    // reviewCount: 1,
+    // area: 'Katori Wala Tibara',
+    // location: 'Katori Wala Tibara, Alwar',
+    // address: 'Som Prabha Tower, Gate No 3, Katori Wala Tibara, opposite Shalimar, Alwar, Rajasthan 301001',
+    // phone: null,
+    // hours: '9:30 AM – 7:00 PM, Mon–Sat',
+    // price: 'On request',
+    // period: '',
+    // priceFormatted: 'Price on request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=10138683932203161606',
+    // images: ['/images/placeholder.svg']
+  // }
 ];
 
 export const bhiwadiSpaces = [
-  {
-    // No reviews; Google also tags it as a real-estate agency — verify by phone.
-    id: 1,
-    name: 'Co Working Space - AR Complex',
-    badge: 'New',
-    rating: null,
-    reviewCount: 0,
-    area: 'Alwar Bypass Road',
-    location: 'Alwar Bypass Road, Bhiwadi',
-    address: 'Shop No. 301, 3rd Floor, AR Complex, Bhiwadi Alwar Bypass Rd, near Cosmos, Bhiwadi, Rajasthan 301019',
-    phone: '+91 70090 90300',
-    hours: 'Open 24 hours',
-    price: 'On request',
-    period: '',
-    priceFormatted: 'Price on request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=9129963996296330791',
-    images: ['/images/placeholder.svg']
-  },
-  {
-    // Not affiliated with WeWork. No reviews; also tagged as real-estate agency — verify by phone.
-    id: 2,
-    name: 'WeWork Together - CoWorking Space',
-    badge: 'New',
-    rating: null,
-    reviewCount: 0,
-    area: 'Alwar Bypass Road',
-    location: 'Alwar Bypass Road, Bhiwadi',
-    address: 'Near Genesis Mall, Alwar Bypass Rd, Bhiwadi, Rajasthan 301019',
-    phone: '+91 78911 28115',
-    hours: '9:00 AM – 9:00 PM, daily',
-    price: 'On request',
-    period: '',
-    priceFormatted: 'Price on request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=13520633085721244161',
-    images: ['/images/placeholder.svg']
-  }
+  // [hidden: photos not available]
+  // {
+    // // No reviews; Google also tags it as a real-estate agency — verify by phone.
+    // id: 1,
+    // name: 'Co Working Space - AR Complex',
+    // badge: 'New',
+    // rating: null,
+    // reviewCount: 0,
+    // area: 'Alwar Bypass Road',
+    // location: 'Alwar Bypass Road, Bhiwadi',
+    // address: 'Shop No. 301, 3rd Floor, AR Complex, Bhiwadi Alwar Bypass Rd, near Cosmos, Bhiwadi, Rajasthan 301019',
+    // phone: '+91 70090 90300',
+    // hours: 'Open 24 hours',
+    // price: 'On request',
+    // period: '',
+    // priceFormatted: 'Price on request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=9129963996296330791',
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // // Not affiliated with WeWork. No reviews; also tagged as real-estate agency — verify by phone.
+    // id: 2,
+    // name: 'WeWork Together - CoWorking Space',
+    // badge: 'New',
+    // rating: null,
+    // reviewCount: 0,
+    // area: 'Alwar Bypass Road',
+    // location: 'Alwar Bypass Road, Bhiwadi',
+    // address: 'Near Genesis Mall, Alwar Bypass Rd, Bhiwadi, Rajasthan 301019',
+    // phone: '+91 78911 28115',
+    // hours: '9:00 AM – 9:00 PM, daily',
+    // price: 'On request',
+    // period: '',
+    // priceFormatted: 'Price on request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=13520633085721244161',
+    // images: ['/images/placeholder.svg']
+  // }
 ];
 
 // True when a space has a real price; 'On request' / empty / null show "Price on request" instead.

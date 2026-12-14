@@ -315,62 +315,66 @@ export const chhatrapatiSambhajinagarCoworking = [
 // Kept separate (and out of every listing, grid and area tile) so the UI never renders an
 // empty or wrong gallery. Move an entry into the array above once real photos are found.
 export const chhatrapatiSambhajinagarCoworkingPendingPhotos = [
-  {
-    id: 15,
-    name: 'Regus – Tayal Business Park',
-    badge: 'Premium',
-    rating: null,
-    area: 'Adalat Road',
-    location: 'Adalat Road, Chhatrapati Sambhajinagar',
-    address: 'Satish Motors (P) Ltd, Adalat Rd, opp. District Court, Chintamani Colony, Chhatrapati Sambhajinagar, Maharashtra 431001',
-    price: '₹4,050',
-    period: '/ Month',
-    priceFormatted: '₹4,050 / Month',
-    ctaText: 'Get Quote',
-    images: [] // Regus shows only generic photos from other cities for this centre — excluded
-  },
-  {
-    id: 16,
-    name: 'Cubex Coworks',
-    badge: 'New',
-    rating: 5.0,
-    area: 'CIDCO',
-    location: 'Connaught Place, CIDCO, Chhatrapati Sambhajinagar',
-    address: 'C-201, Kailash Arcade, Connaught Place, CIDCO, Chhatrapati Sambhajinagar, Maharashtra 431003',
-    price: 'On Request',
-    period: '',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    images: []
-  },
-  {
-    id: 17,
-    name: 'Tipping Point Coworking Space',
-    badge: 'Standard',
-    rating: 4.0,
-    area: 'MIDC Chikalthana',
-    location: 'MIDC Chikalthana, Chhatrapati Sambhajinagar',
-    address: 'STPI building, MIDC Chikalthana, Chhatrapati Sambhajinagar, Maharashtra 431006',
-    price: 'On Request',
-    period: '',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    images: []
-  },
-  {
-    id: 18,
-    name: 'Core IT Solutions Co-Working Space',
-    badge: 'Budget',
-    rating: null,
-    area: 'CIDCO',
-    location: 'Connaught Place, CIDCO, Chhatrapati Sambhajinagar',
-    address: 'Shop No. 5, Tulsi Arcade, Connaught Place, CIDCO, Chhatrapati Sambhajinagar, Maharashtra 431003',
-    price: '₹4,499',
-    period: '/ Month',
-    priceFormatted: '₹4,499 / Month',
-    ctaText: 'Get Quote',
-    images: []
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 15,
+    // name: 'Regus – Tayal Business Park',
+    // badge: 'Premium',
+    // rating: null,
+    // area: 'Adalat Road',
+    // location: 'Adalat Road, Chhatrapati Sambhajinagar',
+    // address: 'Satish Motors (P) Ltd, Adalat Rd, opp. District Court, Chintamani Colony, Chhatrapati Sambhajinagar, Maharashtra 431001',
+    // price: '₹4,050',
+    // period: '/ Month',
+    // priceFormatted: '₹4,050 / Month',
+    // ctaText: 'Get Quote',
+    // images: [] // Regus shows only generic photos from other cities for this centre — excluded
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 16,
+    // name: 'Cubex Coworks',
+    // badge: 'New',
+    // rating: 5.0,
+    // area: 'CIDCO',
+    // location: 'Connaught Place, CIDCO, Chhatrapati Sambhajinagar',
+    // address: 'C-201, Kailash Arcade, Connaught Place, CIDCO, Chhatrapati Sambhajinagar, Maharashtra 431003',
+    // price: 'On Request',
+    // period: '',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // images: []
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 17,
+    // name: 'Tipping Point Coworking Space',
+    // badge: 'Standard',
+    // rating: 4.0,
+    // area: 'MIDC Chikalthana',
+    // location: 'MIDC Chikalthana, Chhatrapati Sambhajinagar',
+    // address: 'STPI building, MIDC Chikalthana, Chhatrapati Sambhajinagar, Maharashtra 431006',
+    // price: 'On Request',
+    // period: '',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // images: []
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 18,
+    // name: 'Core IT Solutions Co-Working Space',
+    // badge: 'Budget',
+    // rating: null,
+    // area: 'CIDCO',
+    // location: 'Connaught Place, CIDCO, Chhatrapati Sambhajinagar',
+    // address: 'Shop No. 5, Tulsi Arcade, Connaught Place, CIDCO, Chhatrapati Sambhajinagar, Maharashtra 431003',
+    // price: '₹4,499',
+    // period: '/ Month',
+    // priceFormatted: '₹4,499 / Month',
+    // ctaText: 'Get Quote',
+    // images: []
+  // }
 ];
 
 // Only spaces with real photos are listed.

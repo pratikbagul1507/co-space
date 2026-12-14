@@ -76,20 +76,21 @@ export const ranchiCoworking = [
       '/images/ranchi/8bef96eb4d4f5e.webp'
     ]
   },
-  {
-    id: 5,
-    name: 'BlueOffice Workspace',
-    badge: 'Top Rated',
-    rating: 4.9,
-    area: 'Kokar Road',
-    location: 'Kokar Road, Ranchi',
-    price: 'On Request',
-    period: '',
-    priceFormatted: 'Price on Request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJq6prWE_j9DkRzdhI2odlphY',
-    images: []
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 5,
+    // name: 'BlueOffice Workspace',
+    // badge: 'Top Rated',
+    // rating: 4.9,
+    // area: 'Kokar Road',
+    // location: 'Kokar Road, Ranchi',
+    // price: 'On Request',
+    // period: '',
+    // priceFormatted: 'Price on Request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJq6prWE_j9DkRzdhI2odlphY',
+    // images: []
+  // },
   {
     id: 6,
     name: 'Magic Touch CoWorking',
@@ -177,20 +178,21 @@ export const ranchiCoworking = [
       '/images/ranchi/c912c8b501b729.webp'
     ]
   },
-  {
-    id: 11,
-    name: 'Paragon Finance Campus',
-    badge: 'New Listing',
-    rating: null,
-    area: 'Lalpur Kokar Road',
-    location: 'Lalpur Kokar Road, Ranchi',
-    price: '₹6,000',
-    period: '/ Month',
-    priceFormatted: '₹6,000 / Month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Paragon+Finance+Campus+coworking+Ranchi',
-    images: []
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 11,
+    // name: 'Paragon Finance Campus',
+    // badge: 'New Listing',
+    // rating: null,
+    // area: 'Lalpur Kokar Road',
+    // location: 'Lalpur Kokar Road, Ranchi',
+    // price: '₹6,000',
+    // period: '/ Month',
+    // priceFormatted: '₹6,000 / Month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Paragon+Finance+Campus+coworking+Ranchi',
+    // images: []
+  // }
 ];
 
 

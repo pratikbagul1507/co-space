@@ -8,25 +8,26 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // deskPrice / cabinPrice are per-seat monthly rates; null shows "On request" on the detail page.
 
 export const kanpurSpaces = [
-  {
-    // Sources: https://www.mybranch.co.in/coworking-space-in-kanpur-kan-chambers , https://www.qdesq.com/brand/my-branch/arya-nagar-kanpur-knp008 , https://coworkingers.com/listing/mybranch-services-pvt-ltd-8/ , https://gofloaters.com/office-space/gooffice-40324-4-seater-private-cabin-kan-chambers-kanpur/ , https://gofloaters.com/office-space/gooffice-40325-dedicated-desks-kan-chambers-kanpur/
-    id: 1,
-    name: 'MyBranch Coworking Space',
-    area: 'Arya Nagar',
-    location: 'Arya Nagar, Kanpur',
-    address: '2nd Floor , TSP Tower, 9/46/A- (1), Arya Nagar, Benajhabar Road, Kanpur, Uttar Pradesh 208012',
-    phone: null,
-    hours: null,
-    amenities: ['High Speed WiFi', 'Air Conditioning', 'Meeting Rooms', 'Housekeeping', 'Private Cabins'],
-    price: '₹7,000',
-    period: '/ month',
-    priceFormatted: '₹7,000 / month',
-    deskPrice: '₹7,000',
-    cabinPrice: null,
-    priceNote: 'Per desk, Qdesq listing',
-    ctaText: 'Get Quote',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // // Sources: https://www.mybranch.co.in/coworking-space-in-kanpur-kan-chambers , https://www.qdesq.com/brand/my-branch/arya-nagar-kanpur-knp008 , https://coworkingers.com/listing/mybranch-services-pvt-ltd-8/ , https://gofloaters.com/office-space/gooffice-40324-4-seater-private-cabin-kan-chambers-kanpur/ , https://gofloaters.com/office-space/gooffice-40325-dedicated-desks-kan-chambers-kanpur/
+    // id: 1,
+    // name: 'MyBranch Coworking Space',
+    // area: 'Arya Nagar',
+    // location: 'Arya Nagar, Kanpur',
+    // address: '2nd Floor , TSP Tower, 9/46/A- (1), Arya Nagar, Benajhabar Road, Kanpur, Uttar Pradesh 208012',
+    // phone: null,
+    // hours: null,
+    // amenities: ['High Speed WiFi', 'Air Conditioning', 'Meeting Rooms', 'Housekeeping', 'Private Cabins'],
+    // price: '₹7,000',
+    // period: '/ month',
+    // priceFormatted: '₹7,000 / month',
+    // deskPrice: '₹7,000',
+    // cabinPrice: null,
+    // priceNote: 'Per desk, Qdesq listing',
+    // ctaText: 'Get Quote',
+    // images: ['/images/placeholder.svg']
+  // },
   {
     // Sources: https://www.qdesq.com/brand/cowo24x7/mall-road-kanpur-knp007
     id: 2,

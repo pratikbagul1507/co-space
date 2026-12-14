@@ -14,25 +14,26 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // deskPrice / cabinPrice are per-seat monthly rates; null shows "On request" on the detail page.
 
 export const ludhianaSpaces = [
-  {
-    // Sources: https://www.mybranch.co.in/coworking-space-in-ludhiana-feroz-gandhi-market , https://www.qdesq.com/brand/my-branch/gurdev-nagar-ludhiana-ldn006 , https://www.qdesq.com/brand/my-branch/ferozpur-road-ludhiana-ldn001 , https://coworkingers.com/listing/mybranch-services-pvt-ltd-2/ , https://gofloaters.com/office-space/gooffice-40328-4-seater-private-cabin-sandhu-tower-ludhiana/ , https://gofloaters.com/office-space/gooffice-40329-dedicated-desks-sandhu-tower-ludhiana/ , https://gofloaters.com/office-space/gooffice-40326-4-seater-private-cabin-feroz-gandhi-market-ludhiana/ , https://gofloaters.com/office-space/gooffice-40327-dedicated-desks-feroz-gandhi-market-ludhiana/
-    id: 1,
-    name: 'MyBranch Coworking Space',
-    area: 'Gurdev Nagar',
-    location: 'Gurdev Nagar, Ludhiana',
-    address: '3rd Floor, Property Number 751/120, Zone-D, Block-26, Firoz Gandhi Market, Ludhiana, Punjab- 141001',
-    phone: null,
-    hours: null,
-    amenities: ['High Speed WiFi', 'Air Conditioning', 'Meeting Rooms', 'Housekeeping', 'Private Cabins'],
-    price: '₹8,000',
-    period: '/ month',
-    priceFormatted: '₹8,000 / month',
-    deskPrice: '₹8,000',
-    cabinPrice: null,
-    priceNote: 'Per desk, Qdesq listing',
-    ctaText: 'Get Quote',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // // Sources: https://www.mybranch.co.in/coworking-space-in-ludhiana-feroz-gandhi-market , https://www.qdesq.com/brand/my-branch/gurdev-nagar-ludhiana-ldn006 , https://www.qdesq.com/brand/my-branch/ferozpur-road-ludhiana-ldn001 , https://coworkingers.com/listing/mybranch-services-pvt-ltd-2/ , https://gofloaters.com/office-space/gooffice-40328-4-seater-private-cabin-sandhu-tower-ludhiana/ , https://gofloaters.com/office-space/gooffice-40329-dedicated-desks-sandhu-tower-ludhiana/ , https://gofloaters.com/office-space/gooffice-40326-4-seater-private-cabin-feroz-gandhi-market-ludhiana/ , https://gofloaters.com/office-space/gooffice-40327-dedicated-desks-feroz-gandhi-market-ludhiana/
+    // id: 1,
+    // name: 'MyBranch Coworking Space',
+    // area: 'Gurdev Nagar',
+    // location: 'Gurdev Nagar, Ludhiana',
+    // address: '3rd Floor, Property Number 751/120, Zone-D, Block-26, Firoz Gandhi Market, Ludhiana, Punjab- 141001',
+    // phone: null,
+    // hours: null,
+    // amenities: ['High Speed WiFi', 'Air Conditioning', 'Meeting Rooms', 'Housekeeping', 'Private Cabins'],
+    // price: '₹8,000',
+    // period: '/ month',
+    // priceFormatted: '₹8,000 / month',
+    // deskPrice: '₹8,000',
+    // cabinPrice: null,
+    // priceNote: 'Per desk, Qdesq listing',
+    // ctaText: 'Get Quote',
+    // images: ['/images/placeholder.svg']
+  // },
   {
     // Sources: https://www.qdesq.com/brand/coworks-by-stm/mall-enclave-ludhiana-ldn009
     id: 2,

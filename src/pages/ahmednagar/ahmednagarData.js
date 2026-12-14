@@ -5,22 +5,23 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // Google photo URLs can expire — refresh via the Places API before production.
 
 export const ahmednagarSpaces = [
-  {
-    id: 1,
-    name: 'Cozy Coworking',
-    badge: 'Top Rated',
-    rating: 5.0,
-    reviewCount: 6,
-    area: 'Sahakar Nagar',
-    location: 'Sahakar Nagar, Ahilyanagar',
-    address: '1st Floor, Bhagawati Towers, Pipeline Rd, near Bharat Gas Godown, Meghraj Colony, Sahakar Nagar, Ahilyanagar, Maharashtra 414003',
-    price: 'On request',
-    period: '',
-    priceFormatted: 'Price on request',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=7109497752792594117',
-    images: ['/images/placeholder.svg']
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 1,
+    // name: 'Cozy Coworking',
+    // badge: 'Top Rated',
+    // rating: 5.0,
+    // reviewCount: 6,
+    // area: 'Sahakar Nagar',
+    // location: 'Sahakar Nagar, Ahilyanagar',
+    // address: '1st Floor, Bhagawati Towers, Pipeline Rd, near Bharat Gas Godown, Meghraj Colony, Sahakar Nagar, Ahilyanagar, Maharashtra 414003',
+    // price: 'On request',
+    // period: '',
+    // priceFormatted: 'Price on request',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=7109497752792594117',
+    // images: ['/images/placeholder.svg']
+  // }
 ];
 
 export default ahmednagarSpaces;

@@ -1000,19 +1000,20 @@ export const gurugramSpaces = [
     ]
   },
   // 48. The OfficeBay - Manesar
-  {
-    id: 48,
-    name: 'The OfficeBay',
-    badge: 'Popular',
-    rating: 3.6,
-    area: 'Manesar',
-    location: 'Manesar, Gurgaon',
-    price: '₹4,999',
-    period: '/ Month',
-    priceFormatted: '₹4,999 / Month',
-    ctaText: 'Get Quote',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 48,
+    // name: 'The OfficeBay',
+    // badge: 'Popular',
+    // rating: 3.6,
+    // area: 'Manesar',
+    // location: 'Manesar, Gurgaon',
+    // price: '₹4,999',
+    // period: '/ Month',
+    // priceFormatted: '₹4,999 / Month',
+    // ctaText: 'Get Quote',
+    // images: ['/images/placeholder.svg']
+  // },
   // 49. Vatika Business Centre Vatika Triangle - MG Road
   {
     id: 49,
@@ -1654,19 +1655,20 @@ export const gurugramSpaces = [
 
     ]
   },
-  {
-    id: 79,
-    name: 'One Culture Tech Garden',
-    badge: 'Popular',
-    rating: 4.0,
-    area: 'Sector 35',
-    location: 'Sector 35, Gurgaon',
-    price: '₹7,999',
-    period: '/ Month',
-    priceFormatted: '₹7,999 / Month',
-    ctaText: 'Get Quote',
-    images: [] // TODO: add images
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 79,
+    // name: 'One Culture Tech Garden',
+    // badge: 'Popular',
+    // rating: 4.0,
+    // area: 'Sector 35',
+    // location: 'Sector 35, Gurgaon',
+    // price: '₹7,999',
+    // period: '/ Month',
+    // priceFormatted: '₹7,999 / Month',
+    // ctaText: 'Get Quote',
+    // images: [] // TODO: add images
+  // },
   // 79. One Culture Tech Garden - Sector 35
   // 80. Oahfeo Workspaces Backyard - Sector 39
   {
@@ -1765,19 +1767,20 @@ export const gurugramSpaces = [
     ]
   },
   // 85. Startup Office 101 - Golf Course Road
-  {
-    id: 85,
-    name: 'Startup Office 101',
-    badge: 'Popular',
-    rating: 5.0,
-    area: 'Golf Course Road',
-    location: 'Golf Course Road, Gurgaon',
-    price: '₹11,999',
-    period: '/ Month',
-    priceFormatted: '₹11,999 / Month',
-    ctaText: 'Get Quote',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 85,
+    // name: 'Startup Office 101',
+    // badge: 'Popular',
+    // rating: 5.0,
+    // area: 'Golf Course Road',
+    // location: 'Golf Course Road, Gurgaon',
+    // price: '₹11,999',
+    // period: '/ Month',
+    // priceFormatted: '₹11,999 / Month',
+    // ctaText: 'Get Quote',
+    // images: ['/images/placeholder.svg']
+  // },
   // 86. Regus Unitech Cyber Park 2 - Sector 39
   {
     id: 86,
@@ -1940,19 +1943,20 @@ export const gurugramSpaces = [
       '/images/gurugram/33c0ce966f7000.webp'
     ]
   },
-  {
-    id: 94,
-    name: 'Green Gold 56',
-    badge: 'Popular',
-    rating: 5.0,
-    area: 'Golf Course Road',
-    location: 'Golf Course Road, Gurgaon',
-    price: '₹9,999',
-    period: '/ Month',
-    priceFormatted: '₹9,999 / Month',
-    ctaText: 'Get Quote',
-    images: [] // TODO: add images
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 94,
+    // name: 'Green Gold 56',
+    // badge: 'Popular',
+    // rating: 5.0,
+    // area: 'Golf Course Road',
+    // location: 'Golf Course Road, Gurgaon',
+    // price: '₹9,999',
+    // period: '/ Month',
+    // priceFormatted: '₹9,999 / Month',
+    // ctaText: 'Get Quote',
+    // images: [] // TODO: add images
+  // },
   // 94. Green Gold 56 - Golf Course Road
   // 95. SupremeWork Ocus Technopolies - Golf Course Road
   {
@@ -2129,19 +2133,20 @@ export const gurugramSpaces = [
     ]
   },
   // 104. Startup Offices India - Golf Course Road
-  {
-    id: 104,
-    name: 'Startup Offices India',
-    badge: 'Popular',
-    rating: 5.0,
-    area: 'Golf Course Road',
-    location: 'Golf Course Road, Gurgaon',
-    price: '₹7,499',
-    period: '/ Month',
-    priceFormatted: '₹7,499 / Month',
-    ctaText: 'Get Quote',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 104,
+    // name: 'Startup Offices India',
+    // badge: 'Popular',
+    // rating: 5.0,
+    // area: 'Golf Course Road',
+    // location: 'Golf Course Road, Gurgaon',
+    // price: '₹7,499',
+    // period: '/ Month',
+    // priceFormatted: '₹7,499 / Month',
+    // ctaText: 'Get Quote',
+    // images: ['/images/placeholder.svg']
+  // },
   // 105. Collabora8 - MG Road
   {
     id: 105,
@@ -2162,19 +2167,20 @@ export const gurugramSpaces = [
     ]
   },
   // 106. Whizdom Club - Golf Course Road
-  {
-    id: 106,
-    name: 'Whizdom Club',
-    badge: 'Popular',
-    rating: 5.0,
-    area: 'Golf Course Road',
-    location: 'Golf Course Road, Gurgaon',
-    price: '₹18,999',
-    period: '/ Month',
-    priceFormatted: '₹18,999 / Month',
-    ctaText: 'Get Quote',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 106,
+    // name: 'Whizdom Club',
+    // badge: 'Popular',
+    // rating: 5.0,
+    // area: 'Golf Course Road',
+    // location: 'Golf Course Road, Gurgaon',
+    // price: '₹18,999',
+    // period: '/ Month',
+    // priceFormatted: '₹18,999 / Month',
+    // ctaText: 'Get Quote',
+    // images: ['/images/placeholder.svg']
+  // },
   // 107. AltF MPD Tower - Golf Course Road
   {
     id: 107,
@@ -2260,19 +2266,20 @@ export const gurugramSpaces = [
     ]
   },
   // 111. Skootr - DLF Cyber City
-  {
-    id: 111,
-    name: 'Skootr',
-    badge: 'Popular',
-    rating: 5.0,
-    area: 'DLF Cyber City',
-    location: 'DLF Cyber City, Gurgaon',
-    price: '₹24,999',
-    period: '/ Month',
-    priceFormatted: '₹24,999 / Month',
-    ctaText: 'Get Quote',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 111,
+    // name: 'Skootr',
+    // badge: 'Popular',
+    // rating: 5.0,
+    // area: 'DLF Cyber City',
+    // location: 'DLF Cyber City, Gurgaon',
+    // price: '₹24,999',
+    // period: '/ Month',
+    // priceFormatted: '₹24,999 / Month',
+    // ctaText: 'Get Quote',
+    // images: ['/images/placeholder.svg']
+  // },
   // 112. Acquir Brickworks - Sector 18
   {
     id: 112,
@@ -2350,19 +2357,20 @@ export const gurugramSpaces = [
       '/images/gurugram/06059a6aba9adb.webp'
     ]
   },
-  {
-    id: 116,
-    name: 'GC Towers',
-    badge: 'Popular',
-    rating: 5.0,
-    area: 'Udyog Vihar',
-    location: 'Udyog Vihar, Gurgaon',
-    price: '₹6,999',
-    period: '/ Month',
-    priceFormatted: '₹6,999 / Month',
-    ctaText: 'Get Quote',
-    images: [] // TODO: add images
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 116,
+    // name: 'GC Towers',
+    // badge: 'Popular',
+    // rating: 5.0,
+    // area: 'Udyog Vihar',
+    // location: 'Udyog Vihar, Gurgaon',
+    // price: '₹6,999',
+    // period: '/ Month',
+    // priceFormatted: '₹6,999 / Month',
+    // ctaText: 'Get Quote',
+    // images: [] // TODO: add images
+  // },
   // 116. GC Towers - Udyog Vihar
   // 117. Infrapro Spaces - Sector 44
   {
@@ -2406,19 +2414,20 @@ export const gurugramSpaces = [
       '/images/gurugram/555afc38eb87ac.webp'
     ]
   },
-  {
-    id: 119,
-    name: 'Easy Works Space',
-    badge: 'Premium',
-    rating: 4.3,
-    area: 'Sector 48',
-    location: 'Sector 48, Gurgaon',
-    price: '₹5,900',
-    period: '/ Month',
-    priceFormatted: '₹5,900 / Month',
-    ctaText: 'Get Quote',
-    images: [] // TODO: add images
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 119,
+    // name: 'Easy Works Space',
+    // badge: 'Premium',
+    // rating: 4.3,
+    // area: 'Sector 48',
+    // location: 'Sector 48, Gurgaon',
+    // price: '₹5,900',
+    // period: '/ Month',
+    // priceFormatted: '₹5,900 / Month',
+    // ctaText: 'Get Quote',
+    // images: [] // TODO: add images
+  // },
   // 119. Easy Works Space - Sector 48
   // 120. Quest Coworks - Sector 51
   {
@@ -2500,32 +2509,34 @@ export const gurugramSpaces = [
     ]
   },
   // 124. Cospaces Cowork - DLF Phase 1
-  {
-    id: 124,
-    name: 'Cospaces Cowork',
-    badge: 'Popular',
-    rating: 4.8,
-    area: 'DLF Phase 1',
-    location: 'DLF Phase 1, Gurgaon',
-    price: '₹7,999',
-    period: '/ Month',
-    priceFormatted: '₹7,999 / Month',
-    ctaText: 'Get Quote',
-    images: ['/images/placeholder.svg']
-  },
-  {
-    id: 125,
-    name: 'OTS Solutions',
-    badge: 'Premium',
-    rating: 4.5,
-    area: 'Sector 47',
-    location: 'Sector 47, Gurgaon',
-    price: '₹4,999',
-    period: '/ Month',
-    priceFormatted: '₹4,999 / Month',
-    ctaText: 'Get Quote',
-    images: [] // TODO: add images
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 124,
+    // name: 'Cospaces Cowork',
+    // badge: 'Popular',
+    // rating: 4.8,
+    // area: 'DLF Phase 1',
+    // location: 'DLF Phase 1, Gurgaon',
+    // price: '₹7,999',
+    // period: '/ Month',
+    // priceFormatted: '₹7,999 / Month',
+    // ctaText: 'Get Quote',
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 125,
+    // name: 'OTS Solutions',
+    // badge: 'Premium',
+    // rating: 4.5,
+    // area: 'Sector 47',
+    // location: 'Sector 47, Gurgaon',
+    // price: '₹4,999',
+    // period: '/ Month',
+    // priceFormatted: '₹4,999 / Month',
+    // ctaText: 'Get Quote',
+    // images: [] // TODO: add images
+  // },
   // 125. OTS Solutions - Sector 47
   // 126. CorporatEdge Two Horizon Centre - Golf Course Road
   {
@@ -2566,19 +2577,20 @@ export const gurugramSpaces = [
         '/images/gurugram/dbad37edfa468a.webp'
     ] 
   },
-  {
-    id: 128,
-    name: 'Livance Coworking',
-    badge: 'Near Metro',
-    rating: null,
-    area: 'Udyog Vihar',
-    location: 'Udyog Vihar, Gurgaon',
-    price: '₹5,999',
-    period: '/ Month',
-    priceFormatted: '₹5,999 / Month',
-    ctaText: 'Get Quote',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 128,
+    // name: 'Livance Coworking',
+    // badge: 'Near Metro',
+    // rating: null,
+    // area: 'Udyog Vihar',
+    // location: 'Udyog Vihar, Gurgaon',
+    // price: '₹5,999',
+    // period: '/ Month',
+    // priceFormatted: '₹5,999 / Month',
+    // ctaText: 'Get Quote',
+    // images: ['/images/placeholder.svg']
+  // },
   // 128. Livance Coworking - Udyog Vihar
   // 129. IREP Workspaces Splendor Spectrum One - Golf Course Extension Road
   {
@@ -2696,32 +2708,34 @@ export const gurugramSpaces = [
       '/images/gurugram/7b6322b72d8195.webp'
     ]
   },
-  {
-    id: 135,
-    name: 'Mugz Cafe & Co-working',
-    badge: 'Premium',
-    rating: 4.7,
-    area: 'Gwal Pahari',
-    location: 'Gwal Pahari, Gurugram, Bandhwari',
-    price: '₹7,999',
-    period: '/ Month',
-    priceFormatted: '₹7,999 / Month',
-    ctaText: 'Get Quote',
-    images: [] // TODO: add images
-  },
-  {
-    id: 136,
-    name: 'Webelio Workspace',
-    badge: 'Popular',
-    rating: 4.9,
-    area: 'Gurugram',
-    location: 'Gurugram, Haryana',
-    price: '₹4,999',
-    period: '/ Month',
-    priceFormatted: '₹4,999 / Month',
-    ctaText: 'Get Quote',
-    images: [] // TODO: add images
-  }
+  // [hidden: photos not available]
+  // {
+    // id: 135,
+    // name: 'Mugz Cafe & Co-working',
+    // badge: 'Premium',
+    // rating: 4.7,
+    // area: 'Gwal Pahari',
+    // location: 'Gwal Pahari, Gurugram, Bandhwari',
+    // price: '₹7,999',
+    // period: '/ Month',
+    // priceFormatted: '₹7,999 / Month',
+    // ctaText: 'Get Quote',
+    // images: [] // TODO: add images
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 136,
+    // name: 'Webelio Workspace',
+    // badge: 'Popular',
+    // rating: 4.9,
+    // area: 'Gurugram',
+    // location: 'Gurugram, Haryana',
+    // price: '₹4,999',
+    // period: '/ Month',
+    // priceFormatted: '₹4,999 / Month',
+    // ctaText: 'Get Quote',
+    // images: [] // TODO: add images
+  // }
   // 135. Mugz Cafe & Co-working - Gwal Pahari
   // 136. Webelio Workspace - Gurugram
 ];

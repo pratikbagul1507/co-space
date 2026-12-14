@@ -10,25 +10,26 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 // deskPrice / cabinPrice are per-seat monthly rates; null shows "On request" on the detail page.
 
 export const nashikSpaces = [
-  {
-    // Sources: https://www.mybranch.co.in/coworking-space-in-nashik-uttam-tower , https://www.qdesq.com/brand/my-branch/anandwan-colony-nashik-nsk017 , https://gofloaters.com/office-space/gooffice-40427-4-seater-private-cabin-uttam-tower-nashik/ , https://gofloaters.com/office-space/gooffice-40428-dedicated-desks-uttam-tower-nashik/
-    id: 1,
-    name: 'MyBranch Coworking Space',
-    area: 'Anandwan Colony',
-    location: 'Anandwan Colony, Nashik',
-    address: 'Uttam Tower, Besides St Andhrews Church, Sharanpur, Link Road Nashik Maharashtra 422005',
-    phone: null,
-    hours: null,
-    amenities: ['High Speed WiFi', 'Air Conditioning', 'Meeting Rooms', 'Housekeeping', 'Private Cabins'],
-    price: '₹7,500',
-    period: '/ month',
-    priceFormatted: '₹7,500 / month',
-    deskPrice: '₹7,500',
-    cabinPrice: null,
-    priceNote: 'Per desk, Qdesq listing',
-    ctaText: 'Get Quote',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // // Sources: https://www.mybranch.co.in/coworking-space-in-nashik-uttam-tower , https://www.qdesq.com/brand/my-branch/anandwan-colony-nashik-nsk017 , https://gofloaters.com/office-space/gooffice-40427-4-seater-private-cabin-uttam-tower-nashik/ , https://gofloaters.com/office-space/gooffice-40428-dedicated-desks-uttam-tower-nashik/
+    // id: 1,
+    // name: 'MyBranch Coworking Space',
+    // area: 'Anandwan Colony',
+    // location: 'Anandwan Colony, Nashik',
+    // address: 'Uttam Tower, Besides St Andhrews Church, Sharanpur, Link Road Nashik Maharashtra 422005',
+    // phone: null,
+    // hours: null,
+    // amenities: ['High Speed WiFi', 'Air Conditioning', 'Meeting Rooms', 'Housekeeping', 'Private Cabins'],
+    // price: '₹7,500',
+    // period: '/ month',
+    // priceFormatted: '₹7,500 / month',
+    // deskPrice: '₹7,500',
+    // cabinPrice: null,
+    // priceNote: 'Per desk, Qdesq listing',
+    // ctaText: 'Get Quote',
+    // images: ['/images/placeholder.svg']
+  // },
   {
     // Sources: https://www.qdesq.com/brand/bfox/bhabha-nagar-nashik-nsk010
     id: 2,

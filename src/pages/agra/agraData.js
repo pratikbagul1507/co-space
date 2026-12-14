@@ -6,154 +6,164 @@ import { findOfficeBySlug, officePath } from "../../common/slug.js";
 
 export const agraSpaces = [
   // Maps listing: 'COLLAB WORKSPACES LLP' (category on Maps: Corporate office)
-  {
-    id: 1,
-    name: 'Collab Workspaces',
-    badge: null,
-    rating: 4.9,
-    area: 'Sanjay Place',
-    location: '205, 2nd Floor, Corporate Park, opp. G.G. Nursing Home, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002',
-     price: '₹8,500',
-    period: '/ month',
-    priceFormatted: '₹8,500 / month',
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=74811290234250333',
-    images: ['/images/placeholder.svg']
-  },
-  {
-    id: 2,
-    name: 'Deskspot',
-    badge: null,
-    rating: 4.9,
-    area: 'Sikandra',
-    location: 'Unit No 307, 3rd Floor, Padam Corporate Park, Sector 13, Kar Kunj Chauraha, Avas Vikas Colony, Sikandra, Agra, Uttar Pradesh 282007',
-    price: null,
-    period: null,
-    priceFormatted: null,
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=8758242473220421576',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 1,
+    // name: 'Collab Workspaces',
+    // badge: null,
+    // rating: 4.9,
+    // area: 'Sanjay Place',
+    // location: '205, 2nd Floor, Corporate Park, opp. G.G. Nursing Home, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002',
+     // price: '₹8,500',
+    // period: '/ month',
+    // priceFormatted: '₹8,500 / month',
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=74811290234250333',
+    // images: ['/images/placeholder.svg']
+  // },
+  // [hidden: photos not available]
+  // {
+    // id: 2,
+    // name: 'Deskspot',
+    // badge: null,
+    // rating: 4.9,
+    // area: 'Sikandra',
+    // location: 'Unit No 307, 3rd Floor, Padam Corporate Park, Sector 13, Kar Kunj Chauraha, Avas Vikas Colony, Sikandra, Agra, Uttar Pradesh 282007',
+    // price: null,
+    // period: null,
+    // priceFormatted: null,
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=8758242473220421576',
+    // images: ['/images/placeholder.svg']
+  // },
   // Maps listing: 'MyBranch - Coworking Space in Agra'
-  {
-    id: 3,
-    name: 'MyBranch - Sanjay Plaza',
-    badge: null,
-    rating: 4.6,
-    area: 'Sanjay Place',
-    location: '2nd Floor, Sanjay Plaza, 4-S 115, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002',
-    price: null,
-    period: null,
-    priceFormatted: null,
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=1335635814492668121',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 3,
+    // name: 'MyBranch - Sanjay Plaza',
+    // badge: null,
+    // rating: 4.6,
+    // area: 'Sanjay Place',
+    // location: '2nd Floor, Sanjay Plaza, 4-S 115, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002',
+    // price: null,
+    // period: null,
+    // priceFormatted: null,
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=1335635814492668121',
+    // images: ['/images/placeholder.svg']
+  // },
   // Maps listing: 'MyBranch Services Pvt Ltd' — separate listing from id 3 (same phone number)
-  {
-    id: 4,
-    name: 'MyBranch - Block 86/4',
-    badge: null,
-    rating: 5.0,
-    area: 'Sanjay Place',
-    location: 'Unit No T-4, 3rd Floor, Block 86/4, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002',
-    price: null,
-    period: null,
-    priceFormatted: null,
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=11837585620803996168',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 4,
+    // name: 'MyBranch - Block 86/4',
+    // badge: null,
+    // rating: 5.0,
+    // area: 'Sanjay Place',
+    // location: 'Unit No T-4, 3rd Floor, Block 86/4, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002',
+    // price: null,
+    // period: null,
+    // priceFormatted: null,
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=11837585620803996168',
+    // images: ['/images/placeholder.svg']
+  // },
   // CHECK: no rating/reviews on Maps yet, so rating is null
-  {
-    id: 5,
-    name: 'Worklab - Cowork by Dtroffle',
-    badge: null,
-    rating: null,
-    area: 'Civil Lines',
-    location: '1st Floor, ANH Building, Sultan Ganj Ki Puliya, Sultan Ganj, Gandhi Nagar, Civil Lines, Agra, Uttar Pradesh 282003',
-    price: null,
-    period: null,
-    priceFormatted: null,
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=11461659306967386932',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 5,
+    // name: 'Worklab - Cowork by Dtroffle',
+    // badge: null,
+    // rating: null,
+    // area: 'Civil Lines',
+    // location: '1st Floor, ANH Building, Sultan Ganj Ki Puliya, Sultan Ganj, Gandhi Nagar, Civil Lines, Agra, Uttar Pradesh 282003',
+    // price: null,
+    // period: null,
+    // priceFormatted: null,
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=11461659306967386932',
+    // images: ['/images/placeholder.svg']
+  // },
   // Maps category: Cafe (also tagged coworking space)
-  {
-    id: 6,
-    name: 'Jobaaj Work Cafe - Sanjay Place',
-    badge: null,
-    rating: 4.6,
-    area: 'Sanjay Place',
-    location: '8th Floor, Corporate Park (Zudio / Adhar Building), opp. GG Hospital, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002',
-    price: null,
-    period: null,
-    priceFormatted: null,
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=6674804250007714370',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 6,
+    // name: 'Jobaaj Work Cafe - Sanjay Place',
+    // badge: null,
+    // rating: 4.6,
+    // area: 'Sanjay Place',
+    // location: '8th Floor, Corporate Park (Zudio / Adhar Building), opp. GG Hospital, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002',
+    // price: null,
+    // period: null,
+    // priceFormatted: null,
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=6674804250007714370',
+    // images: ['/images/placeholder.svg']
+  // },
   // Maps category: Cafe (also tagged coworking space). NOTE: your link for this branch pointed to the Sanjay Place listing (/g/11vwfb2shh); this is the Fatehabad Road listing
-  {
-    id: 7,
-    name: 'Jobaaj Work Cafe - Fatehabad Road',
-    badge: null,
-    rating: 4.7,
-    area: 'Tajganj',
-    location: 'Shop No 8, 1st Floor, Jobaaj Complex, Fatehabad Rd, Bansal Nagar, Tajganj, Agra, Uttar Pradesh 282001',
-    price: null,
-    period: null,
-    priceFormatted: null,
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=14329829664797297120',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 7,
+    // name: 'Jobaaj Work Cafe - Fatehabad Road',
+    // badge: null,
+    // rating: 4.7,
+    // area: 'Tajganj',
+    // location: 'Shop No 8, 1st Floor, Jobaaj Complex, Fatehabad Rd, Bansal Nagar, Tajganj, Agra, Uttar Pradesh 282001',
+    // price: null,
+    // period: null,
+    // priceFormatted: null,
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=14329829664797297120',
+    // images: ['/images/placeholder.svg']
+  // },
   // CHECK: only 2 reviews and 1 photo on Maps; no opening hours listed
-  {
-    id: 8,
-    name: 'Litnest Co-Working',
-    badge: null,
-    rating: 4.0,
-    area: 'Baluganj',
-    location: '4/251, opp. Baluganj Police Chowki, Baluganj, Agra, Uttar Pradesh 282001',
-    price: null,
-    period: null,
-    priceFormatted: null,
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=5247557896568346161',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 8,
+    // name: 'Litnest Co-Working',
+    // badge: null,
+    // rating: 4.0,
+    // area: 'Baluganj',
+    // location: '4/251, opp. Baluganj Police Chowki, Baluganj, Agra, Uttar Pradesh 282001',
+    // price: null,
+    // period: null,
+    // priceFormatted: null,
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=5247557896568346161',
+    // images: ['/images/placeholder.svg']
+  // },
   // CHECK: Maps category is 'Office space rental agency'; no rating/reviews yet
-  {
-    id: 9,
-    name: 'MGM ShareDesk',
-    badge: null,
-    rating: null,
-    area: 'Sanjay Place',
-    location: '506, Padamdeep Tower, Wazirpura Rd, Sanjay Palace, Sanjay Place, Madhu Nagar, Agra, Uttar Pradesh 282002',
-    price: null,
-    period: null,
-    priceFormatted: null,
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=15472809011198422315',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 9,
+    // name: 'MGM ShareDesk',
+    // badge: null,
+    // rating: null,
+    // area: 'Sanjay Place',
+    // location: '506, Padamdeep Tower, Wazirpura Rd, Sanjay Palace, Sanjay Place, Madhu Nagar, Agra, Uttar Pradesh 282002',
+    // price: null,
+    // period: null,
+    // priceFormatted: null,
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=15472809011198422315',
+    // images: ['/images/placeholder.svg']
+  // },
   // CHECK: Maps listing 'Software Technology Parks Of India (STPI), AGRA' is a Government office / tech park, not a regular coworking space
-  {
-    id: 10,
-    name: 'STPI Agra',
-    badge: null,
-    rating: 4.2,
-    area: 'Shastripuram',
-    location: 'MP Road, Sector D, Shastripuram, Agra, Uttar Pradesh 282007',
-    price: null,
-    period: null,
-    priceFormatted: null,
-    ctaText: 'Get Quote',
-    googleMapsUrl: 'https://maps.google.com/?cid=12942985371915714313',
-    images: ['/images/placeholder.svg']
-  },
+  // [hidden: photos not available]
+  // {
+    // id: 10,
+    // name: 'STPI Agra',
+    // badge: null,
+    // rating: 4.2,
+    // area: 'Shastripuram',
+    // location: 'MP Road, Sector D, Shastripuram, Agra, Uttar Pradesh 282007',
+    // price: null,
+    // period: null,
+    // priceFormatted: null,
+    // ctaText: 'Get Quote',
+    // googleMapsUrl: 'https://maps.google.com/?cid=12942985371915714313',
+    // images: ['/images/placeholder.svg']
+  // },
   {
     // Qdesq listing; it marks the desk option as not available, so confirm before publishing.
     id: 11,
