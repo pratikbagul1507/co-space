@@ -23,7 +23,7 @@ const CheckIcon = () => (
  * Hero. Sits in the same <Container> as the navbar, so the text starts at the navbar card's left edge and the
  * image card ends at its right edge. Left: h1, search, trust row, popular cities. Right: image card with stats and the lead form.
  */
-const Hero = ({ city, onCityChange, spaceType, onSpaceTypeChange }) => {
+const Hero = ({ city, onCityChange, spaceType, onSpaceTypeChange, onCitySelect }) => {
   const navigate = useNavigate();
   const [notice, setNotice] = useState('');
 
@@ -139,6 +139,7 @@ const Hero = ({ city, onCityChange, spaceType, onSpaceTypeChange }) => {
                   <li key={tile.slug} className="w-[104px] shrink-0 snap-start sm:w-auto">
                     <Link
                       to={`/coworking/${tile.slug}`}
+                      onClick={(event) => onCitySelect?.(event, tile)}
                       className="card-lift group relative block aspect-[10/11] overflow-hidden rounded-2xl bg-slate-200 shadow-md ring-1 ring-white"
                     >
                       <img src={tile.image} alt="" width="400" height="440" loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />

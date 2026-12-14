@@ -12,7 +12,7 @@ const cities = cityNames.map((city) => {
 });
 
 /** "Top Coworking Spaces in India": one card per featured city, each a real link to that city's listing page. */
-const TopCities = () => (
+const TopCities = ({ onCitySelect }) => (
   <section id="top-cities" aria-labelledby="top-cities-title" className="w-full scroll-mt-28 bg-[#fbf9f6] py-12 sm:py-14">
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div className="mx-auto mb-8 max-w-2xl text-center">
@@ -25,7 +25,7 @@ const TopCities = () => (
       <ul className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-6">
         {cities.map((city) => (
           <li key={city.slug}>
-            <Link to={`/coworking/${city.slug}`} className="card card-lift reveal-view group flex h-full flex-col overflow-hidden">
+            <Link to={`/coworking/${city.slug}`} onClick={(event) => onCitySelect?.(event, city)} className="card card-lift reveal-view group flex h-full flex-col overflow-hidden">
               <span className="relative block aspect-[4/3] overflow-hidden bg-slate-200">
                 <img
                   src={city.image}
