@@ -1,16 +1,34 @@
 import { useState, useEffect, useMemo } from 'react';
 import { indiaMapLogo, moreCities, moreCitiesContent } from './morecities.js';
+import { cityNames } from '../home/homedata.js';
+import { toVirtualSlug } from '../virtual/virtualPaths.js';
+import cityIndex from '../data/cityIndex.json';
+
+// Pages whose photo is listed in morecities.js under a longer name.
+const imageAliases = {
+  'chhatrapati-sambhajinagar': 'Chhatrapati Sambhaji Nagar / Aurangabad',
+  aurangabad: 'Chhatrapati Sambhaji Nagar / Aurangabad',
+  tiruchirappalli: 'Tiruchirappalli / Trichy'
+};
+
+// Every city that has a page, A to Z.
+const allCities = cityIndex
+  .map(({ name, slug }) => {
+    const photo = cityNames.find((c) => c.name === name)
+      || moreCities.find((c) => c.name === (imageAliases[slug] || name) || toVirtualSlug(c.name) === slug);
+    return { name, slug, image: photo?.image };
+  })
+  .sort((a, b) => a.name.localeCompare(b.name));
 
 /**
  * ============================================================================
  * MORE CITIES (button + popup)
  * ============================================================================
  * Renders the "More Cities" button (India map logo). Clicking it opens a popup
- * listing every extra city with a search bar and a scrollable city grid.
- * All data comes from ./morecities.js.
+ * listing every city that has a page, A to Z, with a search bar and a scrollable grid.
  *
  * Props:
- *  - onCitySelect(city): called with { name, image } when a city is clicked.
+ *  - onCitySelect(city): called with { name, slug, image } when a city is clicked.
  * ============================================================================
  */
 const Morecities = ({ onCitySelect }) => {
@@ -34,8 +52,8 @@ const Morecities = ({ onCitySelect }) => {
 
   const visibleCities = useMemo(() => {
     const text = query.trim().toLowerCase();
-    if (!text) return moreCities;
-    return moreCities.filter((city) => city.name.toLowerCase().includes(text));
+    if (!text) return allCities;
+    return allCities.filter((city) => city.name.toLowerCase().includes(text));
   }, [query]);
 
   const handleCityClick = (city) => {

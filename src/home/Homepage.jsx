@@ -26,8 +26,8 @@ const Homepage = () => {
 
   const openCityPopup = (event, picked) => {
     // Ctrl/Cmd/Shift click keeps the normal link behaviour (open in a new tab or window).
-    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
-    event.preventDefault();
+    if (event?.ctrlKey || event?.metaKey || event?.shiftKey) return;
+    event?.preventDefault();
     setPopupCity(picked);
   };
 

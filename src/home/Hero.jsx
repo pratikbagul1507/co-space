@@ -5,6 +5,7 @@ import Container from '../components/Container.jsx';
 import Picture from '../components/Picture.jsx';
 import LeadForm from '../components/LeadForm.jsx';
 import CityCombobox from './CityCombobox.jsx';
+import Morecities from '../morecities/Morecities.jsx';
 import heroPicture from './images/cityimages/form-image.jpg?w=480;800;1200;1600&format=avif;webp;jpg&as=picture';
 import cityIndex from '../data/cityIndex.json';
 import { cityNames, popularCityNames, spaceOptions, heroSectionData } from './homedata.js';
@@ -130,9 +131,7 @@ const Hero = ({ city, onCityChange, spaceType, onSpaceTypeChange, onCitySelect }
             <div className="mt-6">
               <div className="mb-3 flex items-baseline justify-between gap-3">
                 <p className="text-sm font-bold text-slate-900">Popular cities</p>
-                <a href="#top-cities" className="inline-flex min-h-11 items-center text-sm font-bold text-blue-700 hover:text-blue-900 hover:underline">
-                  View all cities <span aria-hidden="true">&nbsp;→</span>
-                </a>
+                <Morecities onCitySelect={(picked) => onCitySelect?.(null, picked)} />
               </div>
               <ul className="snap-row -mx-4 flex snap-x snap-mandatory scroll-pl-4 gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:scroll-pl-0 sm:grid sm:grid-cols-4 sm:overflow-visible sm:px-0 sm:pb-0">
                 {popularTiles.map((tile) => (
