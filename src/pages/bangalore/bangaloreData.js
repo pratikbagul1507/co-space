@@ -95,7 +95,10 @@ const sampleLocationImages = {
   'Bellandur': '/images/bangalore/873f9ab731b8ab.webp'
 };
 
-export const topBangaloreCoworkingLocations = Object.entries(sampleLocationImages).map(([name, image]) => ({
+export const topBangaloreCoworkingLocations = Object.entries(sampleLocationImages)
+  // Areas with no photographed spaces are hidden.
+  .filter(([name]) => !['Electronic City', 'Bellandur'].includes(name))
+  .map(([name, image]) => ({
   id: `loc-${name.toLowerCase().replace(/\s+/g, '-')}`,
   name,
   title: `Coworking Space in ${name}`,
